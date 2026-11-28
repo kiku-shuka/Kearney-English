@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-11-28",
+    passages: [
+      {
+        id: "d1128-1",
+        title: "How Does Online Shopping Work?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Not long ago, buying something meant travelling to a shop, choosing an item from the shelf, and carrying it home. Today, millions of people buy things without leaving their homes at all. With a few taps on a phone, a product can appear at your door a day or two later. This is online shopping, and behind its simple, magical convenience lies a huge and carefully organised system.\n\nIt begins with the website or app, a kind of digital shop. Here, instead of walking down aisles, you look through pictures and descriptions of products. You can search for exactly what you want, compare prices, and read reviews from other customers, all in a few seconds.\n\nWhen you decide to buy, you pay electronically, usually with a card or a phone app. The moment your order is placed, a message is sent to a large building called a warehouse, far away. Inside this warehouse, workers, and increasingly robots, find your item among thousands of others, pack it into a box, and prepare it for its journey.\n\nThen the delivery begins. Your package travels by truck, and sometimes by plane, passing through sorting centres until it reaches a driver who brings it to your door.\n\nThis whole system depends on speed and organisation. Companies compete to deliver faster and more cheaply than ever before.\n\nOnline shopping has changed the world of business forever. It offers amazing choice and convenience, though it also means fewer visits to local shops. Behind every simple click to buy, a remarkable chain of computers, warehouses, and vehicles springs quietly into action.",
+        summaryJa: "オンラインショッピングの仕組みについて。少し前まで、何かを買うとは店へ行き、棚から品を選び、家へ持ち帰ることだった。今や何百万もの人が、家を一歩も出ずに物を買う。スマホを数回触れるだけで、一、二日後に商品が玄関に現れる。これがオンラインショッピングで、その単純で魔法のような便利さの裏には、巨大で入念に組織された仕組みがある。始まりはウェブサイトやアプリ、デジタルの店だ。ここでは通路を歩く代わりに、商品の写真と説明を見る。欲しい物を検索し、値段を比べ、他の客の評価を読める、すべて数秒で。買うと決めると電子的に、たいていカードやスマホアプリで払う。注文した瞬間、遠くの倉庫という大きな建物にメッセージが送られる。この倉庫の中で、作業員、そしてますます増えるロボットが、何千もの中からあなたの品を見つけ、箱に詰め、旅の支度をする。それから配達が始まる。荷物はトラック、時に飛行機で運ばれ、仕分け拠点を通り、玄関へ届ける運転手に届く。この仕組み全体は速さと組織に頼る。企業はより速く安く届けようと競う。業界を永遠に変えた。素晴らしい選択と便利さを与えるが、地元の店を訪れる機会は減る。",
+        quiz: [
+          { q: "What happens the moment you place an online order?", options: ["A message is sent to a warehouse to find and pack your item", "The shop closes", "Nothing happens for a year"], answer: 0 },
+          { q: "Who finds your item in the warehouse?", options: ["Workers, and increasingly robots", "Only the customer", "No one; it stays there"], answer: 0 },
+          { q: "What does the whole online shopping system depend on?", options: ["Speed and organisation", "Being as slow as possible", "Having no computers"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1128-2",
+        title: "How Do Rockets Reach Space?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "To send a satellite, a telescope, or a person into space, we need to escape the pull of the Earth. This is extraordinarily difficult. The Earth's gravity constantly pulls everything down towards it, and to break free, a machine must travel faster and push harder than almost anything else humans build. The machine that does this is the rocket.\n\nThe basic idea behind a rocket is surprisingly simple, and you can feel it yourself. If you blow up a balloon and let it go, it zooms around the room. As the air rushes out of the back, the balloon is pushed in the opposite direction, forwards. A rocket works on exactly this principle.\n\nInstead of air, a rocket burns a huge amount of fuel very quickly, creating a powerful stream of hot gas. This gas is forced out of the bottom of the rocket at tremendous speed. As the gas shoots downward, it pushes the rocket upward with equal force. This pushing force is called thrust, and it must be strong enough to lift the enormous weight of the rocket and overcome gravity.\n\nBecause rockets need so much fuel, they are mostly giant fuel tanks. They are often built in sections, called stages. As each stage uses up its fuel, it is dropped away, making the rocket lighter so it can keep accelerating.\n\nReaching space takes just a few minutes of burning, but a huge amount of planning and power. From launch to orbit, a rocket is one of the most powerful and dramatic machines ever built, carrying our dreams and our discoveries up beyond the sky.",
+        summaryJa: "ロケットはどうやって宇宙へ達するのかについて。衛星や望遠鏡、人を宇宙へ送るには、地球の引力から脱しなければならない。これは極めて難しい。地球の重力はあらゆるものを常に下へ引き、振り切るには、人間が作るほぼ何よりも速く進み強く押さねばならない。これを行う機械がロケットだ。ロケットの基本の考えは意外に単純で、自分で感じられる。風船を膨らませて放すと部屋中を飛び回る。空気が後ろから勢いよく出ると、風船は反対方向、前へ押される。ロケットはまさにこの原理で働く。空気の代わりに、ロケットは大量の燃料を非常に速く燃やし、熱いガスの強力な流れを作る。このガスがロケットの底からものすごい速さで押し出される。ガスが下へ噴き出すと、同じ力でロケットを上へ押す。この押す力を推力といい、ロケットの巨大な重さを持ち上げ重力に打ち勝つほど強くなければならない。燃料が大量に要るので、ロケットはほぼ巨大な燃料タンクだ。段という部分に分けて作られることが多い。各段が燃料を使い切ると切り離され、軽くなって加速を続けられる。宇宙に達するのは数分の燃焼だが、膨大な計画と力が要る。",
+        quiz: [
+          { q: "What simple example shows how a rocket works?", options: ["A balloon that zooms forward as air rushes out the back", "A stone falling to the ground", "A floating cloud"], answer: 0 },
+          { q: "What is 'thrust'?", options: ["The pushing force that lifts the rocket as gas shoots downward", "A kind of fuel tank", "The color of the rocket"], answer: 0 },
+          { q: "Why are rockets built in sections, or stages?", options: ["Each stage is dropped when empty, making the rocket lighter to keep accelerating", "To make them look nicer", "So they can carry more passengers"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1128-3",
+        title: "How Do Countries Bring Clean Water to Everyone?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "When you feel thirsty, you can probably turn on a tap and drink clean, safe water without a second thought. It is easy to forget that, for millions of people around the world, this simple act is not possible. In many places, clean water is scarce, and the water people do have may be dirty and full of germs that cause terrible diseases. Bringing clean, safe water to everyone on Earth is one of the world's most important challenges.\n\nThe problem is not always a lack of water itself. Often, the water is there, but it is not safe to drink, or it is very far away. In some villages, people, often women and children, must walk for hours every day just to collect water, which may still make them sick.\n\nSo how is the world working to solve this? There are several key efforts. One is building wells, which reach clean water deep underground, close to where people live. Another is building systems to clean dirty water and to carry it safely in pipes. Teaching people about hygiene, such as the importance of clean water for washing, is also vital.\n\nThis work is often done by governments, international organisations, and charities working together. Richer nations help pay for projects in poorer regions.\n\nProgress has been real and encouraging. Over the years, billions more people have gained access to clean water. Yet much work remains. Clean water is not a luxury; it is a basic human need, and ensuring that everyone, everywhere can drink safely is a goal worth striving for.",
+        summaryJa: "国々はどうやって皆に清潔な水を届けるのかについて。喉が渇けば、たいてい蛇口をひねり、何気なく清潔で安全な水を飲める。世界中の何百万もの人にとってこの単純な行為ができないことを忘れがちだ。多くの場所で清潔な水は乏しく、手に入る水も汚れていて、ひどい病気を起こす細菌に満ちていることがある。地球上の皆に清潔で安全な水を届けることは、世界で最も重要な課題の一つだ。問題は必ずしも水自体の不足ではない。しばしば水はあるが、飲むには安全でない、あるいはとても遠い。村によっては、人々、しばしば女性や子どもが、水を汲むためだけに毎日何時間も歩かねばならず、その水で病気になることさえある。では世界はどう解決しようとしているのか。いくつかの重要な取り組みがある。一つは井戸を掘ることで、人々の暮らす近くで地下深くの清潔な水に達する。もう一つは汚れた水をきれいにし、管で安全に運ぶ仕組みを作ることだ。衛生、例えば洗うための清潔な水の大切さを教えることも重要だ。政府・国際機関・慈善団体が協力して行うことが多い。豊かな国が貧しい地域の事業を助ける。進歩は本物だ。だがなお課題は多い。清潔な水は贅沢でなく、基本的な人間の必要だ。",
+        quiz: [
+          { q: "What is often the real problem with water?", options: ["The water is there but not safe to drink, or very far away", "There is never any water at all", "Water is too cheap"], answer: 0 },
+          { q: "What is one key effort to provide clean water?", options: ["Building wells that reach clean water deep underground", "Removing all the water", "Making water more expensive"], answer: 0 },
+          { q: "Who often does this work?", options: ["Governments, international organisations, and charities together", "Only one person", "No one at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1128-4",
+        title: "Geta: Japan's Traditional Wooden Sandals",
+        level: "★★☆",
+        genre: "日本",
+        text: "If you watch people wearing traditional clothing at a Japanese summer festival, you may hear a distinctive sound: a cheerful karan, koron as they walk. This pleasant clacking comes from their footwear, a kind of traditional wooden sandal called geta. For hundreds of years, geta have been a familiar part of Japanese life.\n\nA geta is quite different from a normal shoe. It is made of a flat wooden base, held onto the foot by a cloth strap that passes between the big toe and the second toe. Underneath the wooden base are usually two wooden teeth, which raise the whole sandal a few centimetres off the ground.\n\nThese raised teeth are very practical. In the past, roads were often muddy or wet, and the height of the geta kept the wearer's feet, and the bottom of their beautiful kimono, clean and dry above the dirt. In snow or rain, this was especially useful.\n\nThe famous clacking sound of geta comes from these wooden teeth tapping against hard ground. To many Japanese people, this sound brings back warm memories of summer festivals, firework displays, and relaxed evenings in a light cotton kimono.\n\nToday, most people wear modern shoes in daily life. But geta are still worn on special occasions, especially with traditional clothing at summer festivals or when staying at a traditional inn.\n\nSo geta are more than just old-fashioned footwear. They are a simple, clever design, and their gentle, clacking music remains one of the charming, nostalgic sounds of a Japanese summer.",
+        summaryJa: "下駄、日本の伝統的な木のサンダルについて。日本の夏祭りで伝統的な装いの人々を見ると、特徴的な音が聞こえるかもしれない。歩くときの陽気な「カラン、コロン」という音だ。この心地よいカランという音は、下駄という伝統的な木のサンダルの履物から来る。何百年も、下駄は日本の生活の身近な一部だった。下駄は普通の靴とかなり違う。平らな木の台でできて、親指と人さし指の間を通る布の鼻緒で足に留める。木の台の下にはたいてい二本の木の「歯」があり、サンダル全体を地面から数センチ持ち上げる。この高い歯はとても実用的だ。昔、道はしばしばぬかるみや濡れていて、下駄の高さが履く人の足と美しい着物の裾を、汚れの上に清潔で乾いたまま保った。雪や雨では特に役立った。下駄の有名なカランという音は、この木の歯が硬い地面を叩くことから来る。多くの日本人にとって、この音は夏祭りや花火、薄い浴衣で過ごすくつろいだ夕べの温かい思い出を呼び起こす。今日、多くの人は日常で現代の靴を履く。だが下駄は特別な時、特に夏祭りの伝統的な装いや旅館の滞在でなお履かれる。",
+        quiz: [
+          { q: "What is a geta?", options: ["A traditional wooden sandal, raised on wooden 'teeth'", "A kind of winter boot", "A type of hat"], answer: 0 },
+          { q: "Why were the raised 'teeth' of geta practical?", options: ["They kept the feet and kimono clean and dry above muddy ground", "They made the wearer run faster", "They played music by themselves"], answer: 0 },
+          { q: "When are geta still worn today?", options: ["On special occasions, like summer festivals or at a traditional inn", "Only when swimming", "Never at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1128-5",
+        title: "What Is a Supernova?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Stars seem eternal. Night after night, they shine in the same patterns, looking as if they will last forever. But stars are not truly eternal. They are born, they live for a very long time, and eventually they die. For some of the largest stars, this death is one of the most powerful and dramatic events in the entire universe: a gigantic explosion called a supernova.\n\nA star shines because, deep inside it, a constant and powerful reaction produces enormous energy, pushing outward. At the same time, the star's own huge gravity pulls everything inward. For most of a star's life, these two forces are balanced.\n\nBut a very large star eventually runs out of the fuel for its inner reaction. When this happens, the outward push suddenly stops, and gravity wins. The star collapses inward in an instant. This sudden, violent collapse causes a colossal explosion, blasting the star's outer layers into space. For a short time, a single exploding star can shine as brightly as billions of ordinary stars put together.\n\nThough a supernova is a death, it is also a kind of beginning. The explosion scatters important materials, the very atoms needed to make planets and even living things, across space. In fact, many of the materials in our own bodies were created inside ancient stars and spread by supernovas long ago.\n\nSo a supernova is far more than a distant explosion. It is the dramatic death of a giant star, and, remarkably, the source of the very stuff from which new worlds, and we ourselves, are made.",
+        summaryJa: "超新星（スーパーノヴァ）とは何かについて。星は永遠に見える。夜ごと同じ並びで輝き、永遠に続くように見える。だが星は本当に永遠ではない。生まれ、とても長く生き、やがて死ぬ。最も大きな星の一部にとって、この死は宇宙全体で最も強力で劇的な出来事の一つ、超新星という巨大な爆発だ。星が輝くのは、その奥深くで絶え間ない強力な反応が膨大なエネルギーを生み、外へ押すからだ。同時に、星自身の巨大な重力があらゆるものを内へ引く。星の一生のほとんどで、この二つの力は釣り合っている。だが非常に大きな星はやがて内部の反応の燃料を使い果たす。すると外への押しが突然止まり、重力が勝つ。星は一瞬で内へ崩れる。この突然で激しい崩壊が途方もない爆発を起こし、星の外層を宇宙へ吹き飛ばす。短い間、一つの爆発する星が、普通の星を何十億も合わせたほど明るく輝ける。超新星は死だが、ある種の始まりでもある。爆発は重要な物質、惑星や生き物さえ作るのに必要な原子を宇宙へまき散らす。実際、私たちの体の多くの物質は、昔の星の中で作られ、はるか昔に超新星でまき散らされた。新しい世界の素なのだ。",
+        quiz: [
+          { q: "What two forces are balanced in a star for most of its life?", options: ["An outward push from its reaction and the inward pull of gravity", "Heat and cold water", "Wind and rain"], answer: 0 },
+          { q: "What causes a supernova?", options: ["A very large star runs out of fuel, so gravity makes it collapse and explode", "The star gets wet", "Another star hits it"], answer: 0 },
+          { q: "Why is a supernova also a kind of beginning?", options: ["It scatters materials needed to make planets and living things", "It creates nothing new", "It makes the universe smaller"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-11-27",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What creates each goosebump?", options: ["A tiny muscle at the base of a hair tightening and pulling it upright", "A drop of water on the skin", "A small insect"], answer: 0 },
           { q: "Why do we get goosebumps, according to the passage?", options: ["It is mostly a leftover from our hairier ancestors", "To make us taller", "To clean the skin"], answer: 0 },
           { q: "How did raised fur help a furry animal?", options: ["It trapped warm air in the cold and made the animal look bigger to enemies", "It helped it swim", "It made it invisible"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-21",
-    passages: [
-      {
-        id: "d1121-1",
-        title: "What Makes a Good Negotiation?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Whenever two people or groups want different things but need to reach an agreement, they must negotiate. A negotiation is simply a discussion aimed at reaching a deal that both sides can accept. It happens constantly in business, when agreeing on a price, a salary, or the terms of a contract. But it also happens in daily life, when deciding where to go on holiday with family or friends.\n\nMany people imagine that negotiation is a kind of battle, where one side wins and the other loses. But experts know that the best negotiations are not like this at all. The goal of a good negotiation is usually to find a solution where both sides feel they have gained something. This is sometimes called a win-win result.\n\nHow is this achieved? One key skill is listening. By truly understanding what the other side wants and why, you can often find a solution that works for everyone. Sometimes the other person's most important need is different from what you first assumed.\n\nAnother key is to be clear about your own goals, while staying respectful and calm. Good negotiators are firm about what they need, but they do not attack or insult the other person.\n\nPatience and creativity also help. Rushing often leads to a poor deal, while thinking of new options can unlock an agreement that first seemed impossible.\n\nSo good negotiation is not about defeating the other side. It is a skill of communication and problem-solving, a search for common ground. When it is done well, both sides walk away satisfied, and ready to work together again in the future.",
-        summaryJa: "良い交渉とは何かについて。二人、または二つの集団が異なるものを望みつつ合意に達する必要があるとき、交渉せねばならない。交渉とは単に、双方が受け入れられる取り決めに達することを目指す話し合いだ。価格・給料・契約条件で合意するとき、商売で絶えず起こる。だが家族や友人と休暇の行き先を決めるときなど、日常生活でも起こる。多くの人は交渉を一方が勝ち他方が負ける戦いのように想像する。だが専門家は、最良の交渉はまったくそうでないと知っている。良い交渉の目的はたいてい、双方が何かを得たと感じる解決策を見つけることだ。時に「ウィンウィン」の結果と呼ばれる。どう達成するのか。鍵となる技能の一つは聞くことだ。相手が何を、なぜ望むかを真に理解すれば、皆にとって機能する解決策をしばしば見つけられる。相手の最も重要な必要が、最初の想定と違うこともある。もう一つの鍵は、敬意を保ち冷静でありつつ、自分の目標を明確にすることだ。良い交渉者は必要なことには毅然とするが、相手を攻撃も侮辱もしない。忍耐と創意も助ける。相手を打ち負かすことではない。共通点の探求だ。",
-        quiz: [
-          { q: "What is a negotiation?", options: ["A discussion aimed at reaching a deal both sides can accept", "A battle one side must win", "A kind of contract signed in secret"], answer: 0 },
-          { q: "What is the goal of a good negotiation?", options: ["A 'win-win' result where both sides feel they have gained", "To defeat and insult the other side", "To make the other side lose everything"], answer: 0 },
-          { q: "What is one key skill in negotiation?", options: ["Listening, to truly understand what the other side wants and why", "Shouting the loudest", "Refusing to speak at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1121-2",
-        title: "How Do Noise-Cancelling Headphones Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Imagine sitting on a noisy airplane, with the constant roar of the engines filling your ears. Now you put on a special pair of headphones, press a button, and suddenly, the roar fades away into near silence, even before any music plays. This almost magical trick is done by noise-cancelling headphones, and the science behind them is wonderfully clever.\n\nTo understand it, remember that sound travels as waves, a series of ups and downs moving through the air. The noise of an engine is a particular pattern of these waves. Here is the key idea: if you could create a second sound wave that is the exact opposite of the noise, the two waves would cancel each other out, leaving silence.\n\nThis is exactly what noise-cancelling headphones do. On the outside of the headphones is a tiny microphone, which constantly listens to the noise around you. A small computer inside instantly analyses this noise and creates a new sound wave that is its perfect opposite. Where the noise wave goes up, the new wave goes down, and the reverse.\n\nThis opposite wave is played into your ears through the headphones. When it meets the unwanted noise, the two waves collide and cancel out, so your ear hears almost nothing of the original sound. The roar of the engine simply disappears.\n\nThis clever method works best on steady, low sounds, like an engine or a fan. Sudden, sharp sounds, like a voice, are harder to cancel.\n\nSo noise-cancelling headphones do not block sound like earplugs. Instead, they fight sound with sound, using an opposite wave to create a pocket of calm.",
-        summaryJa: "ノイズキャンセリングヘッドホンの仕組みについて。騒がしい飛行機に座り、絶え間ないエンジンの轟音が耳を満たすと想像しよう。そこで特別なヘッドホンを着け、ボタンを押すと、音楽が流れる前でさえ、突然轟音が消えてほぼ静寂になる。この魔法のような技はノイズキャンセリングヘッドホンによるもので、背後の科学は実に巧妙だ。理解するには、音が波、空気を進む上下の連なりとして伝わることを思い出そう。エンジンの騒音はこの波の特定の模様だ。鍵となる考えはこうだ。もし騒音とちょうど正反対の第二の音波を作れれば、二つの波は互いを打ち消し合い、静寂が残る。これこそノイズキャンセリングヘッドホンが行うことだ。ヘッドホンの外側に小さなマイクがあり、周りの騒音を絶えず聞く。中の小さなコンピューターが即座にこの騒音を分析し、その完全な反対の新しい音波を作る。騒音の波が上がる所で新しい波は下がり、逆も同じだ。この反対の波がヘッドホンから耳に流される。不要な騒音と出会うと二つの波がぶつかり打ち消し合い、耳は元の音をほぼ聞かない。エンジンのような一定で低い音に最もよく効く。耳栓のように遮るのでなく、音で音と戦うのだ。",
-        quiz: [
-          { q: "What is the key idea behind noise-cancelling?", options: ["Creating a sound wave that is the exact opposite of the noise, so they cancel out", "Playing very loud music over the noise", "Blocking the ears with plastic"], answer: 0 },
-          { q: "What does the tiny microphone on the headphones do?", options: ["It constantly listens to the noise around you", "It plays music", "It measures temperature"], answer: 0 },
-          { q: "What kind of sound does this method work best on?", options: ["Steady, low sounds like an engine or a fan", "Sudden, sharp sounds like a voice", "No sounds at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1121-3",
-        title: "What Is a Treaty?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "When two or more countries want to agree on something important, they cannot simply shake hands and hope for the best. They need a serious, lasting, written promise that each side can trust. This formal, written agreement between nations is called a treaty, and treaties are one of the main tools that help keep the world running in an orderly way.\n\nA treaty is, in a sense, a contract between countries. Representatives from each nation discuss the details, often over a long time, until they reach an agreement everyone can accept. The terms are then written down carefully, and the leaders of each country formally sign and approve them. Once this is done, each country is expected to keep its promise.\n\nTreaties cover an enormous range of subjects. Some are peace treaties, officially ending a conflict between nations. Others are about trade, setting the rules for how countries buy and sell goods with each other. Many modern treaties deal with shared global problems, such as protecting the environment, banning dangerous weapons, or defending human rights.\n\nWhy do treaties matter so much? Because they allow countries to cooperate and to trust one another. A treaty turns a spoken promise into a clear, public commitment that other nations and the whole world can see.\n\nOf course, treaties are not always perfect. A country may break its promises, and there is no world police force to punish it. Yet most nations keep most treaties, because doing so builds trust and a good reputation. In this way, treaties quietly hold together much of the cooperation that our modern world depends upon.",
-        summaryJa: "条約とは何かについて。二つ以上の国が何か重要なことで合意したいとき、単に握手してうまくいくよう願うわけにはいかない。各側が信頼できる、まじめで永続的な、書かれた約束が要る。この国家間の正式な書面の合意を条約といい、条約は世界を秩序立てて動かす主な道具の一つだ。条約はある意味、国同士の契約だ。各国の代表が、皆が受け入れられる合意に達するまで、しばしば長い時間をかけて細部を話し合う。その条件は丁寧に書き留められ、各国の指導者が正式に署名し承認する。これが済むと、各国は約束を守ると期待される。条約は実に幅広い主題を扱う。紛争を公式に終える平和条約もある。国同士の物の売買の規則を定める貿易のものもある。多くの現代の条約は、環境保護、危険な兵器の禁止、人権の擁護など、世界共通の問題を扱う。なぜ条約はそれほど大切なのか。国が協力し互いを信頼できるようにするからだ。条約は口約束を、他国や世界全体が見られる明確で公的な約束に変える。完璧ではなく破る国もあるが、多くの国は信頼と評判のため守る。現代世界の協力の多くを静かに支える。",
-        quiz: [
-          { q: "What is a treaty?", options: ["A formal, written agreement between nations", "A spoken promise with no record", "A kind of national flag"], answer: 0 },
-          { q: "What is one subject that treaties can cover?", options: ["Peace, trade, the environment, or human rights", "Only the weather", "Only one person's opinion"], answer: 0 },
-          { q: "Why do treaties matter so much?", options: ["They allow countries to cooperate and trust one another", "They make countries enemies", "They are never kept"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1121-4",
-        title: "Kadomatsu: Japan's New Year Decorations",
-        level: "★★☆",
-        genre: "日本",
-        text: "If you visit Japan around the end of December, you will notice a special decoration appearing outside homes, shops, and offices. Standing on either side of many doorways is an arrangement of fresh green bamboo and pine, often tied neatly together. This is a kadomatsu, a traditional decoration made to welcome the New Year, the most important holiday in Japan.\n\nEach part of the kadomatsu carries meaning. The name itself means gate pine. Pine is used because it stays green all through the cold winter, and so it has long been a symbol of long life and strength. The bamboo, which grows quickly and straight, represents growth and honesty. Sometimes a sprig of plum blossom is added too, a hopeful sign of the coming spring.\n\nBut a kadomatsu is more than just a pretty decoration. According to old tradition, it has a special purpose: to welcome the gods of the New Year into the home. The fresh green plants are believed to act as a temporary resting place for these visiting spirits, inviting good fortune and blessings for the year ahead.\n\nFamilies usually put up their kadomatsu in the last days of December and take it down in early January. Because it is made of fresh, natural plants, a kadomatsu does not last long, which is part of its gentle beauty.\n\nSo a kadomatsu is a warm and hopeful sight. Placed carefully at the entrance, it quietly says to the New Year, and to everyone who passes by: you are welcome here, and we hope for good things to come.",
-        summaryJa: "門松、日本の正月飾りについて。十二月の終わりごろ日本を訪れると、家や店、職場の外に特別な飾りが現れるのに気づく。多くの戸口の両脇に、新鮮な緑の竹と松を、しばしばきれいに束ねて立てた飾りがある。これが門松、日本で最も大切な祝日である正月を迎えるために作られる伝統的な飾りだ。門松の各部分に意味がある。名は「門の松」を意味する。松は寒い冬の間ずっと緑を保つので、長らく長寿と強さの象徴だ。速くまっすぐ育つ竹は成長と正直を表す。時に梅の花の小枝も添えられ、来る春の希望ある印となる。だが門松は美しい飾り以上のものだ。古い伝統によれば、特別な目的がある。正月の神々を家に迎えることだ。新鮮な緑の植物は、訪れる霊の一時的な依り代となり、来る年の幸運と恵みを招くと信じられる。家庭はたいてい十二月の末に門松を立て、一月初めに下ろす。新鮮な自然の植物でできているので長持ちせず、それも穏やかな美しさの一部だ。入り口に丁寧に置かれ、新年と道行く皆に静かに歓迎を告げる。",
-        quiz: [
-          { q: "What is a kadomatsu made of?", options: ["Fresh green bamboo and pine", "Metal and plastic", "Paper and glass"], answer: 0 },
-          { q: "Why is pine used in a kadomatsu?", options: ["It stays green all winter, symbolising long life and strength", "It is the cheapest plant", "It smells bad to keep people away"], answer: 0 },
-          { q: "According to tradition, what is the special purpose of a kadomatsu?", options: ["To welcome the gods of the New Year into the home", "To keep out all visitors", "To tell the time"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1121-5",
-        title: "How Do Snowflakes Form?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "On a cold winter day, millions of tiny snowflakes may drift down from the sky, covering the world in soft white. If you catch one on your glove and look closely, you may see something astonishing: a tiny, perfect, six-sided shape, more delicate and beautiful than anything a person could draw. But where do these lovely crystals come from, and how are they made?\n\nA snowflake begins its life high up in a cloud, where the air is freezing cold. Clouds are full of tiny drops of water and water vapour, which is water in the form of an invisible gas. When it is cold enough, this water vapour does not turn into a liquid drop. Instead, it freezes directly onto a tiny speck of dust, forming a minute crystal of ice.\n\nAs this tiny ice crystal moves through the cloud, more water vapour freezes onto it, and it slowly grows larger. Because of the way water molecules naturally join together when they freeze, the crystal always grows into a shape with six sides or six arms. This is why nearly every snowflake has six points.\n\nAs the snowflake travels, it passes through air of slightly different temperatures and wetness. These changing conditions shape its growing arms in countless ways. Since no two snowflakes follow exactly the same path, each one grows into a slightly different pattern. This is the origin of the famous idea that no two snowflakes are exactly alike.\n\nSo each snowflake is a tiny, frozen record of its own journey through the sky, a unique and beautiful work of nature, built from nothing but water and cold.",
-        summaryJa: "雪の結晶はどうできるのかについて。寒い冬の日、何百万もの小さな雪片が空から舞い降り、世界を柔らかな白で覆うことがある。手袋の上で一つ捕らえてよく見ると、驚くべきものが見えるかもしれない。小さく完璧な六角形で、人が描けるどんなものより繊細で美しい。だがこの美しい結晶はどこから来て、どう作られるのか。雪片は、空気が凍えるほど冷たい雲の高い所で生を始める。雲は小さな水滴と水蒸気（目に見えない気体の形の水）で満ちている。十分冷たいと、この水蒸気は液体の滴にならない。代わりに小さなちりの粒に直接凍りつき、ごく小さな氷の結晶になる。この小さな氷の結晶が雲の中を動くうち、さらに水蒸気が凍りつき、ゆっくり大きくなる。水の分子が凍るとき自然に結びつく仕方のため、結晶は常に六辺か六本の腕を持つ形に育つ。だからほぼすべての雪片は六つの先端を持つ。雪片は進むうち、わずかに異なる温度と湿り気の空気を通る。この変わる条件が、育つ腕を無数の仕方で形づくる。同じ道を進む雪片は二つとないので、各々わずかに違う模様に育つ。これが「同じ雪片は二つとない」という有名な考えの由来だ。自分の空の旅の凍った記録だ。",
-        quiz: [
-          { q: "Where does a snowflake begin its life?", options: ["High up in a cloud, where the air is freezing cold", "In the warm ground", "Inside a river"], answer: 0 },
-          { q: "Why does nearly every snowflake have six sides?", options: ["Of the way water molecules naturally join together when they freeze", "Someone cuts them that way", "By pure luck each time"], answer: 0 },
-          { q: "Why is each snowflake slightly different?", options: ["No two follow exactly the same path through changing conditions", "They are all made in a factory", "They are actually all identical"], answer: 0 }
         ]
       }
     ]
