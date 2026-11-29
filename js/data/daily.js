@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-11-29",
+    passages: [
+      {
+        id: "d1129-1",
+        title: "What Is Bookkeeping?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Imagine running a small shop. Every day, money comes in as customers buy things, and money goes out to pay for new stock, rent, and wages. At the end of the month, could you say exactly how much you earned, how much you spent, and whether you made a profit? Without careful records, it would be almost impossible. This is why every business, large or small, needs bookkeeping.\n\nBookkeeping is simply the task of recording all the money that flows into and out of a business, carefully and in order. A bookkeeper writes down every sale the business makes, and every cost it pays. Today, this is usually done using a computer, but the basic idea is the same as it was hundreds of years ago: keep a clear, honest record of every penny.\n\nWhy does this matter so much? First, good records let a business know whether it is actually making money or losing it. Without them, a company could be in trouble without even realising it. Second, bookkeeping helps a business make good decisions. By looking at the records, owners can see which products sell well, and where they are spending too much.\n\nBookkeeping is also essential for paying taxes correctly. Governments require businesses to show records of their income, and good bookkeeping makes this possible.\n\nSo although it may sound dull, bookkeeping is the quiet foundation of every successful business. It is like keeping a detailed diary of a company's money, a clear record that turns confusion into understanding, and guesswork into sound, confident decisions.",
+        summaryJa: "簿記とは何かについて。小さな店を営むと想像しよう。毎日、客が物を買ってお金が入り、新しい在庫や家賃、賃金を払ってお金が出る。月末に、いくら稼ぎいくら使い、利益が出たか正確に言えるだろうか。入念な記録がなければほぼ不可能だ。だからどの事業も、大小を問わず簿記が要る。簿記とは単に、事業に出入りするすべてのお金を、丁寧に順序立てて記録する作業だ。簿記係は事業のすべての売上と、払うすべての費用を書き留める。今日はたいていコンピューターで行うが、基本の考えは何百年も前と同じだ。一円ごとの明確で正直な記録を残すこと。なぜそれほど重要なのか。第一に、良い記録があれば、事業が実際に儲かっているか損をしているか分かる。なければ、気づかぬうちに苦境に陥りうる。第二に、簿記は良い判断を助ける。記録を見れば、どの商品がよく売れ、どこで使いすぎているか分かる。税金を正しく払うにも不可欠だ。政府は事業に収入の記録を示すよう求め、良い簿記がそれを可能にする。地味に聞こえても、成功する事業の静かな土台だ。会社のお金の詳しい日記のようなものだ。",
+        quiz: [
+          { q: "What is bookkeeping?", options: ["Recording all the money that flows into and out of a business", "A kind of library", "Selling books only"], answer: 0 },
+          { q: "Why does bookkeeping matter?", options: ["It lets a business know if it is making money and helps it make good decisions", "It makes products cheaper", "It replaces the need for customers"], answer: 0 },
+          { q: "Why is bookkeeping essential for taxes?", options: ["Governments require businesses to show records of their income", "Taxes are never paid", "It hides money from everyone"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1129-2",
+        title: "How Does an Elevator Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Tall buildings would be almost useless without one brilliant invention. Imagine having to climb the stairs to the fortieth floor of an office building every day. The machine that solves this problem, lifting us smoothly and safely up and down, is the elevator. But how does it carry such heavy loads so easily?\n\nThe most important idea behind many elevators is a clever trick called a counterweight. The elevator car, the box you stand in, hangs from strong steel cables. These cables run up and over a wheel at the top of the building, and then down to a heavy weight on the other side, called the counterweight.\n\nThis counterweight is designed to weigh about the same as the elevator car when it is partly full. Think of two children of similar weight on a seesaw. Because they balance each other, only a small push is needed to move them up or down. In the same way, the counterweight balances the car. This means the motor does not have to lift the full, heavy weight of the car by itself. It only needs to provide a gentle extra pull, which saves a huge amount of energy.\n\nA motor at the top turns the wheel, pulling the cables one way or the other to raise or lower the car.\n\nSafety is extremely important. Elevators have powerful brakes that grip the rails and stop the car instantly if anything goes wrong. There are usually several strong cables, too, so the car is held safely even if one were to fail.\n\nSo an elevator is a masterpiece of clever balance, quietly making our tall modern cities possible.",
+        summaryJa: "エレベーターの仕組みについて。高い建物は、ある見事な発明なしではほぼ役に立たない。毎日オフィスビルの四十階まで階段を上らねばならないと想像しよう。この問題を解決し、私たちを滑らかに安全に上下させる機械がエレベーターだ。だがどうやってそれほど重い荷を楽に運ぶのか。多くのエレベーターの最も重要な考えは、釣り合いおもり（カウンターウェイト）という巧妙な工夫だ。乗るかごは丈夫な鋼のケーブルからつるされる。ケーブルは建物の上部の車輪を越えて上り、反対側の重いおもり、釣り合いおもりへ下る。このおもりは、かごがある程度人を乗せたときとほぼ同じ重さになるよう作られる。シーソーに乗る同じくらいの体重の二人の子を思い浮かべよう。互いに釣り合うので、上下させるのに小さな力で足りる。同様に、おもりがかごと釣り合う。だからモーターはかごの重い全重量を一人で持ち上げなくてよい。わずかな追加の引きを与えればよく、大量のエネルギーを省く。上部のモーターが車輪を回し、ケーブルを一方へ引いてかごを上下させる。安全も極めて重要だ。異常時に即座にかごを止める強力なブレーキがある。丈夫なケーブルも通常複数ある。巧妙な釣り合いの傑作だ。",
+        quiz: [
+          { q: "What is the clever trick behind many elevators?", options: ["A counterweight that balances the elevator car", "A giant spring under the floor", "A balloon that lifts the car"], answer: 0 },
+          { q: "Why does the counterweight help?", options: ["It balances the car, so the motor needs only a gentle extra pull", "It makes the car heavier", "It plays music"], answer: 0 },
+          { q: "How do elevators stay safe?", options: ["Powerful brakes grip the rails, and there are usually several strong cables", "They have no safety features", "They stop only once a day"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1129-3",
+        title: "What Does the Red Cross Do?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "In times of terrible suffering, whether in a war, an earthquake, or a flood, one symbol appears again and again, bringing help and hope: a simple red cross on a white background. This is the sign of the Red Cross, one of the largest and most respected humanitarian movements in the world, dedicated to helping people in their worst moments.\n\nThe Red Cross began more than 150 years ago, after a man saw the terrible suffering of wounded soldiers left without help on a battlefield. He had a powerful idea: that even in war, the wounded deserve care, no matter which side they are on. From this idea grew a worldwide movement.\n\nThe work of the Red Cross is enormous. In times of war, it helps care for the wounded and sick, visits prisoners to check they are treated fairly, and tries to reconnect families separated by conflict. When disasters strike, its volunteers rush in to provide food, water, shelter, and medical aid to those who have lost everything.\n\nA key idea guides all this work: the Red Cross is neutral. It helps anyone in need, on any side of a conflict, without taking sides. This neutrality is why its symbol is trusted and protected, even in the middle of a war.\n\nMuch of its vast work is carried out by volunteers, ordinary people who give their time to help strangers.\n\nSo the Red Cross stands for a simple, powerful belief: that every human being, in their moment of greatest need, deserves help and dignity, regardless of who they are or where they come from.",
+        summaryJa: "赤十字は何をするのかについて。戦争や地震、洪水など、ひどい苦しみの時に、助けと希望をもたらす一つの象徴が何度も現れる。白地に赤い十字という簡素な印だ。これが赤十字の印で、世界最大級の、最も尊敬される人道的運動の一つ、人々の最悪の瞬間に助けることに尽くす組織だ。赤十字は百五十年以上前、ある男が戦場で助けもなく放置された負傷兵のひどい苦しみを見た後に始まった。彼は力強い考えを抱いた。戦争でさえ、負傷者はどちらの側であれ手当てに値する、と。この考えから世界規模の運動が育った。赤十字の活動は膨大だ。戦時には負傷者や病人の手当てを助け、捕虜を訪ねて公正に扱われているか確かめ、紛争で離ればなれになった家族の再会を試みる。災害が起きれば、ボランティアが駆けつけ、すべてを失った人々に食料・水・住まい・医療を提供する。すべての活動を導く鍵は中立だ。赤十字はどちらの側にもつかず、必要とする誰をも助ける。この中立ゆえ、その印は戦争の最中でさえ信頼され守られる。活動の多くはボランティアが担う。誰もが最も必要とする瞬間に助けと尊厳に値するという信念を表す。",
+        quiz: [
+          { q: "What idea did the founder of the Red Cross have?", options: ["Even in war, the wounded deserve care, no matter which side they are on", "Only one army should be helped", "No one should ever be helped"], answer: 0 },
+          { q: "What does the Red Cross do when disasters strike?", options: ["Provides food, water, shelter, and medical aid to those who lost everything", "Sells the disaster area", "Does nothing"], answer: 0 },
+          { q: "Why is the Red Cross's neutrality important?", options: ["It helps anyone in need without taking sides, so its symbol is trusted even in war", "It only helps the winning side", "It takes payment first"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1129-4",
+        title: "Senbei: Japanese Rice Crackers",
+        level: "★★☆",
+        genre: "日本",
+        text: "Among the many snacks enjoyed in Japan, few are as common and as loved as senbei, the traditional Japanese rice cracker. Found in every supermarket and often served with green tea to a guest, senbei are a simple but satisfying part of everyday life. With their crisp bite and savoury taste, they are quite different from the sweet snacks popular in many other countries.\n\nSenbei are usually made from rice. The rice is cooked, pounded, and shaped into thin, round cakes, which are then dried and baked or grilled until they become hard and crisp. Unlike many Western snacks, the most classic senbei are not sweet but savoury, often flavoured with soy sauce, which gives them a rich, salty taste and a lovely brown colour.\n\nThere are countless kinds of senbei. Some are brushed with soy sauce and grilled over a fire. Some are wrapped in a strip of dried seaweed. Others are flavoured with salt, or made spicy, or mixed with other ingredients. Each region of Japan often has its own special, local style.\n\nThe tradition of making senbei is very old, and in some towns you can still find shops where they are grilled by hand, one by one, filling the street with a delicious smell.\n\nSo senbei are much more than a simple snack. Crisp, savoury, and endlessly varied, they are a small, delicious piece of Japanese food culture, the perfect, humble companion to a quiet cup of tea.",
+        summaryJa: "煎餅、日本の米菓について。日本で楽しまれる多くの菓子の中で、煎餅、伝統的な日本の米の菓子ほど身近で愛されるものは少ない。どのスーパーにもあり、客に緑茶とともによく出される煎餅は、簡素だが満足できる日常の一部だ。パリッとした歯ごたえと塩気のある味で、多くの他国で人気の甘い菓子とはかなり違う。煎餅はたいてい米から作る。米を炊き、ついて薄い丸い形にし、乾かして固くパリッとなるまで焼く。多くの西洋の菓子と違い、最も古典的な煎餅は甘くなく塩気があり、しばしば醤油で味付けされ、豊かな塩味と美しい茶色を与える。煎餅には無数の種類がある。醤油を塗って火で焼いたもの、海苔を巻いたもの、塩味のもの、辛いもの、他の材料を混ぜたものもある。日本の各地方にはしばしば独自の地元の様式がある。煎餅作りの伝統はとても古く、町によっては一枚ずつ手で焼く店がまだあり、通りをおいしそうな香りで満たす。煎餅は単なる菓子以上だ。パリッとして塩気があり、限りなく多様で、日本の食文化の小さなおいしい一片だ。",
+        quiz: [
+          { q: "What are senbei usually made from?", options: ["Rice, baked or grilled until hard and crisp", "Chocolate and sugar", "Potatoes and cheese"], answer: 0 },
+          { q: "How are the most classic senbei different from many Western snacks?", options: ["They are savoury, not sweet, often flavoured with soy sauce", "They are much sweeter", "They are always frozen"], answer: 0 },
+          { q: "What can you still find in some towns?", options: ["Shops where senbei are grilled by hand, one by one", "Factories that make only sweets", "Shops with no senbei at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1129-5",
+        title: "How Do We Keep Our Balance?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Think about all the things your body does without you even trying. You can stand on one leg, ride a bicycle, or walk along a narrow path without falling over. You keep your balance automatically, moment by moment. But how does your body know when it is tilting, and how does it stop you from toppling over? The answer lies in a hidden sense that most people never think about.\n\nDeep inside each of your ears, beyond the part you hear with, is a tiny and remarkable system that controls your balance. It is made of small, looping tubes and little chambers, all filled with fluid.\n\nHere is the clever part. When you move your head, this fluid moves too, sloshing gently inside the tubes. Inside, there are tiny, sensitive hairs that feel the fluid moving. From the way the fluid flows, these sensors can tell your brain exactly how your head is tilting and turning, whether you are leaning forward, nodding, or spinning around.\n\nYour brain combines this information with what your eyes see and what your feet feel on the ground. In an instant, it works out your position and sends quick messages to your muscles, telling them to make tiny adjustments to keep you upright.\n\nThis all happens so fast and so automatically that we never notice it, until something goes wrong. This is also why spinning around quickly can make you feel dizzy: the fluid keeps moving even after you stop, confusing your brain for a moment.\n\nSo keeping your balance is a quiet miracle, performed every second by a hidden sense deep inside your ears.",
+        summaryJa: "私たちはどうやってバランスを保つのかについて。意識せずに体が行うすべてを考えてみよう。片足で立ち、自転車に乗り、細い道を転ばず歩ける。自動的に、一瞬一瞬バランスを保つ。だが体はどうやって傾いていると分かり、どうやって倒れるのを防ぐのか。答えは、ほとんどの人が考えない隠れた感覚にある。各耳の奥深く、聞くための部分の向こうに、バランスを司る小さく見事な仕組みがある。小さな輪状の管と小部屋でできて、すべて液体で満たされている。ここが巧妙だ。頭を動かすと、この液体も動き、管の中で静かに揺れる。中には液体の動きを感じる小さく敏感な毛がある。液体の流れ方から、これらのセンサーは、頭がどう傾き回っているか、前に傾いているか、うなずいているか、回っているかを脳に正確に伝える。脳はこの情報を、目が見るものと足が地面で感じるものと組み合わせる。一瞬で位置を割り出し、筋肉に素早い指令を送り、わずかな調整をさせて体を起こしたまま保つ。あまりに速く自動的なので、異常が起きるまで気づかない。だから速く回るとめまいがする。止めても液体が動き続け、一瞬脳を混乱させるのだ。耳の奥の隠れた感覚が毎秒行う静かな奇跡だ。",
+        quiz: [
+          { q: "Where is the system that controls our balance?", options: ["Deep inside each ear, beyond the hearing part", "In the stomach", "In the fingertips"], answer: 0 },
+          { q: "How do the balance sensors work?", options: ["Tiny hairs feel fluid moving in looping tubes as the head tilts and turns", "They taste the air", "They count footsteps"], answer: 0 },
+          { q: "Why can spinning around make you feel dizzy?", options: ["The fluid keeps moving even after you stop, confusing your brain", "Your eyes close", "Your ears grow bigger"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-11-28",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is special about each person's fingerprints?", options: ["They are unique; even identical twins differ slightly", "They are all exactly the same", "They change every day"], answer: 0 },
           { q: "What was the most popular idea about why we have fingerprints?", options: ["The ridges help us grip smooth or wet objects, like a tyre's tread", "They make our hands bigger", "They store water"], answer: 0 },
           { q: "What is another interesting idea about the ridges?", options: ["They make our fingertips more sensitive to touch and texture", "They help us see", "They produce heat"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-22",
-    passages: [
-      {
-        id: "d1122-1",
-        title: "What Is a Brand?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Imagine two pairs of shoes sitting side by side. They are made in a similar way and look almost the same. Yet one has a famous name and a well-known symbol on the side, and many people will happily pay much more for it. Why? The answer is one of the most powerful ideas in business: the brand.\n\nA brand is far more than just a company's name or logo. It is the whole identity of a company or product in people's minds. It includes the name, the symbol, the colours, and the style, but also something deeper: the feelings, memories, and promises that customers connect with it. A brand is, in a sense, the reputation of a product.\n\nA strong brand is extremely valuable. When people trust a brand, they feel confident about what they are buying, even before they try it. They expect a certain quality, and this trust makes them likely to choose that product again and again, and to recommend it to others.\n\nBuilding a good brand takes a long time and great care. A company must keep its promises, provide good products, and treat its customers well, year after year. Trust is slowly earned, but it can be quickly lost if a company disappoints its customers.\n\nThis is why companies protect their brands so carefully. A good brand is often worth more than the factories and machines a company owns.\n\nSo a brand is really a relationship of trust between a company and its customers. It is the quiet reason why, faced with two similar products, we so often reach for the name we know.",
-        summaryJa: "ブランドとは何かについて。二足の靴が並んでいると想像しよう。似た作り方で、ほぼ同じに見える。だが一方には有名な名前とよく知られた記号が側面にあり、多くの人は喜んでずっと高く払う。なぜか。答えは商売で最も強力な考えの一つ、ブランドだ。ブランドは単なる会社の名前やロゴをはるかに超える。人々の心の中にある、会社や製品の全体的な独自性だ。名前・記号・色・様式を含むが、より深いもの、客がそれと結びつける感情・記憶・約束も含む。ある意味、製品の評判だ。強いブランドは非常に価値が高い。人はブランドを信頼すると、試す前でさえ買う物に自信を持てる。一定の品質を期待し、この信頼が何度もその製品を選ばせ、他人に勧めさせる。良いブランドを築くには長い時間と大きな注意が要る。会社は約束を守り、良い製品を提供し、客を大切に扱い続けねばならない。信頼はゆっくり得られるが、客を失望させれば素早く失われる。だから会社はブランドを慎重に守る。会社が持つ工場や機械より価値が高いことも多い。会社と客の信頼の関係だ。",
-        quiz: [
-          { q: "What is a brand?", options: ["The whole identity and reputation of a company or product in people's minds", "Only a company's phone number", "A kind of factory machine"], answer: 0 },
-          { q: "Why is a strong brand valuable?", options: ["People trust it, so they feel confident and choose it again and again", "It makes products break faster", "It hides the product's name"], answer: 0 },
-          { q: "How is a good brand built?", options: ["Slowly, by keeping promises and treating customers well year after year", "Instantly, with one advertisement", "By disappointing customers"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1122-2",
-        title: "How Does a Vacuum Cleaner Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "A vacuum cleaner seems to perform a small miracle. You switch it on, move it across a dusty floor, and the dirt simply vanishes, sucked up and out of sight. It feels as though the machine is pulling the dust towards itself with some invisible force. In a way it is, and the secret lies in a simple but clever use of air.\n\nTo understand it, think about air pressure. The air all around us is constantly pushing on everything, in every direction. Normally we do not notice this, because the pushing is equal on all sides. A vacuum cleaner works by upsetting this balance.\n\nInside the machine is a fan, spun quickly by an electric motor. This fan pushes air out of the back of the vacuum cleaner. As air is pushed out, the space inside the machine is left with less air than before. This means the air pressure inside becomes lower than the normal air pressure outside.\n\nNow nature tries to fix the balance. The higher-pressure air outside rushes in to fill the low-pressure space inside, pushing its way through the only opening: the nozzle on the floor. This fast-moving stream of air rushes into the machine, and it carries loose dust and dirt along with it, just as a strong wind carries leaves.\n\nInside the vacuum cleaner, the air passes through a bag or a filter. This traps the dust, while letting the clean air flow on and out of the back.\n\nSo a vacuum cleaner does not really suck. It simply lowers the air pressure inside, and lets the pushing air of the whole world sweep the dust away.",
-        summaryJa: "掃除機の仕組みについて。掃除機は小さな奇跡を行うように見える。スイッチを入れ、ほこりだらけの床の上を動かすと、汚れは単に消え、吸い込まれて見えなくなる。機械が目に見えない力でほこりを引き寄せているかのようだ。ある意味その通りで、秘密は空気の単純だが巧妙な利用にある。理解するには気圧を考えよう。周りの空気は常にあらゆるものをあらゆる方向に押している。普段気づかないのは、押す力が全方向で等しいからだ。掃除機はこの均衡を崩して働く。機械の中には、電動機で素早く回る羽根（ファン）がある。この羽根が空気を掃除機の後ろから押し出す。空気が押し出されると、機械の中は前より空気が少なくなる。つまり内部の気圧が外の普通の気圧より低くなる。すると自然が均衡を直そうとする。外の高い気圧の空気が、内部の低圧の空間を満たそうと勢いよく入り込み、唯一の開口部、床のノズルを通って押し入る。この速く動く空気の流れが機械へ突入し、強い風が葉を運ぶように、ゆるんだほこりや汚れを一緒に運ぶ。中で空気は袋やフィルターを通り、ほこりが捕らえられ、清浄な空気は後ろへ流れ出る。実は「吸う」のでなく、内部の気圧を下げるのだ。",
-        quiz: [
-          { q: "What does a vacuum cleaner's fan do?", options: ["It pushes air out of the back, lowering the air pressure inside", "It blows cold air on the floor", "It heats the dust"], answer: 0 },
-          { q: "Why does air rush into the nozzle?", options: ["Higher-pressure air outside rushes in to fill the low-pressure space inside", "The dust pulls it in", "The floor pushes it"], answer: 0 },
-          { q: "What traps the dust inside the machine?", options: ["A bag or a filter, while clean air flows out the back", "A magnet", "A small fire"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1122-3",
-        title: "What Is a Refugee?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Most people live their whole lives in or near the place where they were born. But sometimes, through no fault of their own, people are forced to leave their homes and even their countries, simply to survive. A person who is forced to flee their own country to escape serious danger is called a refugee.\n\nWhat makes someone a refugee is that they cannot safely stay at home. They may be fleeing a war that has destroyed their town, or they may be in danger because of who they are or what they believe. For such people, leaving is not a choice but a desperate necessity. They often must go quickly, carrying only what they can hold, leaving behind their homes, their jobs, and sometimes their families.\n\nThe journey of a refugee is usually very hard and dangerous. When they reach another country, they arrive with almost nothing, in a place where the language and customs may be strange to them. They need the most basic things: shelter, food, safety, and a chance to rebuild their lives.\n\nThis is why the world has agreed on an important idea: that refugees deserve protection and help. International organisations and many countries work to provide safe places to stay, food, and medical care. The hope is to give refugees a chance to live in safety until they can either return home or build a new life.\n\nBeing a refugee is not a choice, and it can happen to ordinary people anywhere, if their world suddenly falls apart. Helping them reflects a simple, shared belief: that everyone, everywhere, deserves to live in safety.",
-        summaryJa: "難民とは何かについて。多くの人は生まれた場所やその近くで一生を過ごす。だが時に、自らの過失でなく、人々は生き延びるためだけに、家、さらには国を離れることを強いられる。深刻な危険から逃れるため自国から逃げざるを得ない人を難民という。難民たらしめるのは、安全に家にとどまれないことだ。町を破壊した戦争から逃げているかもしれず、何者であるか・何を信じるかゆえに危険にさらされているかもしれない。そうした人々にとって、去ることは選択でなく切実な必要だ。しばしば急いで、持てる物だけを携え、家・仕事・時に家族を後に残して行かねばならない。難民の旅はたいてい非常に厳しく危険だ。別の国に着くと、ほとんど何も持たず、言葉も習慣も馴染みのない場所に降り立つ。最も基本的なもの、住まい・食料・安全、そして生活を立て直す機会が要る。だから世界は重要な考えに合意した。難民は保護と助けに値するということだ。国際機関や多くの国が、安全な滞在先・食料・医療の提供に努める。難民が安全に暮らせるよう願ってのことだ。誰もがどこでも安全に生きるに値するという信念を映す。",
-        quiz: [
-          { q: "What is a refugee?", options: ["A person forced to flee their own country to escape serious danger", "A person on a holiday trip", "A kind of soldier"], answer: 0 },
-          { q: "Why do refugees leave their homes?", options: ["It is a desperate necessity to survive, not a free choice", "They simply want a change of scene", "They are bored"], answer: 0 },
-          { q: "What important idea has the world agreed on?", options: ["That refugees deserve protection and help", "That refugees should be ignored", "That no one should ever move"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1122-4",
-        title: "Geiko and Maiko: Keepers of Japanese Tradition",
-        level: "★★☆",
-        genre: "日本",
-        text: "In the old streets of Kyoto, if you are lucky, you may catch a glimpse of a striking figure: a woman in a beautiful kimono, with an elegant hairstyle and graceful movements, walking quietly to an evening appointment. She is a geiko, or as she is more widely known outside Kyoto, a geisha. A geiko is a highly trained artist, a keeper of traditional Japanese arts.\n\nMany people misunderstand what a geiko is. She is, above all, a professional entertainer and artist, who has spent years mastering traditional skills. These skills include classical Japanese dance, playing traditional musical instruments, singing, and the gentle art of conversation. Her job is to bring beauty, culture, and a warm, refined atmosphere to the gatherings she attends.\n\nBecoming a geiko takes many years of dedicated training. A young woman who is still learning is called a maiko, an apprentice. A maiko can often be recognised by her especially colourful kimono and elaborate hairstyle. She lives and trains in a special house, learning her arts from older, experienced women, step by careful step.\n\nThis world is built on tradition, discipline, and respect. The arts that geiko and maiko perform have been passed down, almost unchanged, for hundreds of years.\n\nToday, there are far fewer geiko than in the past, which makes them even more precious. They are living keepers of a beautiful and ancient culture, carrying the refined arts of old Japan gracefully into the modern world, one careful step, one song, and one dance at a time.",
-        summaryJa: "芸妓と舞妓、日本の伝統の担い手について。京都の古い街で、運が良ければ、印象的な姿を垣間見るかもしれない。美しい着物をまとい、優雅な髪型と上品な所作で、夕方のお座敷へ静かに歩く女性だ。彼女は芸妓、京都の外では芸者としてより広く知られる。芸妓は高度に訓練された芸術家で、日本の伝統芸能の担い手だ。多くの人は芸妓を誤解している。彼女は何より専門の芸人であり芸術家で、何年もかけて伝統の技を習得した人だ。その技には、古典日本舞踊、伝統楽器の演奏、歌、そして会話という穏やかな芸が含まれる。仕事は、出席する集まりに美・文化・温かく洗練された雰囲気をもたらすことだ。芸妓になるには何年もの熱心な修業が要る。まだ学んでいる若い女性は舞妓、見習いと呼ばれる。舞妓は特に色鮮やかな着物と凝った髪型でよく見分けられる。特別な置屋で暮らし修業し、年上の経験ある女性から一歩ずつ芸を学ぶ。この世界は伝統・規律・敬意の上に築かれる。芸は何百年もほぼ変わらず受け継がれてきた。今日、昔よりずっと少なく、一層貴重だ。古い日本の洗練された芸を現代へ優雅に運ぶ、生きた担い手だ。",
-        quiz: [
-          { q: "What is a geiko, above all?", options: ["A highly trained professional entertainer and artist of traditional arts", "A kind of cook", "A sports player"], answer: 0 },
-          { q: "What skills does a geiko master?", options: ["Classical dance, traditional music, singing, and the art of conversation", "Flying planes", "Building houses"], answer: 0 },
-          { q: "What is a 'maiko'?", options: ["An apprentice, a young woman still learning to become a geiko", "A retired geiko", "A type of kimono"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1122-5",
-        title: "Why Do We Get Goosebumps?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "It happens in a flash. A cold wind blows, or a piece of music gives you a thrill, and suddenly the skin on your arms is covered in tiny bumps, and the little hairs stand up on end. We call these goosebumps. They appear on their own, without us choosing them. But what are they, and why does our body make them?\n\nEach tiny bump forms around the root of a single hair. Attached to the base of every hair on your body is a very small muscle. When this muscle tightens, it pulls the hair upright and creates a little bump on the skin. When thousands of these tiny muscles tighten at once, your skin is covered in goosebumps.\n\nBut why does this happen? The surprising answer is that goosebumps are mostly a leftover from our distant ancestors, who were much hairier than we are today. For a furry animal, raising the hairs is very useful. In the cold, raised fur traps a thicker layer of warm air, like fluffing up a blanket, helping the animal stay warm. When facing an enemy, raised fur makes the animal look bigger and more frightening.\n\nHumans have kept this same reaction, even though we have lost most of our fur. So when you feel cold or afraid, your body still tries to fluff up a coat of fur that is no longer there.\n\nInterestingly, we also get goosebumps from strong emotions, like beautiful music or a powerful memory. So goosebumps are a curious little echo of our animal past, written quietly on our skin.",
-        summaryJa: "なぜ鳥肌が立つのかについて。それは一瞬で起こる。冷たい風が吹く、あるいは音楽に感動すると、突然腕の肌が小さな粒で覆われ、細い毛が逆立つ。これを鳥肌という。自分で選ばずひとりでに現れる。だがこれは何で、なぜ体は作るのか。各小さな粒は一本の毛の根の周りにできる。体のすべての毛の根元には、とても小さな筋肉が付いている。この筋肉が縮むと毛を直立させ、肌に小さな粒を作る。何千ものこの小さな筋肉が一度に縮むと、肌は鳥肌で覆われる。だがなぜ起こるのか。意外な答えは、鳥肌が主に、今の私たちよりずっと毛深かった遠い祖先の名残だということだ。毛むくじゃらの動物にとって毛を立てるのはとても役立つ。寒さでは、立った毛が温かい空気の厚い層を閉じ込め、毛布をふくらませるように体を温める。敵に対しては、立った毛が体を大きく恐ろしく見せる。人間はほとんどの毛を失ったのに同じ反応を保っている。だから寒さや恐れを感じると、体はもうない毛皮をなおふくらませようとする。美しい音楽や強い記憶など強い感情でも鳥肌が立つ。動物だった過去の興味深い名残だ。",
-        quiz: [
-          { q: "What creates each goosebump?", options: ["A tiny muscle at the base of a hair tightening and pulling it upright", "A drop of water on the skin", "A small insect"], answer: 0 },
-          { q: "Why do we get goosebumps, according to the passage?", options: ["It is mostly a leftover from our hairier ancestors", "To make us taller", "To clean the skin"], answer: 0 },
-          { q: "How did raised fur help a furry animal?", options: ["It trapped warm air in the cold and made the animal look bigger to enemies", "It helped it swim", "It made it invisible"], answer: 0 }
         ]
       }
     ]
