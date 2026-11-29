@@ -247,7 +247,19 @@ KE_DATA.extraSentences = [
   { id: "w2647-s09", ja: "ご協力に感謝いたします。", en: "I appreciate your cooperation.", note: "appreciate = 感謝する" },
   { id: "w2647-s10", ja: "念のため控えを取っておきます。", en: "I'll keep a copy, just to be safe.", note: "keep a copy = 控えを取る" },
   { id: "w2647-s11", ja: "そろそろお時間でしょうか。", en: "Are we about out of time?", note: "out of time = 時間切れ" },
-  { id: "w2647-s12", ja: "本日はありがとうございました。", en: "Thank you for your time today.", note: "Thank you for your time = お時間をありがとうございます" }
+  { id: "w2647-s12", ja: "本日はありがとうございました。", en: "Thank you for your time today.", note: "Thank you for your time = お時間をありがとうございます" },
+  { id: "w2648-s01", ja: "まずは結論からお伝えします。", en: "Let me tell you the conclusion first.", note: "conclusion = 結論" },
+  { id: "w2648-s02", ja: "ここまででご理解いただけましたでしょうか。", en: "Does that make sense so far?", note: "make sense = 理解できる・筋が通る" },
+  { id: "w2648-s03", ja: "その件は一度持ち帰って検討します。", en: "Let me take that back and think it over.", note: "take back = 持ち帰る" },
+  { id: "w2648-s04", ja: "スケジュールを前倒しできますか。", en: "Could we move the schedule up?", note: "move up = 前倒しする" },
+  { id: "w2648-s05", ja: "詳細を詰めていきましょう。", en: "Let's work out the details.", note: "work out = 詰める・まとめる" },
+  { id: "w2648-s06", ja: "念のため、一点だけ補足させてください。", en: "Just one more thing I'd like to add.", note: "add = 補足する" },
+  { id: "w2648-s07", ja: "ご期待に沿えず申し訳ありません。", en: "I'm sorry we fell short of your expectations.", note: "fall short of = 及ばない・期待を下回る" },
+  { id: "w2648-s08", ja: "追って正式にご連絡いたします。", en: "I'll contact you officially in due course.", note: "in due course = 追って・そのうち" },
+  { id: "w2648-s09", ja: "その前提で進めてよろしいですか。", en: "May I proceed on that assumption?", note: "assumption = 前提・仮定" },
+  { id: "w2648-s10", ja: "一旦ここで区切りましょう。", en: "Let's pause here for now.", note: "pause = 区切る・中断する" },
+  { id: "w2648-s11", ja: "お手数ですが、ご確認をお願いします。", en: "Sorry to trouble you, but please check this.", note: "sorry to trouble you = お手数ですが" },
+  { id: "w2648-s12", ja: "良いお年をお迎えください。", en: "I hope you have a happy New Year.", note: "happy New Year = 良いお年を" }
 ];
 
 /* 型・表現の追加（phrases.js の items と同スキーマ: {id, en, ja, tip}） */
@@ -331,7 +343,15 @@ KE_DATA.extraPhrases = [
   { id: "w2646-p05", en: "Let's touch base next week.", ja: "来週、状況を確認し合いましょう。", tip: "touch base = 連絡を取り合う" },
   { id: "w2646-p06", en: "Let's not reinvent the wheel.", ja: "一から作り直す必要はありません。", tip: "reinvent the wheel = 無駄に一からやり直す" },
   { id: "w2646-p07", en: "Let's take this offline.", ja: "この件は後で個別に話しましょう。", tip: "take offline = 別途話す" },
-  { id: "w2646-p08", en: "Let's keep our options open.", ja: "選択肢は残しておきましょう。", tip: "keep options open = 可能性を残す" }
+  { id: "w2646-p08", en: "Let's keep our options open.", ja: "選択肢は残しておきましょう。", tip: "keep options open = 可能性を残す" },
+  { id: "w2648-p01", en: "Let's get the ball rolling.", ja: "では始めましょう（物事を動かしましょう）。", tip: "get the ball rolling = 着手する" },
+  { id: "w2648-p02", en: "I'll keep you posted.", ja: "追って状況をお知らせします。", tip: "keep you posted = 随時報告する" },
+  { id: "w2648-p03", en: "Let's touch on that briefly.", ja: "その点に少しだけ触れておきましょう。", tip: "touch on = 軽く触れる" },
+  { id: "w2648-p04", en: "That's beyond my control.", ja: "それは私の力の及ぶ範囲外です。", tip: "beyond one's control = 制御できない" },
+  { id: "w2648-p05", en: "Let's break it down step by step.", ja: "一歩ずつ分解して考えましょう。", tip: "break down = 細かく分ける" },
+  { id: "w2648-p06", en: "I'd appreciate your feedback.", ja: "ご意見をいただけると助かります。", tip: "feedback = 意見・感想" },
+  { id: "w2648-p07", en: "Let's wrap up for today.", ja: "今日はこの辺りで締めましょう。", tip: "wrap up = 締めくくる" },
+  { id: "w2648-p08", en: "I'll get back to you on that.", ja: "その件は改めてご連絡します。", tip: "get back to you = 追って返答する" }
 ];
 
 /* シャドーイングの追加スクリプト（shadowing.js と同スキーマ） */
@@ -695,6 +715,24 @@ KE_DATA.extraShadowing = [
       { s: "A", en: "All right. Thank you for checking.", ja: "わかりました。確認してくださってありがとうございます。" },
       { s: "B", en: "I'm very sorry for the inconvenience. Please let us know if there's anything else.", ja: "ご不便をおかけして大変申し訳ございません。他に何かございましたらお知らせください。" }
     ]
+  },
+  {
+    id: "w2648-sh1",
+    title: "会議後の次のステップ確認",
+    level: "★★☆",
+    description: "打ち合わせの終わりに、決まったことと各自の担当、次回の予定を確認し合う場面。",
+    lines: [
+      { s: "A", en: "Before we finish, let's quickly go over what we decided.", ja: "終わる前に、決まったことを手早く確認しましょう。" },
+      { s: "B", en: "Good idea. So, I'll prepare the first draft of the report.", ja: "いいですね。では、私が報告書の初稿を用意します。" },
+      { s: "A", en: "Right. And I'll contact the client to confirm the budget.", ja: "はい。私はクライアントに連絡して予算を確認します。" },
+      { s: "B", en: "When do you need the draft by?", ja: "初稿はいつまでに必要ですか？" },
+      { s: "A", en: "Could you send it to me by Thursday?", ja: "木曜までに送ってもらえますか？" },
+      { s: "B", en: "Thursday should be fine. I'll do my best.", ja: "木曜で大丈夫そうです。最善を尽くします。" },
+      { s: "A", en: "Thanks. Let's also set a date for our next meeting.", ja: "ありがとう。次回の会議の日取りも決めましょう。" },
+      { s: "B", en: "How about the same time next week?", ja: "来週の同じ時間はいかがですか？" },
+      { s: "A", en: "That works for me. I'll send an invitation.", ja: "それで大丈夫です。招待を送ります。" },
+      { s: "B", en: "Great. Thank you, everyone, for a productive meeting.", ja: "いいですね。皆さん、実りある会議をありがとうございました。" }
+    ]
   }
 ];
 
@@ -939,6 +977,18 @@ KE_DATA.extraPrep = [
   {
     id: "w2647-t03", ja: "親は子どもに早いうちからスマートフォンを持たせるべきだと思いますか？", en: "Should parents give children a smartphone at an early age?",
     sample: { point: "I think children can have a smartphone, but not too early, and always with clear rules.", reason: "The main reason is that a phone can help children stay safe and learn, yet too much screen time can harm their sleep, study, and real friendships.", example: "For example, a simple phone may help a child contact their parents on the way home, but giving a very young child full internet access can expose them to things they are not ready for.", point2: "So rather than a fixed age, what matters most is choosing the right time and setting sensible limits." }
+  },
+  {
+    id: "w2648-t01", ja: "オフィスは完全なペーパーレス化を目指すべきだと思いますか？", en: "Should offices try to become completely paperless?",
+    sample: { point: "I think offices should reduce paper greatly, but completely paperless may be going too far.", reason: "The main reason is that digital documents save space, money, and trees, and are easy to search, yet some tasks are still faster or clearer on paper.", example: "For example, sharing a report as a file is quick and green, but during a long meeting, many people still find it easier to read and mark up a printed page.", point2: "So aiming for mostly paperless is wise, while keeping paper for the few cases where it truly helps." }
+  },
+  {
+    id: "w2648-t02", ja: "オンライン会議は対面の会議に取って代わるべきだと思いますか？", en: "Should online meetings replace face-to-face meetings?",
+    sample: { point: "I think online meetings are excellent for many purposes, but they should not completely replace meeting in person.", reason: "The main reason is that online meetings save travel time and money and connect people far apart, yet meeting in person builds trust and makes it easier to read how others really feel.", example: "For example, a quick weekly update works perfectly online, but an important first meeting with a new client is often far more successful face to face.", point2: "So the best approach is to use online meetings for everyday work and save in-person meetings for when the human connection really matters." }
+  },
+  {
+    id: "w2648-t03", ja: "子どもは早いうちから外国語を学び始めるべきだと思いますか？", en: "Should children start learning a foreign language at an early age?",
+    sample: { point: "Yes, I believe starting a foreign language early is usually a great advantage for children.", reason: "The main reason is that young children pick up new sounds and languages very naturally, often more easily than adults, and early exposure builds confidence.", example: "For example, a child who hears and plays in another language from a young age often speaks it with a natural accent that is much harder to gain later in life.", point2: "So as long as the learning is fun and does not add too much pressure, an early start can give children a valuable lifelong skill." }
   }
 ];
 
