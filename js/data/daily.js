@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-01",
+    passages: [
+      {
+        id: "d1201-1",
+        title: "What Is Advertising?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Every day, almost everywhere you look, someone is trying to tell you about a product. You see posters on the street, videos before an online clip, bright signs in shop windows, and messages on your phone. All of these are examples of advertising. But what exactly is it, and why do companies spend so much money on it?\n\nAdvertising is the way companies tell people about their products or services, and try to persuade them to buy. When a company makes something new, a problem appears: how will anyone know that it exists? A wonderful product is useless if nobody has ever heard of it. Advertising solves this problem by spreading the message far and wide.\n\nGood advertising usually tries to do a few things. First, it makes people aware that a product exists. Second, it explains why the product might be useful or enjoyable. And third, it tries to make the product feel attractive, so that people want it and remember its name.\n\nCompanies advertise in many places: on television, on websites, in newspapers, on buses, and on social media. They often pay famous people to use their products, or create catchy songs and clever pictures to catch our attention.\n\nOf course, as customers, it is wise to think carefully. Advertising shows us the best side of a product, not its faults. A smart shopper enjoys the clever ideas but still asks, \"Do I really need this?\"\n\nSo advertising is simply the art of telling people about products, and gently persuading them. It is a powerful and unavoidable part of the modern world.",
+        summaryJa: "広告とは何かについて。ほぼどこを見ても、毎日、誰かがあなたに商品を伝えようとしている。街のポスター、オンライン動画の前の映像、店先の明るい看板、電話に届くメッセージ。すべて広告の例だ。だが広告とは正確には何で、なぜ会社はそれに多額を使うのか。広告とは、会社が人々に自社の商品やサービスを伝え、買うよう説得しようとする方法だ。会社が新しいものを作ると、問題が生じる。それが存在すると誰が知るのか。素晴らしい商品も、誰も聞いたことがなければ役に立たない。広告はこの問題を、遠く広くメッセージを広めて解決する。よい広告はたいてい幾つかのことをしようとする。第一に、商品の存在に気づかせる。第二に、なぜ役立つか楽しいかを説明する。第三に、商品を魅力的に感じさせ、人々が欲しがり名前を覚えるようにする。会社はテレビ、ウェブサイト、新聞、バス、交流サイトなど多くの場で広告する。有名な人に商品を使ってもらったり、覚えやすい歌や巧みな絵で注意を引いたりする。もちろん、客として慎重に考えるのが賢い。広告は商品の最もよい面を見せ、欠点は見せない。賢い買い手は巧みな工夫を楽しみつつ、「本当にこれが要るか」と問う。広告とは、人々に商品を伝え、やさしく説得する技だ。現代世界の強力で避けがたい一部だ。",
+        quiz: [
+          { q: "What is advertising?", options: ["The way companies tell people about products and persuade them to buy", "A way to make products for free", "A kind of tax"], answer: 0 },
+          { q: "What problem does advertising solve for a new product?", options: ["Letting people know the product exists", "Making the product cheaper to build", "Removing all its faults"], answer: 0 },
+          { q: "What does the passage say a smart shopper does?", options: ["Enjoys the clever ideas but still asks if they really need it", "Buys everything advertised", "Never looks at any advertising"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1201-2",
+        title: "How Does a Zipper Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Look at a jacket, a bag, or a pair of trousers, and you will probably find a zipper. With a single easy pull, it joins two edges together tightly, and with another pull, it opens them again. It is one of the most common and useful inventions in the world. But how does this simple-looking device actually work?\n\nThe secret of the zipper lies in its teeth. Along each of the two sides, there is a row of small teeth, usually made of metal or plastic. If you look closely, you will see that each tooth has a little bump on top and a small hollow underneath. The teeth on the two sides are designed to fit neatly into each other, like tiny hooks.\n\nBut the teeth cannot join by themselves. That is the job of the little part you hold and pull, called the slider. Inside the slider are clever, Y-shaped channels. As you pull the slider up, it guides the two rows of teeth together and presses them so that each tooth locks firmly into the space between two teeth on the other side.\n\nWhen you pull the slider down instead, the channels inside do the opposite. They gently force the locked teeth apart again, and the zipper opens.\n\nSo a zipper works by hooking two rows of teeth together, one pair at a time, guided by the moving slider. The next time you zip up your coat on a cold day, you can admire the simple but brilliant engineering working right under your fingers.",
+        summaryJa: "ファスナー（ジッパー）の仕組みについて。上着やかばん、ズボンを見れば、たいていファスナーが見つかる。一度さっと引くだけで二つの縁をぴたりと合わせ、もう一度引けばまた開く。世界で最も一般的で便利な発明の一つだ。だがこの単純に見える装置はどう働くのか。ファスナーの秘密は歯にある。二つの側それぞれに、小さな歯の列が並ぶ。たいてい金属か樹脂だ。よく見ると、各歯は上に小さな突起、下に小さなくぼみがある。二側の歯は、小さな鉤のように、互いにきちんとはまるよう作られている。だが歯だけでは合わさらない。それが、手で持って引く小さな部分、スライダーの仕事だ。スライダーの中には巧妙なY字の通り道がある。スライダーを上へ引くと、二列の歯を導いて合わせ、押しつけ、各歯が反対側の二歯の間の空間にしっかりはまる。代わりにスライダーを下へ引くと、中の通り道が逆を行う。かみ合った歯をやさしく引き離し、ファスナーが開く。ファスナーは、動くスライダーに導かれ、二列の歯を一対ずつかみ合わせて働く。寒い日に上着を閉めるとき、指の下で働く単純だが見事な工学に感心できる。",
+        quiz: [
+          { q: "Where does the secret of the zipper lie?", options: ["In its two rows of small teeth that hook together", "In a hidden battery", "In a small magnet"], answer: 0 },
+          { q: "What is the job of the slider?", options: ["To guide the teeth together or apart as it moves", "To cut the fabric", "To colour the zipper"], answer: 0 },
+          { q: "What happens when you pull the slider down?", options: ["The channels force the locked teeth apart and the zipper opens", "The teeth lock together more tightly", "Nothing happens at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1201-3",
+        title: "What Do Embassies Do?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "In many capital cities around the world, you can find grand buildings flying the flags of foreign countries. These are embassies. An embassy is an official office that one country keeps in another country. For example, Japan has an embassy in France, and France has an embassy in Japan. But what is the purpose of these offices, and why does nearly every country have them?\n\nAn embassy has several important jobs. Perhaps the most important is to represent its home country and to build a good relationship between the two nations. The leader of an embassy, called an ambassador, speaks for their country, carries messages between the two governments, and works to solve problems peacefully through discussion rather than conflict.\n\nAn embassy also helps its own citizens when they are abroad. Imagine a traveller who loses their passport, or who has a serious emergency in a foreign land. They can go to their country's embassy for help and advice. In this way, the embassy acts like a helpful home base far from home.\n\nEmbassies do other useful work too. They help people from the other country apply to visit, encourage trade and business between the two nations, and share culture, such as art, language, and food.\n\nBecause an embassy represents another country, it is treated with special respect, and its staff follow special international rules.\n\nSo embassies are quiet but vital bridges between nations. Through them, countries talk to one another, help their travelling citizens, and build the friendly ties that keep our connected world running smoothly.",
+        summaryJa: "大使館は何をするのかについて。世界の多くの首都で、外国の旗を掲げた立派な建物が見つかる。これが大使館だ。大使館とは、ある国が別の国に置く公式の事務所だ。例えば日本はフランスに大使館を持ち、フランスは日本に大使館を持つ。だがこの事務所の目的は何で、なぜほぼすべての国が持つのか。大使館には幾つかの重要な仕事がある。おそらく最も重要なのは、母国を代表し、二国間のよい関係を築くことだ。大使館の長、大使と呼ばれる人は、自国を代弁し、二政府の間でメッセージを運び、対立でなく話し合いで問題を平和に解こうと働く。大使館はまた、自国の市民が外国にいるとき助ける。旅行者がパスポートを失くす、外国で重大な緊急事態に遭う、と想像しよう。自国の大使館に助言と助けを求めに行ける。こうして大使館は、家から遠い頼れる拠点のように働く。大使館は他の役立つ仕事もする。相手国の人の訪問申請を助け、二国間の貿易や商いを促し、芸術・言語・食などの文化を分かち合う。大使館は他国を代表するので、特別な敬意で扱われ、職員は特別な国際規則に従う。大使館は国々の間の静かだが不可欠な橋だ。これを通じ、国々は互いに話し、旅する市民を助け、つながった世界を滑らかに保つ友好の絆を築く。",
+        quiz: [
+          { q: "What is an embassy?", options: ["An official office that one country keeps in another country", "A large shopping centre", "A type of airport"], answer: 0 },
+          { q: "How does an embassy help its own citizens abroad?", options: ["It gives help and advice, for example if they lose a passport", "It sells them houses", "It teaches them to fly planes"], answer: 0 },
+          { q: "What is one way an embassy builds good relations?", options: ["The ambassador carries messages and solves problems through discussion", "By closing its doors to everyone", "By starting conflicts"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1201-4",
+        title: "Bonenkai: The Year-End Party",
+        level: "★★☆",
+        genre: "日本",
+        text: "As December arrives in Japan and the year draws to a close, a cheerful custom fills restaurants across the country: the bonenkai. The word bonenkai can be translated as a \"forget-the-year gathering.\" It is a party, usually held in December, where groups of people come together to eat, drink, and happily leave the troubles of the past year behind them.\n\nWho holds these parties? Almost everyone. Companies often hold a bonenkai for their workers, giving colleagues a chance to relax together away from the office. Groups of friends, clubs, and teams hold them too. For many people, December is a busy month filled with several of these gatherings.\n\nThe idea behind the bonenkai is warm and simple. The year may have had its difficulties, its stresses, and its disappointments. The bonenkai is a chance to put all of that aside, to thank one another for the hard work of the year, and to enjoy good food and good company. People laugh, share stories, and look forward to a fresh start in the new year.\n\nA typical bonenkai takes place at a restaurant, with plenty of food and drink shared around a table. The mood is relaxed and friendly, and even people who are usually quite formal at work can chat and laugh freely.\n\nSo the bonenkai is more than just a party. It is a lovely way of closing the year with gratitude and good cheer, releasing old worries, and strengthening the bonds between the people we work and live alongside.",
+        summaryJa: "忘年会について。日本に十二月が来て年が終わりに近づくと、明るい習慣が全国の飲食店を満たす。忘年会だ。忘年会という語は「年を忘れる集まり」と訳せる。たいてい十二月に開かれる宴で、人々が集まって食べ、飲み、過ぎた年の苦労を楽しく後にする。誰がこの宴を開くのか。ほぼ皆だ。会社はよく従業員のために忘年会を開き、同僚が職場を離れて一緒にくつろぐ機会を与える。友人の集まり、クラブ、チームも開く。多くの人にとって十二月は、こうした集まりが幾つも詰まった忙しい月だ。忘年会の背後の考えは温かく単純だ。年には困難や緊張や失望があったかもしれない。忘年会は、それをすべて脇に置き、一年の労を互いに感謝し、よい食事とよい仲間を楽しむ機会だ。人々は笑い、話を分かち合い、新年の新たな始まりを楽しみにする。典型的な忘年会は飲食店で、食べ物と飲み物を卓の周りで分け合って行う。雰囲気はくつろいで親しげで、職場では堅い人も自由に話し笑える。忘年会は宴以上だ。感謝と上機嫌で年を閉じ、古い心配を手放し、共に働き暮らす人との絆を強める素敵な方法だ。",
+        quiz: [
+          { q: "What does the word 'bonenkai' mean?", options: ["A 'forget-the-year gathering'", "A spring flower festival", "A type of exam"], answer: 0 },
+          { q: "When is a bonenkai usually held?", options: ["In December, as the year draws to a close", "In early spring", "In the middle of summer"], answer: 0 },
+          { q: "What is the main idea behind a bonenkai?", options: ["To leave the year's troubles behind and thank one another", "To start a new business", "To compete for prizes"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1201-5",
+        title: "How Do Snowflakes Form?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "On a cold winter day, you might catch a single snowflake on your glove and notice something amazing: it is a tiny, perfect star of ice, with six delicate arms. People often say that no two snowflakes are exactly alike. But how are these beautiful shapes created, high up in the clouds?\n\nA snowflake begins its life inside a cloud, where the air is very cold and full of tiny drops of water and water vapour. For a snowflake to start, it needs something tiny to form around, often a microscopic speck of dust. Water vapour freezes onto this speck, creating a very small crystal of ice.\n\nHere is the key to the snowflake's beauty. Because of the way water molecules join together when they freeze, ice crystals naturally grow with six sides. This is why almost every snowflake has six arms.\n\nAs the tiny crystal is blown around the cloud, more water vapour freezes onto it, and it slowly grows larger. Its exact shape depends on the temperature and the amount of moisture it passes through on its journey. Since every snowflake takes a slightly different path, each one grows into a slightly different pattern. That is why they all look unique.\n\nWhen the crystal finally becomes heavy enough, it falls gently to the ground as a snowflake.\n\nSo each snowflake is a tiny record of its own journey through the clouds. The next time snow falls, remember that every single flake is a small, six-sided work of natural art.",
+        summaryJa: "雪の結晶はどうできるのかについて。寒い冬の日、手袋に一片の雪を受け、驚くべきものに気づくかもしれない。小さく完全な氷の星で、六本の繊細な腕がある。二つの雪の結晶はまったく同じではない、とよく言われる。だがこの美しい形は、雲の高い所でどう作られるのか。雪の結晶は雲の中で生を始める。そこは空気がとても冷たく、小さな水滴と水蒸気に満ちている。結晶が始まるには、周りに形づくる何か小さなもの、しばしば目に見えぬ塵の粒が要る。水蒸気がこの粒に凍りつき、とても小さな氷の結晶ができる。ここが結晶の美しさの鍵だ。水の分子が凍るとき結びつく仕方のため、氷の結晶は自然に六つの側で育つ。だからほぼすべての雪の結晶に六本の腕がある。小さな結晶が雲の中を吹き回されるうち、さらに水蒸気が凍りつき、ゆっくり大きくなる。その正確な形は、旅の途中で通る温度と湿りの量による。どの結晶もわずかに違う道を行くので、それぞれわずかに違う模様に育つ。だから皆、唯一に見える。結晶がついに十分重くなると、雪として地にそっと落ちる。各結晶は、雲を抜けた自らの旅の小さな記録だ。次に雪が降るとき、一片一片が小さな六角形の自然の芸術だと思い出そう。",
+        quiz: [
+          { q: "What does a snowflake need to start forming around?", options: ["Something tiny, often a microscopic speck of dust", "A drop of oil", "A piece of metal"], answer: 0 },
+          { q: "Why do almost all snowflakes have six arms?", options: ["Because of the way water molecules join when they freeze", "Because people cut them that way", "Because of the colour of the cloud"], answer: 0 },
+          { q: "Why does each snowflake look unique?", options: ["Each one takes a slightly different path and grows a different pattern", "They are all painted by hand", "They are all exactly the same"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-11-30",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is the job of the tears that are always there?", options: ["Keeping the surface of the eye wet and healthy", "Making us sad", "Cleaning the floor"], answer: 0 },
           { q: "What is special about emotional tears?", options: ["Humans appear to be the only animals that cry from emotion", "All animals cry from emotion", "They are not real tears"], answer: 0 },
           { q: "What is one idea about why we cry emotionally?", options: ["Crying is a signal that we need comfort and support from others", "Crying makes us taller", "Crying has no purpose at all"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-24",
-    passages: [
-      {
-        id: "d1124-1",
-        title: "What Is a Loan?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Sometimes a person or a business needs a large amount of money that they do not yet have. A young couple may want to buy a house, or a baker may want to open a new shop. Saving up the full amount could take many years, by which time the chance may be gone. For situations like these, there is a very useful tool: the loan.\n\nA loan is simply an amount of money that is borrowed, usually from a bank, and must be paid back over time. The person who borrows receives the money they need right away. In return, they promise to repay it, usually in small, regular amounts over months or years.\n\nBut the borrower must pay back more than they borrowed. The extra amount is called interest, and it is the cost of borrowing the money. It is how the bank earns a profit for lending, and for taking the risk that the loan might not be repaid.\n\nLoans can be very helpful. They allow people to buy important things, like a home, or to start a business that can earn money in the future. In this way, a loan lets you use money now and pay for it gradually, from the income you earn later.\n\nHowever, loans must be used carefully. Because of the interest, borrowing is never free, and borrowing too much can become a heavy burden. If a person cannot make their repayments, they can get into serious trouble.\n\nSo a loan is a powerful tool. Used wisely, it opens doors that savings alone could not. Used carelessly, it can become a weight that is hard to carry.",
-        summaryJa: "ローン（融資・借入）とは何かについて。人や企業が、まだ持っていない大きなお金を必要とすることがある。若い夫婦が家を買いたい、パン屋が新しい店を開きたいなど。全額を貯めるには何年もかかり、その頃には好機が去っているかもしれない。こうした状況のため、とても役立つ道具がある。ローンだ。ローンとは単に、たいてい銀行から借りて、時間をかけて返さねばならないお金だ。借りる人は必要なお金をすぐ受け取る。見返りに、たいてい数か月から数年かけて少しずつ定期的に返すと約束する。だが借り手は借りた以上を返さねばならない。この追加分を利子（金利）といい、お金を借りる費用だ。銀行が貸すこと、そして返されない危険を負うことで利益を得る仕組みだ。ローンはとても役立つ。家など大切な物を買ったり、将来お金を生む事業を始めたりできる。今お金を使い、後で稼ぐ収入から少しずつ払えるのだ。だが慎重に使わねばならない。利子ゆえ借りるのは無料でなく、借りすぎると重い負担になる。返済できなければ深刻な事態になりうる。賢く使えば貯金だけでは開けない扉を開くが、不注意だと重荷になる。",
-        quiz: [
-          { q: "What is a loan?", options: ["Money borrowed that must be paid back over time", "Money given for free", "A kind of shop"], answer: 0 },
-          { q: "Why must a borrower pay back more than they borrowed?", options: ["The extra, called interest, is the cost of borrowing the money", "To punish them", "There is no extra to pay"], answer: 0 },
-          { q: "What is a danger of loans?", options: ["Borrowing too much can become a heavy burden that is hard to repay", "They are always completely free", "They can never be repaid at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1124-2",
-        title: "How Does a Pump Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Water does not naturally flow uphill. Yet in our modern world, water travels up into tall buildings, out of deep wells, and through long pipes to reach our homes. How is this possible? The answer is a quiet, essential machine that works tirelessly behind the scenes: the pump. A pump is simply a device for moving liquids, or sometimes gases, from one place to another.\n\nThere are many kinds of pump, but one common type works using a piston, rather like a bicycle pump for air. Imagine a tube with a tight-fitting piston that can slide up and down inside it, and two small one-way doors, called valves.\n\nWhen the piston is pulled up, it creates an empty, low-pressure space below it. Because nature does not like empty space, water is pushed up into this space from below, through a valve that opens to let it in. At the same time, a second valve stays shut, so no water escapes the wrong way.\n\nWhen the piston is then pushed down, the first valve closes, trapping the water. The pressure forces the second valve open, and the water is pushed out and onward through the pipe. By repeating this up-and-down motion again and again, the pump lifts and moves the water, little by little, continuously.\n\nModern pumps often use spinning parts instead of a piston, but the basic idea is the same: using clever movement and pressure to push a liquid where it would not go on its own.\n\nSo the pump is a hidden hero of modern life, quietly lifting water into our homes and keeping the liquids of our world flowing where we need them.",
-        summaryJa: "ポンプの仕組みについて。水は自然には上へ流れない。だが現代の世界では、水は高い建物へ上がり、深い井戸から出て、長い管を通って家々に届く。どうして可能なのか。答えは舞台裏でたゆまず働く静かで不可欠な機械、ポンプだ。ポンプとは単に、液体（時に気体）をある場所から別の場所へ動かす装置だ。多くの種類があるが、よくある一つはピストンを使い、空気用の自転車の空気入れに似ている。管の中にぴったり合うピストンが上下に滑り、弁という小さな一方通行の扉が二つあると想像しよう。ピストンを引き上げると、その下に空の低圧の空間ができる。自然は空の空間を嫌うので、水が下から弁を通って押し上げられる。同時にもう一つの弁は閉じたままで、水が逆に逃げない。次にピストンを押し下げると最初の弁が閉じて水を閉じ込め、圧力が二つ目の弁を開け、水が管へ押し出される。この上下運動を何度も繰り返し、水を少しずつ連続して持ち上げ動かす。現代のポンプはピストンの代わりに回転部品をよく使うが、基本の考えは同じだ。巧妙な動きと圧力で、自力では行かない所へ液体を押す。現代生活の隠れた立役者だ。",
-        quiz: [
-          { q: "What is a pump?", options: ["A device for moving liquids or gases from one place to another", "A kind of water bottle", "A type of pipe only"], answer: 0 },
-          { q: "What happens when the piston is pulled up?", options: ["A low-pressure space forms, and water is pushed up into it through a valve", "The water freezes", "Nothing happens"], answer: 0 },
-          { q: "What is the basic idea of a pump?", options: ["Using clever movement and pressure to push a liquid where it would not go alone", "Making water flow uphill by magic", "Heating water until it rises"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1124-3",
-        title: "What Is a Border?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "If you look at a map of the world, you will see it divided into many countries, each marked by a line around it. These lines are borders, the official edges that separate one country from another. On one side of the line, you are in one nation, with its own government, laws, and language. Take a step across, and you may be in a completely different country.\n\nBut borders are not natural things. The Earth itself has no lines drawn on it. Borders are created by people, through agreements between nations, and sometimes they have taken a very long time to decide.\n\nHow are borders chosen? Often, they follow natural features of the land. A great river or a tall mountain range makes a clear and convenient dividing line between two countries. In other places, borders are straight lines, simply agreed upon and drawn on a map.\n\nAt most borders, there are official crossing points, where travellers must stop. Here, guards may check people's passports, the documents that prove who they are and which country they belong to. This allows countries to know who is entering and leaving.\n\nBorders can be peaceful and open, with people and goods crossing freely and in friendship. Sadly, borders have also sometimes been places of disagreement, when two countries cannot agree on exactly where the line should be.\n\nIn the end, a border is more than just a line on a map. It marks where one community's rules end and another's begin. Understanding borders helps us understand how our world is organised into the many different nations that share it.",
-        summaryJa: "国境とは何かについて。世界地図を見ると、多くの国に分かれ、各国が周りの線で囲まれている。この線が国境、一国を別の国から隔てる公式の縁だ。線の一方では、独自の政府・法律・言語を持つある国にいる。一歩越えれば、まったく別の国にいるかもしれない。だが国境は自然のものではない。地球自体に線は描かれていない。国境は人が、国家間の合意によって作り、時に決めるのに非常に長い時間がかかった。国境はどう選ばれるのか。しばしば土地の自然の特徴に沿う。大きな川や高い山脈は、二国の明確で便利な境界線になる。他の場所では、国境は単に合意して地図に引いた直線のこともある。多くの国境には公式の通過地点があり、旅人は止まらねばならない。ここで警備員が、誰でどの国に属するかを証明する書類、パスポートを調べることがある。これで国は誰が出入りするか把握できる。国境は平和で開かれ、人や物が自由に友好的に行き来することもある。残念ながら、二国が線の位置で合意できないとき、争いの場になったこともある。国境は地図上の線以上で、ある共同体の規則が終わり別の規則が始まる所を示す。",
-        quiz: [
-          { q: "What is a border?", options: ["The official edge that separates one country from another", "A kind of road", "A type of money"], answer: 0 },
-          { q: "How are borders often chosen?", options: ["They often follow natural features, like a river or a mountain range", "They are chosen by the weather", "They move every day"], answer: 0 },
-          { q: "What might happen at an official border crossing?", options: ["Guards may check people's passports", "People must swim across", "Nothing is ever checked"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1124-4",
-        title: "Kendama: A Traditional Japanese Toy",
-        level: "★★☆",
-        genre: "日本",
-        text: "At first glance, a kendama looks like a very simple toy. It is a wooden object, a bit like a hammer or a cross, with three small cups and a sharp point, connected by a string to a ball with a hole in it. Yet this simple-looking toy has delighted and challenged people in Japan for generations, and it requires surprising skill to master.\n\nThe aim of the kendama is to catch the ball in different ways using only one smooth movement of the hand. The simplest trick is to swing the ball up and land it in one of the cups. A harder one is to flip the ball up and catch it perfectly on the sharp point, which fits into the hole in the ball. Skilled players can perform long chains of these tricks, one after another, in a smooth and graceful flow.\n\nThe kendama has been played in Japan for over a hundred years. It is loved partly because it is so simple and portable, needing no batteries or screens, yet it can be enjoyed for a lifetime. A beginner can learn the first catch in a few minutes, but a master can spend years inventing new and difficult tricks.\n\nPlaying with a kendama is more than just fun. It helps develop balance, patience, and concentration, as well as careful control of the body. It teaches the gentle lesson that steady practice brings improvement.\n\nIn recent years, the kendama has become popular far beyond Japan, with players and competitions around the world, proving that a simple wooden toy can bring joy across every border and culture.",
-        summaryJa: "けん玉、日本の伝統的なおもちゃについて。一見、けん玉はとても単純なおもちゃに見える。ハンマーか十字に少し似た木の物で、三つの小さな皿と鋭い先があり、穴の開いた玉と糸でつながっている。だがこの単純そうなおもちゃは、日本で何世代も人々を楽しませ挑ませてきて、習得には驚くほどの技が要る。けん玉の目的は、片手の一つの滑らかな動きだけで、様々な方法で玉を受けることだ。最も簡単な技は玉を振り上げて皿の一つに乗せること。より難しいのは玉を跳ね上げ、鋭い先に完璧に受けること。先が玉の穴に入る。熟練者はこうした技を次々と長くつなげ、滑らかで優雅な流れで行える。けん玉は日本で百年以上親しまれてきた。とても単純で持ち運べ、電池も画面も要らないのに、一生楽しめるから愛される。初心者は数分で最初の技を覚えられるが、達人は新しく難しい技の考案に何年も費やせる。けん玉遊びは楽しいだけでない。バランス・忍耐・集中、そして体の細やかな制御を育てる。地道な練習が上達を生むと教える。近年、日本をはるかに超えて人気になり、世界に選手や大会がある。",
-        quiz: [
-          { q: "What is the aim of the kendama?", options: ["To catch the ball in different ways using one smooth movement of the hand", "To throw the ball as far as possible", "To break the ball"], answer: 0 },
-          { q: "Why is the kendama loved?", options: ["It is simple and portable, yet can be enjoyed for a lifetime", "It needs many batteries", "It can only be played once"], answer: 0 },
-          { q: "What does playing with a kendama help develop?", options: ["Balance, patience, and concentration", "The ability to fly", "A loud voice"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1124-5",
-        title: "How Do Fish Breathe Underwater?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Like almost all animals, fish need oxygen to live. Our own bodies take oxygen from the air using our lungs. But a fish lives its whole life underwater, where there is no air to breathe. So how does a fish get the oxygen it needs? The answer lies in a remarkable body part and a simple, important fact about water.\n\nThe key fact is this: water is not just made of water. Mixed into it, there is a small amount of oxygen gas, dissolved invisibly in the water, rather like sugar dissolved in tea. It is this dissolved oxygen that a fish breathes. Of course, a fish cannot use its lungs, because they would just fill with water. Instead, it uses special organs called gills.\n\nThe gills are usually found on each side of the fish's head, protected by a flap. They are made of many thin, feathery parts, rich with tiny blood vessels. As the fish swims, it takes water into its mouth and pushes it out over its gills. As the water flows past, the gills pull the dissolved oxygen out of it and pass it into the fish's blood. At the same time, waste gas is released from the blood into the water, to be carried away.\n\nIn this clever way, the gills do the same job for a fish that our lungs do for us, taking in oxygen and getting rid of waste.\n\nSo a fish does breathe, just not air. It quietly draws the breath of life from the water itself, using its gills to find the hidden oxygen all around it.",
-        summaryJa: "魚はどうやって水中で呼吸するのかについて。ほぼすべての動物と同じく、魚も生きるのに酸素が要る。私たちの体は肺を使い空気から酸素を取る。だが魚は一生を水中で過ごし、そこには吸う空気がない。では魚はどうやって必要な酸素を得るのか。答えは見事な体の部分と、水についての単純で重要な事実にある。鍵となる事実はこうだ。水はただの水だけでできているのではない。中に少量の酸素の気体が、紅茶に溶けた砂糖のように目に見えず溶け込んでいる。魚が呼吸するのはこの溶けた酸素だ。もちろん魚は肺を使えない。水で満たされてしまうからだ。代わりに、えらという特別な器官を使う。えらはたいてい魚の頭の両側にあり、蓋で守られている。多くの薄く羽毛のような部分でできて、小さな血管に富む。魚は泳ぎながら口に水を取り込み、えらの上を通して外へ押し出す。水が流れる間、えらが溶けた酸素を引き出し、魚の血へ渡す。同時に、不要な気体が血から水へ放たれ運び去られる。この巧妙な仕方で、えらは私たちの肺と同じ仕事をする。魚も呼吸するのだ、空気ではないだけで。",
-        quiz: [
-          { q: "What important fact about water lets fish breathe?", options: ["A small amount of oxygen gas is dissolved in the water", "Water is made only of water", "Water contains no oxygen"], answer: 0 },
-          { q: "What organs does a fish use to breathe?", options: ["Gills", "Lungs, like humans", "Its fins"], answer: 0 },
-          { q: "What do the gills do as water flows past them?", options: ["They pull the dissolved oxygen out of the water into the blood", "They heat the water", "They make the water salty"], answer: 0 }
         ]
       }
     ]
