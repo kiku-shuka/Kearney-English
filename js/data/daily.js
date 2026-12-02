@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-02",
+    passages: [
+      {
+        id: "d1202-1",
+        title: "What Is a Supply Chain?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Think about a simple chocolate bar sitting in a shop. It seems like an ordinary object, but to reach that shelf, it has travelled through a long and complicated journey. The whole path that a product takes, from the very beginning to the moment you buy it, is called a supply chain.\n\nLet us follow our chocolate bar. First, cocoa beans must be grown on farms, often in warm countries far away. Then the beans are collected and sold to a company that turns them into chocolate. This factory also needs other ingredients, like sugar and milk, which come from their own farms and suppliers. Once the chocolate bar is made and wrapped, it must be packed into boxes, loaded onto trucks or ships, and carried to shops all around the world. Finally, a shop worker places it on the shelf, ready for you.\n\nEvery one of these steps, the farmers, the factories, the trucks, the shops, is a link in the supply chain. If just one link is broken, perhaps a ship is delayed or a crop fails, the whole chain can be affected, and the product may not arrive on time.\n\nBecause of this, companies work very hard to manage their supply chains smoothly. They plan carefully to make sure that materials, factories, and transport all work together.\n\nSo a supply chain is the hidden journey behind every product we use. The next time you pick something off a shelf, remember the long chain of people and steps that brought it to you.",
+        summaryJa: "サプライチェーン（供給の連鎖）とは何かについて。店に置かれた単純な板チョコを思い浮かべよう。ありふれた品に見えるが、その棚に届くまでに、長く複雑な旅をしてきた。商品がたどる道の全体、ごく初めから買う瞬間までを、サプライチェーンという。板チョコを追ってみよう。まずカカオ豆が農場で育てられねばならない。しばしば遠い暖かい国だ。次に豆が集められ、チョコに変える会社に売られる。この工場は砂糖や牛乳など他の材料も要り、それらも各自の農場や供給者から来る。チョコができて包まれると、箱に詰められ、トラックや船に積まれ、世界中の店へ運ばれる。最後に店員が棚に置き、あなたの用意が整う。これらの各段階、農家・工場・トラック・店は、連鎖の輪だ。たった一つの輪が切れれば、例えば船が遅れたり作物が不作だったりすれば、連鎖全体が影響を受け、商品が間に合わないかもしれない。だから会社は供給の連鎖を滑らかに管理しようと懸命に働く。材料・工場・輸送がすべて連携するよう、慎重に計画する。サプライチェーンは、使うすべての商品の背後の見えない旅だ。次に棚から何かを取るとき、それを届けた長い人と段階の連鎖を思い出そう。",
+        quiz: [
+          { q: "What is a supply chain?", options: ["The whole path a product takes from the beginning to when you buy it", "A type of metal chain", "A shop's cash register"], answer: 0 },
+          { q: "What can happen if one link in the chain is broken?", options: ["The whole chain can be affected and the product may be late", "The product becomes free", "Nothing changes at all"], answer: 0 },
+          { q: "Why do companies work hard to manage supply chains?", options: ["To make sure materials, factories, and transport all work together", "To make products disappear", "To avoid selling anything"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1202-2",
+        title: "How Does a Touchscreen Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "The screen of a modern phone or tablet feels almost magical. You touch it with your finger, and it instantly knows exactly where you pressed, letting you tap buttons, type messages, and slide pictures across the glass. But how does a flat sheet of glass know where your finger is?\n\nMost modern touchscreens use a clever idea based on electricity. The surface of the screen is covered with a thin, invisible layer that can carry a tiny electric charge. This layer holds a small, even amount of electricity all across the screen.\n\nHere is the clever part. The human body also conducts electricity. So when your finger touches the glass, it draws away a tiny bit of the screen's electric charge at that exact spot. The device is constantly measuring the electricity across the whole screen. When it notices a small change at one point, it knows that is where your finger is touching.\n\nThe screen is like a fine grid, and the device can work out the position of the change very precisely. It can even follow your finger as it moves, which is how sliding and swiping work. Clever screens can also notice two or more fingers at once, letting you zoom in and out.\n\nBecause this method relies on the electricity in your skin, it usually does not work if you wear thick gloves, since the glove blocks the connection.\n\nSo a touchscreen works by sensing the tiny electrical change your finger makes. It is a beautiful example of invisible science working silently under your fingertips.",
+        summaryJa: "タッチスクリーンの仕組みについて。現代の電話やタブレットの画面はほとんど魔法のように感じる。指で触れると、どこを押したか即座に正確に分かり、ボタンを押し、メッセージを打ち、ガラスの上で絵を滑らせられる。だが平らなガラスの板はどうして指の位置を知るのか。現代のタッチスクリーンの多くは、電気に基づく巧妙な考えを使う。画面の表面は、小さな電荷を運べる薄く見えない層で覆われている。この層は画面全体に小さく均一な量の電気を保つ。ここが巧妙だ。人の体も電気を通す。だから指がガラスに触れると、そのまさにその点で画面の電荷をほんの少し引き去る。装置は絶えず画面全体の電気を測っている。ある点で小さな変化に気づくと、そこが指の触れている所だと分かる。画面は細かい格子のようで、装置は変化の位置をとても正確に割り出せる。指が動くのを追うこともでき、これが滑らせる操作の仕組みだ。巧妙な画面は二本以上の指を同時に気づくこともでき、拡大縮小ができる。この方法は皮膚の電気に頼るので、厚い手袋をすると、手袋がつながりを遮るため、たいてい働かない。タッチスクリーンは、指が作る小さな電気の変化を感知して働く。指先の下で静かに働く見えない科学の美しい例だ。",
+        quiz: [
+          { q: "What does a modern touchscreen's surface hold?", options: ["A small, even amount of electric charge across the screen", "A layer of water", "Tiny moving gears"], answer: 0 },
+          { q: "What happens when your finger touches the glass?", options: ["It draws away a tiny bit of the screen's electric charge at that spot", "It heats the whole screen", "It adds colour to the glass"], answer: 0 },
+          { q: "Why might a touchscreen not work with thick gloves?", options: ["The glove blocks the electrical connection with your skin", "The glove is too warm", "The screen cannot see the glove's colour"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1202-3",
+        title: "What Is the United Nations?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Our world is made up of around two hundred different countries, each with its own people, government, and ideas. With so many nations sharing one planet, problems and disagreements are bound to happen. To help countries talk to one another and work together peacefully, almost all of them belong to a single great organisation: the United Nations.\n\nThe United Nations, often shortened to the UN, was created after the Second World War, a terrible conflict that affected the whole world. Nations wanted to build a place where countries could discuss their problems with words instead of weapons, and so prevent such wars from happening again. Today, nearly every country in the world is a member.\n\nThe UN gives countries a place to meet and talk. Representatives from all the member nations gather to discuss the great issues of the day, such as peace, health, poverty, and the environment. When countries disagree, the UN tries to help them find a peaceful solution through discussion.\n\nThe UN does much more than talk, however. It also runs many programmes that help people around the world. It sends food to regions suffering from hunger, helps children get an education, fights diseases, and assists people who have had to flee their homes.\n\nOf course, with so many different countries, the UN cannot solve every problem, and nations do not always agree. But it remains a vital place where the world can come together.\n\nSo the United Nations is, above all, a meeting place for humanity, built on the simple hope that talking is better than fighting.",
+        summaryJa: "国際連合（国連）とは何かについて。私たちの世界は約二百の異なる国からなり、各国に独自の人々・政府・考えがある。これほど多くの国が一つの惑星を分け合えば、問題や対立は起こらざるをえない。国々が互いに話し、平和に協力するのを助けるため、ほぼすべての国が一つの大きな組織に属する。国際連合だ。国際連合、しばしば国連と略されるものは、第二次世界大戦の後に作られた。世界全体に影響した恐ろしい争いだ。国々は、武器でなく言葉で問題を論じ、そうした戦争の再発を防げる場を築きたかった。今日、世界のほぼすべての国が加盟国だ。国連は国々が会って話す場を与える。全加盟国の代表が集まり、平和・健康・貧困・環境など当代の大きな問題を論じる。国々が対立すると、国連は話し合いで平和的な解決を見つける手助けをしようとする。だが国連は話す以上のことをする。世界中の人を助ける多くの事業も運営する。飢えに苦しむ地域に食料を送り、子どもが教育を受けるのを助け、病気と闘い、家を追われた人を支える。もちろん、これほど多くの国があるので、国連はすべての問題を解けず、国々は常に一致するわけではない。それでも世界が集える不可欠な場であり続ける。国連は何より、話す方が戦うよりよいという単純な希望の上に築かれた人類の集いの場だ。",
+        quiz: [
+          { q: "Why was the United Nations created?", options: ["So countries could discuss problems with words instead of weapons", "To build a new country", "To sell goods between shops"], answer: 0 },
+          { q: "What is one thing the UN does besides talking?", options: ["It runs programmes that send food, fight diseases, and help children learn", "It builds cars", "It makes films"], answer: 0 },
+          { q: "What simple hope is the UN built on?", options: ["That talking is better than fighting", "That every country should be the same", "That weapons solve problems"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1202-4",
+        title: "Oseibo: Year-End Gifts of Thanks",
+        level: "★★☆",
+        genre: "日本",
+        text: "As the year comes to an end in December, a thoughtful custom appears in shops and homes across Japan. People carefully choose gifts to send to those they wish to thank. This warm tradition of giving year-end presents is called oseibo.\n\nThe idea behind oseibo is gratitude. Throughout the year, many people help and support us: a kind boss, a helpful teacher, a family doctor, or dear relatives. Oseibo is a way of saying thank you to these people for their care and kindness over the past year. It is less about the gift itself and more about expressing heartfelt appreciation.\n\nWhat do people give? Oseibo gifts are usually practical, everyday items that a household can enjoy. Popular choices include fine food and drink, such as beautiful fruit, sweets, cooking oil, ham, or tea. The gift is often nicely wrapped and sent during the first half of December.\n\nTraditionally, people would visit in person to deliver their gift and bow politely. Today, because life is busy, many people order oseibo from department stores and have it delivered directly, though the feeling of thanks remains just as important.\n\nTogether with the summer gift-giving custom called ochugen, oseibo marks one of the two main gift seasons in Japan.\n\nSo oseibo is a gentle and graceful way of closing the year. It is a reminder to pause, think of the people who have helped us, and thank them warmly before the new year begins.",
+        summaryJa: "お歳暮、年末の感謝の贈り物について。十二月に年が終わりに近づくと、思いやりのある習慣が日本中の店や家に現れる。人々は感謝したい相手に送る贈り物を丁寧に選ぶ。この年末の贈り物を贈る温かい伝統をお歳暮という。お歳暮の背後の考えは感謝だ。一年を通じ、多くの人が私たちを助け支える。親切な上司、助けてくれる先生、かかりつけの医師、大切な親族。お歳暮は、過ぎた一年の世話と親切への礼をこうした人に言う方法だ。贈り物そのものより、心からの感謝を表すことが大切だ。何を贈るのか。お歳暮の品はたいてい、家庭で楽しめる実用的な日用品だ。人気の選択は、美しい果物、菓子、食用油、ハム、茶など、よい食べ物や飲み物だ。品はよく美しく包まれ、十二月の前半に送られる。昔は人が直に訪ねて品を届け、礼儀正しく頭を下げた。今は暮らしが忙しいので、多くの人が百貨店でお歳暮を注文し直に配達させるが、感謝の気持ちは変わらず大切だ。お中元という夏の贈り物の習慣と並び、お歳暮は日本の二大贈り物の季節の一つを示す。お歳暮は、年を閉じる穏やかで優美な方法だ。立ち止まり、助けてくれた人を思い、新年の前に温かく礼を言う合図だ。",
+        quiz: [
+          { q: "What is the main idea behind oseibo?", options: ["Showing gratitude to people who have helped you during the year", "Winning a competition", "Selling old items"], answer: 0 },
+          { q: "What kind of gifts are usually given for oseibo?", options: ["Practical, everyday items like fine food and drink", "Cars and houses", "Live animals"], answer: 0 },
+          { q: "When is oseibo usually sent?", options: ["During the first half of December", "In the middle of summer", "On New Year's Day"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1202-5",
+        title: "How Does Our Sense of Smell Work?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Imagine walking into a kitchen and immediately smelling fresh bread, or catching the scent of flowers in a garden. Our sense of smell can bring us great pleasure, warn us of danger, and even stir powerful memories. But how does the nose actually detect all these different smells?\n\nThe secret is that smells are made of tiny, invisible particles floating in the air. When something has a smell, it is releasing these particles, which drift through the air around it. When you breathe in, these particles travel up into your nose along with the air.\n\nHigh up inside your nose is a special patch of cells that act as smell detectors. These cells are covered in tiny receptors, each shaped to catch particular kinds of particles, a little like locks waiting for the right keys. When a smell particle fits into a matching receptor, that cell sends a signal to the brain.\n\nYour brain then does the clever work. It receives the pattern of signals from many different smell cells and recognises it as a particular smell, such as coffee, rain, or roses. Humans can tell apart a huge number of different smells in this way.\n\nSmell is also closely linked to memory and emotion in the brain, which is why a single scent can suddenly bring back a strong memory from long ago.\n\nSo your sense of smell works by catching tiny particles from the air and turning them into signals your brain can understand. It is a quiet but powerful window onto the world around you.",
+        summaryJa: "嗅覚はどう働くのかについて。台所に入ってすぐ焼きたてのパンの匂いを嗅ぎ、庭で花の香りを捉えると想像しよう。嗅覚は大きな喜びをもたらし、危険を知らせ、強い記憶さえ呼び起こす。だが鼻はどうやってこれらの異なる匂いを感知するのか。秘密は、匂いが空気中に漂う小さく見えない粒でできていることだ。何かに匂いがあるとき、それはこの粒を放ち、周りの空気を漂う。息を吸うと、この粒が空気とともに鼻の中へ上っていく。鼻の奥高くに、匂いの感知器として働く特別な細胞の一画がある。この細胞は小さな受容体で覆われ、各受容体は特定の種類の粒を捉える形をしている。ちょうど正しい鍵を待つ錠のようだ。匂いの粒が合う受容体にはまると、その細胞は脳に信号を送る。次に脳が巧妙な仕事をする。多くの異なる匂い細胞からの信号の型を受け取り、珈琲・雨・薔薇など特定の匂いと認める。人はこうして膨大な数の異なる匂いを見分けられる。嗅覚は脳の中で記憶や感情とも密に結びつき、だから一つの香りが昔の強い記憶を突然呼び戻せる。嗅覚は、空気中の小さな粒を捉え、脳が分かる信号に変えて働く。周りの世界への静かだが強力な窓だ。",
+        quiz: [
+          { q: "What are smells made of?", options: ["Tiny, invisible particles floating in the air", "Small drops of coloured water", "Beams of light"], answer: 0 },
+          { q: "What do the smell receptors in your nose do?", options: ["Catch particular kinds of particles, like locks waiting for the right keys", "Make noise when you breathe", "Produce new smells"], answer: 0 },
+          { q: "Why can a single scent suddenly bring back an old memory?", options: ["Smell is closely linked to memory and emotion in the brain", "Smells are stored in the nose forever", "Memories are made in the nose"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-01",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Why do plants need to spread their seeds to new places?", options: ["Otherwise young plants would crowd together, fighting for light, water, and space", "To make the parent plant taller", "They do not need to spread seeds"], answer: 0 },
           { q: "How do some plants use the wind?", options: ["They make light seeds with tiny wings or fluffy parachutes", "They blow on the seeds themselves", "They push seeds into the ground"], answer: 0 },
           { q: "How do some plants use animals to spread seeds?", options: ["Animals eat the fruit and later drop the seeds in a new place", "Animals paint the seeds", "Animals teach the seeds to walk"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-25",
-    passages: [
-      {
-        id: "d1125-1",
-        title: "What Is a Subscription Business?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "In the past, when you wanted something, you usually bought it once. You paid for a music CD, a newspaper, or a piece of computer software, and then it was yours to keep. But in recent years, a different way of selling has become hugely popular. Instead of buying things once, we increasingly pay a small amount again and again, usually every month, for ongoing access to a service. This is called the subscription model.\n\nWith a subscription, a customer makes a regular payment, and in return they receive a product or service for as long as they keep paying. Think of a service that lets you watch films and shows, listen to music, or use a piece of software. You do not own these things; you are paying for continued access to them.\n\nWhy have subscriptions become so popular? For the customer, it can feel easier and cheaper to pay a little each month than to buy something expensive all at once. For the company, the benefits are powerful. Instead of selling a product only once, it can earn money from the same customer month after month. This gives the business a steady, predictable income.\n\nSubscriptions now cover an amazing range of things, from films and music to software, online storage, and even regular deliveries of coffee or razors.\n\nOf course, there is a risk for customers. Small monthly payments can quietly add up, and people sometimes keep paying for services they have stopped using.\n\nSo the subscription model is a clever modern idea. It changes buying into renting, creating a lasting relationship, and a steady flow of money, between a company and its customers.",
-        summaryJa: "サブスクリプション（定額制）ビジネスとは何かについて。昔は、何かが欲しいとき、たいてい一度買った。音楽CD、新聞、パソコンのソフトを払えば、それは自分のものになった。だが近年、別の売り方が大いに人気になった。一度買う代わりに、たいてい毎月、少額を何度も払い、サービスへの継続的な利用権を得るのだ。これをサブスクリプションモデルという。サブスクでは、客が定期的に支払い、見返りに払い続ける限り製品やサービスを受ける。映画や番組を見られる、音楽を聴ける、ソフトを使えるサービスを考えよう。それらを所有するのでなく、継続的な利用権に払っている。なぜこれほど人気になったのか。客には、高い物を一度に買うより毎月少し払う方が楽で安く感じられる。企業には利点が強力だ。製品を一度売るだけでなく、同じ客から毎月お金を得られる。安定し予測しやすい収入になる。映画や音楽からソフト、オンライン保存、コーヒーやかみそりの定期配達まで、驚くほど多様に広がる。もちろん客には危険もある。小さな月払いが静かに積み重なり、使わなくなったサービスに払い続けることもある。買うことを借りることに変える巧妙な現代の考えだ。",
-        quiz: [
-          { q: "What is a subscription model?", options: ["Paying a small amount regularly for ongoing access to a service", "Buying something once and owning it forever", "Getting everything for free"], answer: 0 },
-          { q: "Why do companies like subscriptions?", options: ["They earn a steady, predictable income from the same customer month after month", "They can sell a product only once", "They make no money from them"], answer: 0 },
-          { q: "What is a risk for customers?", options: ["Small monthly payments can add up, even for services they no longer use", "They always save money", "They can never cancel"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1125-2",
-        title: "Electric Planes: The Future of Flight?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "For a hundred years, almost every airplane in the sky has been powered by burning fuel, usually a special kind made from oil. These engines are powerful, but they are also noisy and they release gases that can harm the environment. Now, engineers around the world are working on an exciting new idea: airplanes powered not by fuel, but by electricity.\n\nAn electric plane works much like an electric car. Instead of a fuel tank and a burning engine, it carries large batteries and uses electric motors to turn its propellers. Because there is no burning fuel, an electric plane produces no exhaust gases while flying, and it is far quieter than a normal aircraft.\n\nThe benefits could be great. Cleaner air, less noise near airports, and lower running costs would all be welcome. Recently, test flights of small electric aircraft, some carrying several passengers, have shown that the idea really can work.\n\nHowever, there is one very big challenge: batteries. Compared to fuel, batteries are extremely heavy for the amount of energy they store. A plane must be light to fly, so today's heavy batteries make it hard to build an electric plane that can carry many people over a long distance.\n\nFor this reason, the first electric planes are likely to be small, carrying a few passengers on short journeys. As battery technology slowly improves, larger and longer flights may one day become possible.\n\nSo electric planes may not replace big jets soon. But they offer a hopeful vision of a future where flying is cleaner, quieter, and gentler on the world below.",
-        summaryJa: "電気飛行機は飛行の未来かについて。百年間、空のほぼすべての飛行機は、たいてい石油から作る特別な燃料を燃やして動いてきた。このエンジンは強力だが、うるさく、環境を害しうる気体も出す。今、世界中の技術者が、燃料でなく電気で動く飛行機という心躍る新しい考えに取り組んでいる。電気飛行機は電気自動車によく似た仕組みだ。燃料タンクと燃やすエンジンの代わりに、大きな電池を積み、電動機でプロペラを回す。燃やす燃料がないので、飛行中に排気ガスを出さず、普通の航空機よりずっと静かだ。利点は大きくなりうる。きれいな空気、空港近くの騒音の減少、低い運用費はみな歓迎される。最近、数人の乗客を乗せた小型電気機の試験飛行が、この考えが本当に実現できると示した。だが非常に大きな難題が一つある。電池だ。燃料に比べ、電池は蓄えるエネルギー量の割に極めて重い。飛行機は飛ぶのに軽くなければならず、今の重い電池では多人数を長距離運ぶ電気機を作るのは難しい。だから最初は短距離を数人運ぶ小型機になりそうだ。電池技術の向上でいつか大型で長距離も可能になるかもしれない。",
-        quiz: [
-          { q: "How does an electric plane work?", options: ["It carries batteries and uses electric motors to turn its propellers", "It burns coal", "It is pulled by a rope"], answer: 0 },
-          { q: "What is a benefit of electric planes?", options: ["They produce no exhaust gases while flying and are quieter", "They are much louder", "They need no energy at all"], answer: 0 },
-          { q: "What is the big challenge for electric planes?", options: ["Batteries are very heavy for the energy they store", "There are no pilots", "The sky is too small"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1125-3",
-        title: "How Does the World Work to End Hunger?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "In a world that produces more than enough food for everyone, it is a sad and shocking truth that many millions of people still do not have enough to eat. Hunger remains one of the greatest challenges facing humanity. But it is also a problem that the world is actively working to solve, and real progress has been made.\n\nEnding hunger is not only about handing out food, though that is sometimes urgently needed. When a disaster or a conflict suddenly leaves people starving, emergency food aid saves lives. International organisations rush in to deliver meals to those who would otherwise have nothing.\n\nBut the deeper goal is to help people feed themselves for the long term. This means helping farmers in poorer countries to grow more food. Experts share better seeds, teach improved ways of farming, and help build systems to store water and bring crops to market. A farmer who can grow a larger, more reliable harvest can feed their own family and sell the rest.\n\nFighting hunger also means fighting poverty, because often people are hungry simply because they are too poor to buy food. Helping people earn a decent living is one of the best ways to make sure they never go hungry.\n\nThe world has set itself a bold goal: to end hunger completely. This is extremely difficult, but it is not impossible. Through a mix of emergency help, better farming, and the fight against poverty, the number of hungry people has fallen greatly over the years. It is a reminder that, working together, humanity can solve even its oldest problems.",
-        summaryJa: "世界はどう飢餓をなくそうとしているのかについて。皆に十分すぎる食料を生産する世界で、何百万もの人がいまだ十分に食べられないのは悲しく衝撃的な事実だ。飢餓は人類が直面する最大の課題の一つであり続ける。だがこれは世界が積極的に解決に取り組んでいる問題でもあり、本当の進歩も遂げられてきた。飢餓をなくすのは食料を配ることだけではない、時にそれが緊急に必要だとしても。災害や紛争で突然人々が飢えると、緊急食料援助が命を救う。国際機関が駆けつけ、何も持たない人々に食事を届ける。だがより深い目的は、人々が長期的に自力で食べていけるよう助けることだ。貧しい国の農家がもっと食料を育てるのを助けることを意味する。専門家はより良い種を分け、改善された農法を教え、水を蓄え作物を市場へ運ぶ仕組み作りを助ける。より多く確実に収穫できる農家は、自分の家族を養い、残りを売れる。飢餓との戦いは貧困との戦いでもある。人はしばしば、貧しすぎて食料を買えないから飢える。まともな収入を得る手助けが最善策の一つだ。世界は飢餓の完全な根絶という大胆な目標を掲げた。極めて難しいが不可能ではない。飢えた人の数は年々大きく減ってきた。共に取り組めば古い問題さえ解決できる。",
-        quiz: [
-          { q: "What does emergency food aid do?", options: ["It delivers meals to save lives after a disaster or conflict", "It teaches people to swim", "It builds airports"], answer: 0 },
-          { q: "What is the deeper goal of fighting hunger?", options: ["To help people feed themselves for the long term, such as by helping farmers", "To keep people dependent forever", "To grow less food"], answer: 0 },
-          { q: "Why is fighting hunger linked to fighting poverty?", options: ["People are often hungry because they are too poor to buy food", "Poverty has nothing to do with hunger", "Rich people are always hungry"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1125-4",
-        title: "Fukubukuro: Japan's Lucky Bags",
-        level: "★★☆",
-        genre: "日本",
-        text: "On the first days of the New Year, a special kind of excitement fills the shops of Japan. Crowds of eager shoppers line up early in the morning, waiting for the doors to open. They are not there for the usual sales. They are there for something more mysterious and fun: the fukubukuro, or lucky bag.\n\nA fukubukuro is a sealed bag, sold by a shop, filled with a surprise selection of its goods. The special thing is that the buyer cannot see what is inside before they buy it. They know only the price of the bag and, usually, that the goods inside are worth far more than that price. Buying one is a bit like a lucky dip, or a small gamble, with the promise of a good deal.\n\nAlmost every kind of shop takes part. A clothing shop might fill its lucky bags with coats and sweaters, while an electronics shop, a coffee shop, or a bookshop fills theirs with their own products. Part of the fun is the surprise of opening the bag at home to see what you have received.\n\nThe tradition is thought to have begun long ago, partly as a clever way for shops to clear out their old stock at the end of the year. But it grew into a much-loved New Year custom in its own right.\n\nSo the fukubukuro turns ordinary shopping into a small adventure. It mixes the thrill of a surprise, the hope of a bargain, and the fresh, hopeful spirit of the New Year, all into a single, mysterious bag.",
-        summaryJa: "福袋、日本の縁起物の袋について。新年の最初の数日、日本の店に特別な興奮が満ちる。待ちきれない買い物客の群れが朝早く並び、開店を待つ。普通のセールのためではない。もっと不思議で楽しいもの、福袋のためだ。福袋は店が売る封をした袋で、その店の商品の驚きの詰め合わせが入っている。特別なのは、買う前に中身が見えないことだ。分かるのは袋の値段と、たいてい中身がその値段よりずっと価値が高いことだけだ。買うのは福引きや小さな賭けに少し似て、お得の約束がある。ほぼあらゆる店が参加する。衣料品店はコートやセーターを、電器店・喫茶店・書店はそれぞれの商品を詰める。家で袋を開けて何をもらったか見る驚きも楽しみの一部だ。この伝統は昔、店が年末に古い在庫を片付ける巧妙な方法として始まったとも言われる。だがそれ自体が愛される正月の習慣に育った。福袋は普通の買い物を小さな冒険に変える。驚きのわくわく、掘り出し物の希望、新年の新鮮で希望ある気分を、一つの不思議な袋に混ぜ合わせる。",
-        quiz: [
-          { q: "What is a fukubukuro?", options: ["A sealed 'lucky bag' filled with a surprise selection of a shop's goods", "A kind of money", "A New Year card"], answer: 0 },
-          { q: "What is special about buying a fukubukuro?", options: ["You cannot see what is inside before you buy it", "You choose every item yourself", "It is always empty"], answer: 0 },
-          { q: "How is the tradition thought to have begun?", options: ["Partly as a clever way for shops to clear out old stock at year's end", "As a type of sport", "As a government law"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1125-5",
-        title: "Why Do We Cry?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Crying is one of the most human of all actions. When we are very sad, and sometimes even when we are overjoyed, tears fill our eyes and roll down our cheeks. It is something we all do, yet it is surprisingly mysterious. Why does strong emotion make salty water flow from our eyes?\n\nFirst, it helps to know that not all tears are the same. Scientists describe a few different kinds. Some tears are always there, keeping the surface of the eye wet and healthy. Other tears appear suddenly to wash away something irritating, like the gas from a cut onion or a speck of dust. These kinds of tears are simple and practical.\n\nBut the third kind is special: emotional tears, the ones we cry when we feel strong feelings. Interestingly, humans appear to be the only animals that cry tears because of emotion. Scientists are still not completely sure why we do it, but they have some fascinating ideas.\n\nOne idea is that crying is a signal to other people. Tears are a clear, visible sign that we are feeling something deeply. They may be a way of telling others that we need comfort and support, and they often make people around us want to help.\n\nAnother idea is that crying may actually help us feel better. Many people say they feel calmer and more relaxed after a good cry, as if the tears help to release built-up tension.\n\nSo crying is far more than a sign of weakness. It is a deeply human signal of our feelings, and perhaps a gentle, natural way of helping our hearts to heal.",
-        summaryJa: "なぜ私たちは泣くのかについて。泣くことはあらゆる行動の中で最も人間らしいものの一つだ。とても悲しいとき、時に喜びにあふれたときでさえ、涙が目に満ち頬を伝う。誰もがすることなのに、意外に謎めいている。なぜ強い感情が目から塩水を流させるのか。まず、すべての涙が同じでないと知るとよい。科学者はいくつかの種類を挙げる。常にあって目の表面を潤し健康に保つ涙もある。切った玉ねぎの気体やちりなど刺激物を洗い流そうと突然現れる涙もある。これらは単純で実用的だ。だが三つ目は特別だ。感情の涙、強い感情を抱くとき流す涙だ。興味深いことに、人間は感情で涙を流す唯一の動物らしい。科学者はなぜかまだ完全には分からないが、魅力的な考えがいくつかある。一つは、泣くことが他者への合図だという考えだ。涙は深く何かを感じている明らかで目に見える印だ。慰めと支えが必要だと他者に伝える方法かもしれず、周りの人を助けたくさせることが多い。もう一つは、泣くことが実は気分を良くするという考えだ。思い切り泣いた後、穏やかで楽になると多くの人が言う。たまった緊張を解く助けになるかのようだ。弱さの印をはるかに超える、深く人間的な合図だ。",
-        quiz: [
-          { q: "What is the job of the tears that are always there?", options: ["Keeping the surface of the eye wet and healthy", "Making us sad", "Cleaning the floor"], answer: 0 },
-          { q: "What is special about emotional tears?", options: ["Humans appear to be the only animals that cry from emotion", "All animals cry from emotion", "They are not real tears"], answer: 0 },
-          { q: "What is one idea about why we cry emotionally?", options: ["Crying is a signal that we need comfort and support from others", "Crying makes us taller", "Crying has no purpose at all"], answer: 0 }
         ]
       }
     ]
