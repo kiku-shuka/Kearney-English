@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-03",
+    passages: [
+      {
+        id: "d1203-1",
+        title: "What Is a Franchise?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Have you ever noticed that the same fast-food restaurant, coffee shop, or convenience store can be found in many different cities, and even in different countries? Each shop looks the same, sells the same products, and uses the same name. Often, this is possible because of a clever business idea called a franchise.\n\nA franchise is an arrangement between two sides. On one side is a successful company that has built a popular brand, a proven way of doing business, and a well-known name. On the other side is a person, often called the franchisee, who wants to run their own shop but would like to use that successful brand.\n\nHere is how it works. The company allows the person to open a shop using its name, its products, and its methods. In return, the person pays the company a fee, and usually a share of the money the shop earns. The company also teaches the owner how to run the business properly, so that every shop keeps the same high standard.\n\nThis idea has advantages for both sides. The shop owner gets to start a business with a trusted name and a ready-made plan, instead of building everything alone. The company, meanwhile, can spread to many new places quickly without paying for every shop itself.\n\nThis is why familiar shops seem to appear everywhere. So a franchise is really a partnership: one side lends its famous name and know-how, and the other side brings the energy to run a new shop.",
+        summaryJa: "フランチャイズとは何かについて。同じファストフード店、喫茶店、コンビニが多くの異なる都市、さらには異なる国で見つかると気づいたことはないだろうか。どの店も同じに見え、同じ商品を売り、同じ名前を使う。しばしばこれは、フランチャイズという巧妙な商いの考えのおかげで可能になる。フランチャイズは二者の取り決めだ。一方は、人気の商標、実証済みの商いの仕方、よく知られた名前を築いた成功した会社だ。他方は、しばしば加盟者と呼ばれる人で、自分の店を営みたいが、その成功した商標を使いたい人だ。仕組みはこうだ。会社はその人に、自社の名前・商品・方法を使って店を開くことを許す。見返りにその人は会社に料金を払い、たいてい店の稼ぎの一部も払う。会社はまた店主に商いの正しい営み方を教え、どの店も同じ高い水準を保つ。この考えは双方に利点がある。店主は、すべてを独りで築く代わりに、信頼される名前と出来合いの計画で商いを始められる。一方会社は、店ごとに自ら払わずに、多くの新しい場所へ素早く広がれる。だから見慣れた店がどこにでも現れるように見える。フランチャイズは実は協業だ。一方が有名な名前と知識を貸し、他方が新しい店を営む活力を持ち込む。",
+        quiz: [
+          { q: "What is a franchise?", options: ["An arrangement where a person runs a shop using a successful company's brand and methods", "A shop that has no name", "A government office"], answer: 0 },
+          { q: "What does the shop owner give the company in return?", options: ["A fee and usually a share of the money the shop earns", "Nothing at all", "Their own house"], answer: 0 },
+          { q: "What is one advantage for the company?", options: ["It can spread to many new places quickly without paying for every shop itself", "It has to build each shop alone", "It loses its brand name"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1203-2",
+        title: "How Do Satellites Watch the Earth?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Far above our heads, hundreds of kilometres up in space, hundreds of machines are silently circling our planet. These are satellites. While some satellites help with phone calls or television, a great many of them have a special job: to look down and watch the Earth itself. But how do they do this, and why is it so useful?\n\nA satellite that watches the Earth is placed into an orbit, a path that lets it travel around the planet again and again without falling. From this high position, it has a wide and clear view of the land, the oceans, and the clouds below.\n\nThese satellites carry special instruments, a little like very powerful cameras. Some take detailed pictures of the ground. Others do not just see ordinary light; they can measure heat, moisture, or the colour of the sea, gathering information that human eyes could never notice from so far away.\n\nThe information they collect is extremely useful. Weather satellites watch storms and clouds, helping forecasters tell us if rain is coming. Other satellites track the health of forests and crops, measure the melting of ice, and help make the maps we use every day.\n\nBecause a satellite can see a huge area at once, and can pass over the same place regularly, it can watch how our planet changes over time.\n\nSo Earth-watching satellites are like patient eyes in the sky. They help us understand our weather, care for our environment, and see the whole planet as one connected world.",
+        summaryJa: "人工衛星はどうやって地球を見ているのかについて。頭上はるか、宇宙の何百キロも上で、何百もの機械が静かに私たちの惑星を回っている。人工衛星だ。電話やテレビを助ける衛星もあるが、その多くには特別な仕事がある。見下ろして地球そのものを見ることだ。だがどうやって、なぜそれがそれほど役立つのか。地球を見る衛星は軌道に置かれる。落ちずに惑星の周りを何度も巡る道だ。この高い位置から、下の陸・海・雲を広くはっきり見渡せる。この衛星は特別な機器を積む。とても強力なカメラのようなものだ。地面の詳細な写真を撮るものもある。普通の光を見るだけでなく、熱・湿り・海の色を測り、これほど遠くから人の目では決して気づけない情報を集めるものもある。集める情報はきわめて役立つ。気象衛星は嵐や雲を見張り、予報士が雨の到来を伝える助けになる。他の衛星は森林や作物の健康を追い、氷の融解を測り、毎日使う地図を作る助けになる。衛星は一度に広大な地域を見られ、同じ場所を定期的に通れるので、惑星が時とともにどう変わるかを見張れる。地球を見る衛星は、空の忍耐強い目のようだ。天気を理解し、環境を世話し、惑星全体を一つのつながった世界として見る助けになる。",
+        quiz: [
+          { q: "What special job do many satellites have?", options: ["To look down and watch the Earth", "To cook food in space", "To carry people to the Moon every day"], answer: 0 },
+          { q: "What can some Earth-watching instruments measure besides ordinary light?", options: ["Heat, moisture, or the colour of the sea", "The taste of food", "The sound of music"], answer: 0 },
+          { q: "Why can a satellite watch how the planet changes over time?", options: ["It can see a huge area and pass over the same place regularly", "It never moves at all", "It stays on the ground"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1203-3",
+        title: "What Is a Treaty?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "When two friends make an important promise to each other, they might shake hands, or perhaps write it down so that neither forgets. Countries do something similar. When nations decide to agree on something important, they often create a formal written agreement called a treaty.\n\nA treaty is a serious, official promise between two or more countries. The leaders or representatives of each nation discuss carefully what they want to agree on. Once they are happy with the words, they sign the document, and their countries promise to follow what it says. Because a treaty is written down and signed, it is much stronger and clearer than a spoken promise.\n\nCountries make treaties about many different things. Some treaties are about peace, ending a conflict or promising not to attack one another. Others are about trade, allowing countries to buy and sell goods more easily. Still others deal with shared problems that no single country can solve alone, such as protecting the oceans, caring for the environment, or exploring space.\n\nTreaties matter because our world is deeply connected. Many challenges and opportunities cross borders, and treaties give nations a trusted way to work together and to keep their word.\n\nOf course, a treaty depends on trust. It works only if the countries that sign it keep their promises. When they do, treaties can bring years of peace and cooperation.\n\nSo a treaty is, at heart, a written promise between nations, a powerful tool that lets the countries of the world build agreements they can rely on.",
+        summaryJa: "条約とは何かについて。二人の友が互いに重要な約束をするとき、握手するか、どちらも忘れぬよう書き留めるかもしれない。国々も似たことをする。国家が重要な何かに合意すると決めると、しばしば条約と呼ばれる正式な書面の合意を作る。条約は、二つ以上の国の間の真剣で公式な約束だ。各国の指導者や代表が、何に合意したいか慎重に論じる。言葉に満足すると、文書に署名し、その国々は書かれた内容に従うと約束する。条約は書き留められ署名されるので、口頭の約束よりずっと強く明確だ。国々は多くの異なることについて条約を作る。平和についての条約もあり、争いを終えたり互いに攻めないと約束したりする。貿易についてのものもあり、国々が品をより容易に売買できるようにする。一国だけでは解けない共有の問題を扱うものもあり、海を守る、環境を世話する、宇宙を探るなどだ。条約が大切なのは、世界が深くつながっているからだ。多くの課題や好機が国境を越え、条約は国々が協力し約束を守る信頼できる方法を与える。もちろん条約は信頼に頼る。署名した国々が約束を守ってこそ働く。守れば、条約は長年の平和と協力をもたらしうる。条約は要するに国家間の書面の約束で、世界の国々が頼れる合意を築ける強力な道具だ。",
+        quiz: [
+          { q: "What is a treaty?", options: ["A formal written agreement between two or more countries", "A kind of map", "A spoken joke between friends"], answer: 0 },
+          { q: "Why is a treaty stronger than a spoken promise?", options: ["Because it is written down and signed", "Because it is kept secret", "Because it is said very loudly"], answer: 0 },
+          { q: "What does a treaty ultimately depend on?", options: ["Trust — the countries keeping their promises", "The weather", "The size of each country"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1203-4",
+        title: "Toshikoshi Soba: New Year's Eve Noodles",
+        level: "★★☆",
+        genre: "日本",
+        text: "On the last evening of the year, the thirty-first of December, millions of families across Japan share a simple but meaningful meal. They sit down together to eat a warm bowl of soba, long thin noodles made from buckwheat. This special New Year's Eve dish is called toshikoshi soba, which means \"year-crossing noodles.\"\n\nWhy noodles, and why on this particular night? The tradition carries several gentle meanings. One idea comes from the shape of the noodles. Because soba noodles are long and thin, people eat them hoping for a long and healthy life in the year to come.\n\nThere is a second, lovely meaning. Soba noodles are quite soft and break easily when you bite them. For this reason, eating them on New Year's Eve is said to represent cutting off the hardships, worries, and bad luck of the old year, so that you can start the new year fresh and free.\n\nThe dish itself is simple and comforting. The noodles are usually served in a warm, savoury broth, sometimes with toppings such as green onion, tempura, or a slice of fish cake. Families often eat them late in the evening, as the old year comes to a close.\n\nEating toshikoshi soba is a quiet, thoughtful custom, very different from a loud party. It is a peaceful moment of reflection shared with loved ones.\n\nSo these humble noodles are much more than a late-night snack. They are a warm wish for long life and a clean, hopeful start to the new year.",
+        summaryJa: "年越しそばについて。年の最後の夕べ、十二月三十一日、日本中の何百万もの家族が、単純だが意味深い食事を分かち合う。皆で座り、温かい一杯のそば、蕎麦から作る長く細い麺を食べる。この特別な大晦日の料理を年越しそばといい、「年を越す麺」を意味する。なぜ麺で、なぜこの特別な夜なのか。この伝統は幾つかの穏やかな意味を持つ。一つの考えは麺の形から来る。そばの麺は長く細いので、人々は来る年の長く健やかな命を願って食べる。二つ目の素敵な意味がある。そばの麺はかなり柔らかく、噛むと容易に切れる。このため、大晦日に食べることは、古い年の苦労・心配・悪運を断ち切り、新しい年を新たに自由に始められるよう表すと言われる。料理そのものは単純で心地よい。麺はたいてい温かく風味豊かな汁で供され、時に葱・天ぷら・かまぼこの一切れなどの具が添えられる。家族はよく、古い年が終わりに近づく夜遅くに食べる。年越しそばを食べるのは、騒がしい宴とはまるで違う、静かで思慮深い習慣だ。愛する人と分かち合う平和な省みの時だ。この質素な麺は夜食以上だ。長い命と、新しい年への清く希望に満ちた始まりへの、温かい願いだ。",
+        quiz: [
+          { q: "What does 'toshikoshi soba' mean?", options: ["Year-crossing noodles", "Morning rice", "Summer sweets"], answer: 0 },
+          { q: "Why do people eat long, thin soba noodles on New Year's Eve?", options: ["Hoping for a long and healthy life in the coming year", "Because they are the cheapest food", "To stay awake all night"], answer: 0 },
+          { q: "What is said to be represented by the noodles breaking easily?", options: ["Cutting off the hardships and bad luck of the old year", "Breaking the dishes for fun", "Making the meal last longer"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1203-5",
+        title: "How Do We Measure Time So Precisely?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "We all use clocks every day, but have you ever wondered how a clock actually keeps time? And how can some special clocks be so accurate that they would not lose even a single second in millions of years? The answer lies in a simple idea: to measure time, you need to count something that repeats at a perfectly steady rate.\n\nThink of an old pendulum clock. The pendulum swings back and forth, and each swing takes the same amount of time. The clock simply counts these steady swings to measure the passing seconds. A modern wristwatch uses the same idea, but instead of a swinging pendulum, it uses a tiny piece of quartz crystal that vibrates very fast when a small electric current passes through it. Counting these rapid, regular vibrations gives very accurate time.\n\nBut scientists wanted to measure time even more precisely, so they looked at something astonishingly steady: atoms. Tiny atoms naturally vibrate at an incredibly fast and regular rate, always the same. A clock that counts these atomic vibrations is called an atomic clock, and it is the most accurate kind of clock we have.\n\nWhy does such precision matter? Surprisingly, it affects daily life. The satellite systems that help your phone find its location depend on atomic clocks. Without such precise timekeeping, the maps on our phones would not work properly.\n\nSo measuring time is really the art of counting something steady, from a slow swinging pendulum to the invisible, perfectly regular beat of an atom.",
+        summaryJa: "どうやってそれほど精密に時間を測るのかについて。私たちは毎日時計を使うが、時計が実際にどう時を刻むか考えたことはあるだろうか。そしてなぜ、ある特別な時計は何百万年に一秒も狂わぬほど正確なのか。答えは単純な考えにある。時間を測るには、完全に一定の割合で繰り返す何かを数える必要がある。古い振り子時計を考えよう。振り子は前後に揺れ、各揺れは同じ時間がかかる。時計はこの一定の揺れを数えて、過ぎる秒を測るだけだ。現代の腕時計も同じ考えを使うが、揺れる振り子でなく、小さな電流が通ると非常に速く振動する水晶の小片を使う。この速く規則的な振動を数えると、とても正確な時間が得られる。だが科学者はさらに精密に測りたかったので、驚くほど一定の何か、原子に目を向けた。小さな原子は自然に、信じがたく速く規則的な割合で、常に同じく振動する。この原子の振動を数える時計を原子時計といい、私たちの持つ最も正確な時計だ。なぜそんな精密さが大切なのか。意外にも日常に影響する。電話の位置を見つける助けになる衛星の仕組みは原子時計に頼る。そんな精密な計時がなければ、電話の地図はきちんと働かない。時間を測ることは、ゆっくり揺れる振り子から、原子の見えない完全に規則的な拍動まで、一定の何かを数える技だ。",
+        quiz: [
+          { q: "What do you need to count in order to measure time?", options: ["Something that repeats at a perfectly steady rate", "The number of people in a room", "The colour of the sky"], answer: 0 },
+          { q: "What does a modern wristwatch use to keep time?", options: ["A tiny piece of quartz crystal that vibrates very fast", "A swinging pendulum", "A burning candle"], answer: 0 },
+          { q: "Why does very precise timekeeping matter in daily life?", options: ["Satellite systems that find your phone's location depend on it", "It makes clocks look nicer", "It has no effect on daily life"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-02",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Why do our two eyes each see a slightly different view?", options: ["They are in slightly different places, a few centimetres apart", "They point in opposite directions", "One eye is much bigger"], answer: 0 },
           { q: "What does the brain do with the two different pictures?", options: ["It combines them and judges how far away things are", "It throws one away", "It keeps them completely separate"], answer: 0 },
           { q: "What is 'depth perception' useful for?", options: ["Catching a ball, pouring water, or judging the distance of a step", "Hearing sounds better", "Smelling food"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-26",
-    passages: [
-      {
-        id: "d1126-1",
-        title: "What Is a Startup?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "We often hear news about young companies that seem to grow from nothing into something huge in just a few years. Many of the technology companies we use every day began this way. Such a new, ambitious company, built around a fresh idea and hoping to grow very quickly, is often called a startup.\n\nA startup is more than just any new small business. A person who opens a local bakery is starting a business, but we would not usually call it a startup. The special feature of a startup is its goal: to find a brand-new idea, product, or way of doing things, and then to grow it as fast as possible, often to a very large size.\n\nBecause startups try to do something new, they involve a lot of risk. The idea might not work, or customers might not want it. Many startups fail. But if the idea does work, the rewards can be enormous.\n\nIn the early days, a startup is often just a few people with a big dream, working long hours with very little money. To grow, they frequently need investment, money from other people who believe in the idea and hope to share in its future success.\n\nWhat drives a startup is usually a desire to solve a problem in a new way, or to change how something is done. The people who build them are willing to take a big chance in the hope of creating something important.\n\nSo a startup is a young company built on a bold new idea, taking great risks in the hope of achieving great and rapid growth.",
-        summaryJa: "スタートアップとは何かについて。わずか数年で何もないところから巨大なものに成長するように見える若い会社のニュースをよく耳にする。私たちが毎日使う技術企業の多くはこうして始まった。新しい着想を中心に築かれ、とても速く成長しようとする、こうした新しく野心的な会社をしばしばスタートアップと呼ぶ。スタートアップは単なる新しい小さな事業以上のものだ。地元のパン屋を開く人は事業を始めているが、普通それをスタートアップとは呼ばない。スタートアップの特別な点はその目標にある。まったく新しい着想・製品・やり方を見つけ、できる限り速く、しばしば非常に大きな規模へ成長させることだ。新しいことをしようとするため、スタートアップは多くの危険を伴う。着想がうまくいかない、客が欲しがらないかもしれない。多くは失敗する。だが着想が当たれば報酬は莫大になりうる。初期には、大きな夢を持つ数人が、ごくわずかな資金で長時間働くことが多い。成長には、着想を信じ将来の成功を分かち合いたい人からのお金、投資が頻繁に必要だ。新しい方法で問題を解決したい、何かのやり方を変えたいという思いが動かす。大きな賭けに出る会社だ。",
-        quiz: [
-          { q: "What is the special feature of a startup?", options: ["Its goal to find a brand-new idea and grow it very fast, often to a large size", "To stay small forever", "To copy an old business exactly"], answer: 0 },
-          { q: "Why do startups involve a lot of risk?", options: ["They try something new, which might not work or customers might not want", "They never try anything new", "They are guaranteed to succeed"], answer: 0 },
-          { q: "What is 'investment' for a startup?", options: ["Money from others who believe in the idea and hope to share in its success", "A tax the startup must pay", "A free gift with no purpose"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1126-2",
-        title: "How Does a 3D Printer Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Imagine a printer that does not print words on flat paper, but instead creates a real, solid object you can pick up and hold, such as a toy, a tool, or a spare part. This is not science fiction. It is a real and increasingly common technology called 3D printing, and it is changing the way we make things.\n\nA normal printer puts a thin layer of ink onto paper. A 3D printer works on a brilliantly simple idea: it builds an object by adding many, many thin layers on top of one another, slowly building it up from the bottom to the top.\n\nFirst, a designer creates a plan of the object on a computer. The computer then slices this design into hundreds of very thin, flat layers, like the pages of a book.\n\nThe printer builds the object one layer at a time. The most common type uses plastic. It heats a thin thread of plastic until it is soft, then squeezes it out through a fine nozzle, drawing one flat layer of the object. This layer quickly cools and hardens. Then the nozzle rises a tiny bit and draws the next layer directly on top. Layer by layer, over minutes or hours, the solid object slowly grows into shape.\n\nThe exciting thing about 3D printing is that one machine can make almost any shape. People use it to make toys, tools, and models, but also important things like custom medical parts and pieces for machines.\n\nSo a 3D printer turns a digital design into a real object, building our ideas into solid form, one thin layer at a time.",
-        summaryJa: "3Dプリンターの仕組みについて。平らな紙に文字を印刷するのでなく、代わりに手に取って持てる本物の固い物、例えばおもちゃや工具、交換部品を作るプリンターを想像しよう。これは空想科学ではない。3Dプリンティングという実在し、ますます一般的になる技術で、物の作り方を変えている。普通のプリンターは紙に薄いインクの層を載せる。3Dプリンターは見事に単純な考えで働く。多くの薄い層を次々と重ねて物を作り、下から上へゆっくり築き上げるのだ。まず設計者がコンピューターで物の設計図を作る。コンピューターはこの設計を、本のページのように何百もの非常に薄い平らな層に切り分ける。プリンターは一度に一層ずつ物を作る。最も一般的な型はプラスチックを使う。細いプラスチックの糸を柔らかくなるまで熱し、細いノズルから押し出して物の平らな一層を描く。この層はすぐ冷えて固まる。次にノズルがわずかに上がり、真上に次の層を描く。層また層と、数分から数時間かけて、固い物がゆっくり形になる。一台でほぼどんな形も作れるのが面白い。おもちゃや工具、医療部品や機械の部品も作る。デジタル設計を本物の物に変えるのだ。",
-        quiz: [
-          { q: "What is the basic idea of 3D printing?", options: ["Building an object by adding many thin layers on top of one another", "Printing ink on flat paper", "Carving a block of stone"], answer: 0 },
-          { q: "What does a common 3D printer do with plastic?", options: ["It heats a thin thread of plastic and squeezes it out to draw each layer", "It freezes the plastic solid", "It paints the plastic different colors"], answer: 0 },
-          { q: "What is exciting about 3D printing?", options: ["One machine can make almost any shape, from toys to medical parts", "It can only make one fixed object", "It cannot make solid things"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1126-3",
-        title: "What Is GDP?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "When we hear in the news that a country's economy is growing or shrinking, this judgement is usually based on a single, very important number. It is called GDP, which stands for Gross Domestic Product. It is one of the most common ways in the world to measure the size and health of a country's economy.\n\nGDP sounds complicated, but the basic idea is simple. GDP is the total value of all the goods and services a country produces in a certain period, usually one year. Imagine adding up the value of every car built, every meal served in a restaurant, every haircut given, and every other product and service made in the country over a year. That huge total is, roughly, the country's GDP.\n\nWhy is this number so useful? It gives us a way to compare the economic size of different countries, and to see whether a single country is doing better or worse over time. When a country's GDP grows, it usually means businesses are producing more, and often that there are more jobs and more wealth. When GDP shrinks, it can be a sign of economic trouble.\n\nHowever, GDP is not a perfect measure. It tells us about the amount of money and production, but it does not directly tell us about people's happiness, their health, the cleanliness of the environment, or how fairly the wealth is shared.\n\nSo GDP is a powerful and widely used tool. It is like a thermometer for a country's economy, giving a quick, useful reading of its size and health, even if it cannot tell the whole story.",
-        summaryJa: "GDPとは何かについて。ニュースで、ある国の経済が成長している、縮小していると聞くとき、その判断はたいてい一つの非常に重要な数字に基づく。GDP、国内総生産と呼ばれるものだ。国の経済の規模と健全さを測る、世界で最も一般的な方法の一つだ。GDPは複雑そうだが、基本の考えは単純だ。GDPとは、ある期間、たいてい一年に、国が生み出すすべての物とサービスの価値の合計だ。作られたすべての車、飲食店で出されたすべての食事、行われたすべての散髪、その他その国で一年に作られたあらゆる製品とサービスの価値を足し合わせると想像しよう。その巨大な合計がおおよそ国のGDPだ。なぜこの数字は役立つのか。異なる国の経済規模を比べ、一国が時とともに良くなっているか悪くなっているかを見る方法を与える。GDPが成長すれば、たいてい企業がより多く生産し、しばしば雇用と富が増える。縮小すれば経済の問題の兆しになりうる。だが完璧な指標ではない。お金と生産の量は教えるが、人々の幸福・健康・環境の清潔さ・富の公平な分配は直接教えない。国の経済の体温計のようだ。",
-        quiz: [
-          { q: "What is GDP?", options: ["The total value of all goods and services a country produces in a period", "The number of people in a country", "A kind of tax"], answer: 0 },
-          { q: "Why is GDP useful?", options: ["It helps compare countries' economic sizes and see if one is doing better over time", "It measures the weather", "It counts the number of cars only"], answer: 0 },
-          { q: "What does GDP NOT directly tell us?", options: ["People's happiness, health, or how fairly wealth is shared", "The total production of a country", "Whether the economy grew"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1126-4",
-        title: "Tenugui: The Versatile Japanese Cloth",
-        level: "★★☆",
-        genre: "日本",
-        text: "Among the many simple and clever things in Japanese daily life is a humble piece of cloth called a tenugui. At first sight, it looks like nothing more than a thin cotton hand towel, usually long and rectangular, and often printed with a beautiful pattern. Yet this simple cloth has been used in countless ways in Japan for hundreds of years.\n\nIts most basic use is just as its name suggests: as a towel. Thin and quick to dry, a tenugui is handy for drying hands or wiping away sweat. Unlike a thick, fluffy towel, it folds up small and dries very fast, making it easy to carry anywhere.\n\nBut the uses of a tenugui go far beyond this. Because it is just a flat piece of cloth, it can be folded, tied, and wrapped in endless ways. People tie it around their heads as a headband while working or at festivals. They use it to wrap a gift or a lunch box, or to cover food. It can be hung on a wall as decoration, thanks to its beautiful designs, or even framed like a small work of art.\n\nThe patterns printed on tenugui are themselves a rich part of Japanese culture. They may show seasonal images, like cherry blossoms in spring or snow in winter, as well as traditional symbols and lucky designs.\n\nSo the tenugui is a wonderful example of Japanese simplicity and usefulness. It is just a plain piece of cloth, yet with a little imagination, it becomes a towel, a wrapper, a headband, and a thing of beauty, all at once.",
-        summaryJa: "手ぬぐい、万能な日本の布について。日本の日常生活の多くの簡素で巧妙なものの中に、手ぬぐいという質素な布がある。一見、薄い綿の手拭き、たいてい細長い長方形で、しばしば美しい模様が染められているだけに見える。だがこの簡素な布は、日本で何百年もの間、数えきれぬ方法で使われてきた。最も基本的な使い方は名の通り、手拭きだ。薄く早く乾く手ぬぐいは、手を拭いたり汗を拭ったりするのに便利だ。厚くふかふかのタオルと違い、小さく畳めてとても速く乾き、どこへでも持ち運びやすい。だが手ぬぐいの用途はこれをはるかに超える。ただの平らな布なので、無限の仕方で折り、結び、包める。働くときや祭りで頭に鉢巻きとして巻く。贈り物や弁当を包んだり、食べ物を覆ったりする。美しい図案のおかげで飾りとして壁に掛けたり、小さな芸術品のように額に入れたりもできる。手ぬぐいに染められた模様自体が日本文化の豊かな一部だ。春の桜や冬の雪などの季節の図、伝統的な象徴や縁起の良い図案を見せる。簡素さと有用さの見事な例だ。",
-        quiz: [
-          { q: "What is a tenugui?", options: ["A thin cotton cloth, often used as a towel but in many other ways too", "A thick winter coat", "A kind of plate"], answer: 0 },
-          { q: "Why is a tenugui easy to carry anywhere?", options: ["It folds up small and dries very fast", "It is very heavy", "It is made of metal"], answer: 0 },
-          { q: "What is one other use of a tenugui?", options: ["A headband, a wrapper for gifts, or a wall decoration", "A pair of shoes", "A cooking pot"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1126-5",
-        title: "How Do Seeds Travel to New Places?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "A plant faces a strange problem. Unlike an animal, it is rooted to one spot and cannot move. Yet to survive, a plant must somehow spread its seeds to new places. If all its seeds simply fell to the ground directly beneath it, the young plants would be crowded together, fighting one another for light, water, and space. So how do plants, which cannot walk, manage to send their seeds out into the world?\n\nThe answer is that plants have evolved many clever and beautiful ways to make their seeds travel, often using the help of wind, animals, or water.\n\nSome plants use the wind. They make very light seeds, sometimes with tiny wings or fluffy parachutes, like those of a dandelion. A puff of wind lifts them up and carries them far away before they gently land.\n\nOther plants use animals. They grow delicious, colourful fruit around their seeds. An animal eats the fruit, travels some distance, and later drops the seeds, together with some natural fertiliser, in a new place. Some seeds have tiny hooks that catch onto an animal's fur, hitching a free ride to somewhere new.\n\nSome plants that live near water make seeds that can float. The water carries them downstream to begin a new life somewhere else. A few plants even launch their seeds themselves, with pods that burst open and fling the seeds out.\n\nSo although a plant cannot move, its children can travel surprisingly far. Through these clever methods, plants quietly spread across the world, finding new ground where the next generation can grow.",
-        summaryJa: "種子はどうやって新しい場所へ旅するのかについて。植物は奇妙な問題に直面する。動物と違い一か所に根を張り、動けない。だが生き延びるには、どうにか種子を新しい場所へ広げねばならない。もしすべての種子が真下の地面にただ落ちれば、若い植物は密集し、光・水・場所を奪い合う。では歩けない植物はどうやって種子を世界へ送り出すのか。答えは、植物が種子を旅させる巧妙で美しい多くの方法を進化させてきたことだ。しばしば風・動物・水の助けを使う。風を使う植物もある。とても軽い種子を作り、時にタンポポのように小さな翼やふわふわの落下傘を付ける。一吹きの風が持ち上げ、遠くへ運んでからそっと着地させる。動物を使う植物もある。種子の周りにおいしく色鮮やかな果実を実らせる。動物が果実を食べ、ある距離を移動し、後で種子を自然の肥料とともに新しい場所に落とす。動物の毛に引っかかる小さなかぎを持ち、ただ乗りする種子もある。水辺の植物は浮く種子を作り、水が下流へ運ぶ。自ら種子を発射する植物さえあり、さやがはじけて種子をまき散らす。動けなくても子は驚くほど遠くへ旅する。巧妙な方法で世界に広がる。",
-        quiz: [
-          { q: "Why do plants need to spread their seeds to new places?", options: ["Otherwise young plants would crowd together, fighting for light, water, and space", "To make the parent plant taller", "They do not need to spread seeds"], answer: 0 },
-          { q: "How do some plants use the wind?", options: ["They make light seeds with tiny wings or fluffy parachutes", "They blow on the seeds themselves", "They push seeds into the ground"], answer: 0 },
-          { q: "How do some plants use animals to spread seeds?", options: ["Animals eat the fruit and later drop the seeds in a new place", "Animals paint the seeds", "Animals teach the seeds to walk"], answer: 0 }
         ]
       }
     ]
