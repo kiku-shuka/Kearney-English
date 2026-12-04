@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-04",
+    passages: [
+      {
+        id: "d1204-1",
+        title: "What Is Competition in Business?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Imagine you want to buy a new pair of shoes. You walk down a busy shopping street and find not one shoe shop, but five, all selling similar shoes and all hoping that you will choose them. This situation, where several businesses are all trying to win the same customers, is called competition. It is one of the most important forces in the world of business.\n\nWhy does competition matter so much? The answer is that it pushes businesses to do better. If a shop knows that a customer can easily walk next door to a rival, it cannot afford to be lazy. To win your money, each shop must offer something attractive. One might lower its prices. Another might offer shoes of higher quality. A third might give friendlier service, or invent a clever new design.\n\nIn this way, competition tends to be very good for customers. Because businesses are fighting for our attention, we usually enjoy better products, lower prices, and more choice than we would if only one company existed.\n\nCompetition also encourages new ideas. A company that wants to stay ahead of its rivals must keep improving and inventing, which is one reason why products such as phones and computers keep getting better over time.\n\nOf course, competition can be hard for the businesses themselves, since they must work constantly to keep their customers.\n\nSo competition is the healthy rivalry between businesses. By pushing companies to improve, lower prices, and invent, it quietly works to the benefit of us all.",
+        summaryJa: "ビジネスにおける競争とは何かについて。新しい靴を一足買いたいと想像しよう。にぎやかな商店街を歩くと、靴屋が一軒でなく五軒あり、どれも似た靴を売り、あなたに選んでほしいと願っている。この、幾つもの企業が同じ客を勝ち取ろうとする状況を競争という。商いの世界で最も重要な力の一つだ。なぜ競争はそれほど大切なのか。答えは、企業により良くするよう迫るからだ。客がすぐ隣の競合へ歩いて行けると店が知っていれば、怠けてはいられない。あなたのお金を勝ち取るため、各店は何か魅力的なものを差し出さねばならない。ある店は値を下げるかもしれない。別の店はより高い品質の靴を出すかもしれない。三軒目はより親切な接客をしたり、巧妙な新しい意匠を考え出したりするかもしれない。こうして競争はたいてい客にとても良い。企業が私たちの注目を争うので、たいてい一社しかない場合より良い商品・低い値段・多くの選択肢を楽しめる。競争は新しい考えも促す。競合の先を行きたい会社は改良し発明し続けねばならず、これが電話や計算機のような商品が時とともに良くなり続ける一因だ。もちろん競争は企業自身には厳しい。客を保つため絶えず働かねばならないからだ。競争は企業間の健全な競い合いだ。会社に改良・値下げ・発明を迫り、静かに私たち皆の利益のために働く。",
+        quiz: [
+          { q: "What is competition in business?", options: ["Several businesses all trying to win the same customers", "A single shop with no rivals", "A tax on shops"], answer: 0 },
+          { q: "Why is competition usually good for customers?", options: ["Businesses offer better products, lower prices, and more choice", "Prices always rise", "There is less to choose from"], answer: 0 },
+          { q: "Why does competition encourage new ideas?", options: ["Companies must keep improving and inventing to stay ahead of rivals", "Companies stop trying once they have rivals", "New ideas are forbidden"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1204-2",
+        title: "How Does a Refrigerator Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "In almost every kitchen there is a machine that quietly keeps our food cold and fresh, day and night: the refrigerator. We open it countless times without thinking about it, but how does this box actually make the air inside so cold? The surprising answer is that a refrigerator does not create cold at all. Instead, it cleverly moves heat from the inside to the outside.\n\nThe secret is a special liquid, called a refrigerant, that flows through pipes all around the fridge. This liquid has a very useful property: it can turn into a gas and back into a liquid easily. And here is the key idea: when a liquid turns into a gas, it absorbs heat from everything around it.\n\nInside the fridge, the cold refrigerant flows through pipes and turns into a gas, drinking up the heat from the food and air inside. This makes the inside cold. The gas, now carrying that heat, is pumped to pipes on the outside or back of the fridge. There, it is squeezed and turns back into a liquid, releasing the heat it collected into your kitchen.\n\nThis is why the back of a refrigerator often feels warm. The machine is simply carrying heat out of the cold box and dumping it into the room.\n\nThe refrigerant then flows back inside to collect more heat, repeating the cycle again and again.\n\nSo a refrigerator keeps your food cold not by making cold, but by patiently moving heat away, a clever trick that has transformed the way we store food.",
+        summaryJa: "冷蔵庫の仕組みについて。ほぼどの台所にも、昼も夜も静かに食べ物を冷たく新鮮に保つ機械がある。冷蔵庫だ。何も考えず数えきれぬほど開けるが、この箱は実際どうやって中の空気をそれほど冷たくするのか。意外な答えは、冷蔵庫は冷たさを作りはしないということだ。代わりに、巧妙に熱を内から外へ移す。秘密は、冷媒と呼ばれる特別な液体で、冷蔵庫中の管を流れる。この液体はとても役立つ性質を持つ。容易に気体になり、また液体に戻れる。そして鍵となる考えはこうだ。液体が気体になるとき、周りのすべてから熱を吸う。冷蔵庫の中で、冷たい冷媒が管を流れて気体になり、中の食べ物や空気から熱を吸い上げる。これで中が冷たくなる。その熱を運ぶ気体は、冷蔵庫の外側や背面の管へ押し送られる。そこで圧縮されて液体に戻り、集めた熱を台所へ放つ。だから冷蔵庫の背面はよく温かく感じる。機械は冷たい箱から熱を運び出し、部屋に捨てているだけだ。それから冷媒は中へ戻ってさらに熱を集め、この循環を何度も繰り返す。冷蔵庫は冷たさを作るのでなく、辛抱強く熱を運び去って食べ物を冷たく保つ。食べ物の保存の仕方を変えた巧妙な工夫だ。",
+        quiz: [
+          { q: "How does a refrigerator keep food cold?", options: ["By moving heat from the inside to the outside", "By creating cold from nothing", "By blowing in cold air from outside"], answer: 0 },
+          { q: "What happens when the refrigerant turns into a gas inside the fridge?", options: ["It absorbs heat from the food and air inside", "It adds heat to the food", "It turns into water"], answer: 0 },
+          { q: "Why does the back of a refrigerator often feel warm?", options: ["The heat collected from inside is released there", "It is close to the oven", "The light inside heats it"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1204-3",
+        title: "How Does International Trade Work?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Look around your home, and you will find objects from all over the world. Your phone might be designed in one country and built in another. Your coffee may come from a warm land far away, and your car from yet another nation. This everyday mixing of goods from across the globe is the result of international trade, the buying and selling of products between countries.\n\nBut why do countries trade at all? Why not simply make everything at home? The answer is that different countries are good at different things. Some have warm climates perfect for growing coffee or fruit. Others have rich supplies of oil, or skilled workers and factories that build excellent machines. No single country can produce everything well, or cheaply.\n\nSo countries do what makes sense: each concentrates on what it does best, and then trades with others for the things it lacks. When a country sells its goods to another country, this is called an export. When it buys goods from abroad, that is an import. A healthy flow of exports and imports lets each nation enjoy a far wider range of goods than it could ever make alone.\n\nTrade also brings countries closer together. When nations depend on one another for goods, they have good reasons to stay on friendly terms.\n\nOf course, trade can be complicated, and countries sometimes disagree about its rules. But at its heart, international trade is beautifully simple: by sharing what we each do best, the whole world ends up richer.",
+        summaryJa: "国際貿易はどう働くのかについて。家の中を見回せば、世界中からの品が見つかる。電話はある国で設計され、別の国で作られたかもしれない。珈琲は遠い暖かい土地から、車はさらに別の国から来るかもしれない。この、地球中からの品が日常で混ざり合うことは、国際貿易、つまり国々の間の商品の売買の結果だ。だがなぜ国々は貿易するのか。なぜ単にすべてを自国で作らないのか。答えは、異なる国が異なることを得意とするからだ。珈琲や果物を育てるのに完璧な暖かい気候を持つ国もある。豊かな石油や、優れた機械を作る熟練した労働者や工場を持つ国もある。一国だけですべてを上手に、安くは作れない。だから国々は理にかなうことをする。各国が最も得意なことに集中し、足りないものを他国と交易する。国が自国の品を別の国に売ることを輸出という。外国から品を買うことを輸入という。輸出と輸入の健全な流れは、各国が単独で作れるよりずっと広い種類の品を楽しめるようにする。貿易は国々を近づけもする。品で互いに頼り合うと、友好を保つ十分な理由ができる。もちろん貿易は複雑でありえ、国々はその規則で対立することもある。だが根本では国際貿易は美しく単純だ。各自が最も得意なことを分かち合うことで、世界全体が豊かになる。",
+        quiz: [
+          { q: "Why do countries trade with one another?", options: ["Different countries are good at different things and cannot produce everything well", "Every country can make everything cheaply", "Trading is required by one world government"], answer: 0 },
+          { q: "What is it called when a country sells its goods to another country?", options: ["An export", "An import", "A tax"], answer: 0 },
+          { q: "How does trade bring countries closer together?", options: ["Depending on one another for goods gives them reasons to stay friendly", "It forces them to stop talking", "It makes them identical"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1204-4",
+        title: "Kotatsu: The Japanese Heated Table",
+        level: "★★☆",
+        genre: "日本",
+        text: "When winter arrives in Japan and the air turns cold, many families gather around a very special piece of furniture to stay warm. It looks like a low wooden table, but it hides a cosy secret. This wonderful invention is called a kotatsu, and for many people it is the warm heart of the home in winter.\n\nSo what exactly is a kotatsu? It is a low table with a small electric heater attached underneath it. Over the frame of the table, before the tabletop is placed on top, a thick blanket or quilt is spread. When you sit on the floor and slip your legs under the blanket, the warmth from the heater is trapped all around you, keeping your lower body beautifully snug.\n\nTraditional Japanese houses were often not heated throughout, so the kotatsu offered a clever solution: instead of warming the whole room, it warms the people directly. It uses little energy and feels wonderfully comforting on a cold day.\n\nThe kotatsu is more than just a heater, though. It is a place where the family naturally comes together. People gather around it to eat, chat, watch television, read, or even doze off. Many Japanese people have fond memories of winter afternoons spent under the warm blanket, perhaps with a cat curled up nearby.\n\nSo the kotatsu is a simple but brilliant idea. It keeps people warm, saves energy, and gently draws the whole family together in the cold of winter.",
+        summaryJa: "こたつ、日本の暖かい机について。日本に冬が来て空気が冷たくなると、多くの家族が暖まるためにとても特別な家具の周りに集まる。低い木の机に見えるが、心地よい秘密を隠している。この素晴らしい発明をこたつといい、多くの人にとって冬の家の暖かい中心だ。では、こたつとは正確には何か。下に小さな電気の暖房が取りつけられた低い机だ。机の枠の上に、天板を乗せる前に、厚い毛布か掛け布団を広げる。床に座って足を毛布の下に滑り込ませると、暖房の暖かさが周りに閉じ込められ、下半身がとても心地よく暖まる。伝統的な日本の家はしばしば全体は暖房されなかったので、こたつは巧妙な解決を与えた。部屋全体を暖める代わりに、人を直に暖める。ほとんどエネルギーを使わず、寒い日に素晴らしく心地よく感じる。だがこたつは暖房以上だ。家族が自然に集まる場だ。人々はその周りに集まって食べ、話し、テレビを見、本を読み、うたた寝さえする。多くの日本人が、暖かい毛布の下で過ごした冬の午後の、おそらく近くで丸くなった猫との、懐かしい思い出を持つ。こたつは単純だが見事な考えだ。人を暖め、エネルギーを省き、冬の寒さの中で家族全体をやさしく引き寄せる。",
+        quiz: [
+          { q: "What is a kotatsu?", options: ["A low table with a small electric heater underneath and a blanket", "A type of cooking pot", "A winter coat"], answer: 0 },
+          { q: "How does a kotatsu save energy?", options: ["It warms the people directly instead of the whole room", "It uses no electricity and burns wood", "It only works in summer"], answer: 0 },
+          { q: "Besides keeping people warm, what else does the kotatsu do?", options: ["It draws the family together to eat, chat, and relax", "It cleans the floor", "It cooks the dinner"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1204-5",
+        title: "Why Do We Sleep?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Every single night, we lie down, close our eyes, and spend hours in a strange state in which we are barely aware of the world around us. We spend about a third of our entire lives doing it. This is sleep, something so normal that we rarely stop to wonder about it. But why exactly do we, and almost all animals, need to sleep?\n\nScientists are still studying sleep, but they have learned that it does many important jobs for the body and mind. One of the most important is rest and repair. While you sleep, your body works quietly to repair itself, to grow, and to build up energy for the next day. This is why you often feel so much better after a good night's sleep when you are tired or unwell.\n\nSleep is also vital for the brain. During the day, your brain takes in a huge amount of information. Scientists believe that while you sleep, the brain sorts through this information, strengthens important memories, and clears away waste. In a sense, sleep helps to tidy up your mind.\n\nThis is why sleep matters so much for learning. Students who sleep well often remember their lessons better than those who stay up all night.\n\nWhen we do not get enough sleep, we feel tired, grumpy, and find it hard to think clearly.\n\nSo although sleep may look like doing nothing, it is really a busy and essential time. It quietly repairs our bodies and organises our minds, preparing us for each new day.",
+        summaryJa: "なぜ眠るのかについて。毎晩、私たちは横になり、目を閉じ、周りの世界をほとんど意識しない奇妙な状態で何時間も過ごす。人生全体の約三分の一をそれに費やす。これが睡眠で、あまりに普通なので、ほとんど立ち止まって不思議に思わない。だがなぜ私たちは、そしてほぼすべての動物は、眠る必要があるのか。科学者はまだ睡眠を研究中だが、それが体と心に多くの重要な仕事をすると分かってきた。最も重要なものの一つは休息と修復だ。眠る間、体は静かに自らを修復し、成長し、翌日のためのエネルギーを蓄えようと働く。だから疲れていたり具合が悪かったりするとき、ぐっすり眠った後にずっと気分が良くなることが多い。睡眠は脳にも不可欠だ。昼の間、脳は膨大な量の情報を取り込む。科学者は、眠る間に脳がこの情報を整理し、重要な記憶を強め、老廃物を片づけると考えている。ある意味、睡眠は心を片づける助けになる。だから睡眠は学習にとても大切だ。よく眠る生徒は、徹夜する生徒より授業をよく覚えていることが多い。十分眠らないと、疲れ、不機嫌になり、はっきり考えるのが難しくなる。睡眠は何もしていないように見えても、実は忙しく不可欠な時だ。静かに体を修復し心を整理し、新しい一日に備えさせる。",
+        quiz: [
+          { q: "What is one of the most important jobs that sleep does for the body?", options: ["Rest and repair — the body repairs itself and builds up energy", "Making the body colder", "Stopping the heart"], answer: 0 },
+          { q: "What do scientists believe the brain does while you sleep?", options: ["Sorts information, strengthens memories, and clears away waste", "Forgets everything learned that day", "Stops working completely forever"], answer: 0 },
+          { q: "Why does sleep matter for learning?", options: ["Students who sleep well often remember their lessons better", "Sleep erases all lessons", "Learning only happens while awake all night"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-03",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What two forces are balanced in a star for most of its life?", options: ["An outward push from its reaction and the inward pull of gravity", "Heat and cold water", "Wind and rain"], answer: 0 },
           { q: "What causes a supernova?", options: ["A very large star runs out of fuel, so gravity makes it collapse and explode", "The star gets wet", "Another star hits it"], answer: 0 },
           { q: "Why is a supernova also a kind of beginning?", options: ["It scatters materials needed to make planets and living things", "It creates nothing new", "It makes the universe smaller"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-27",
-    passages: [
-      {
-        id: "d1127-1",
-        title: "What Is Black Friday?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Once a year, usually in late November, something remarkable happens in the world of shopping. Shops both large and small offer enormous discounts, and crowds of excited customers rush to buy things at very low prices. Online, websites are flooded with special deals. This great day of bargains has a famous name: Black Friday.\n\nBlack Friday takes place on the day after Thanksgiving, an important autumn holiday in the United States. For many people, this marks the unofficial start of the Christmas shopping season. Shops hope to attract huge numbers of customers with their biggest discounts of the year, and shoppers hope to buy gifts and expensive items at a lower cost.\n\nWhere does the name come from? One popular explanation is about money. Businesses keep records of their profits and losses. Traditionally, a loss was written in red ink, and a profit in black. The idea is that on this very busy shopping day, so many sales are made that shops finally move into the black, meaning they start to make a clear profit.\n\nIn the past, Black Friday meant huge crowds rushing into physical shops the moment they opened. Today, much of the shopping has moved online, and the sales often last for several days, or even the whole week.\n\nWhat began as an American tradition has now spread to many countries around the world. For better or worse, Black Friday has become a global event, a powerful reminder of how a single day of sales can change the shopping habits of millions of people.",
-        summaryJa: "ブラックフライデーとは何かについて。年に一度、たいてい十一月下旬、買い物の世界で注目すべきことが起こる。大小の店が巨大な割引を出し、興奮した客の群れがとても安い値段で物を買おうと押し寄せる。ネットでも特別なお得が殺到する。この大安売りの日には有名な名がある。ブラックフライデーだ。ブラックフライデーは、米国の大切な秋の祝日、感謝祭の翌日に行われる。多くの人にとって、これはクリスマス商戦の非公式な始まりを告げる。店は年で最大の割引で膨大な客を引きつけようとし、買い物客は贈り物や高価な物を安く買おうとする。名の由来は何か。有力な一説はお金に関わる。企業は損益の記録をつける。伝統的に損は赤インク、利益は黒で書かれた。この非常に忙しい買い物の日に、とても多く売れて店がついに「黒字になる」、つまり明確な利益を出し始める、という考えだ。昔は開店した途端に実店舗へ群衆が殺到することを意味した。今や多くがネットに移り、セールは数日、時に一週間続く。米国の伝統が今や世界中に広がった。たった一日のセールが何百万人の買い物習慣を変えうると示す。",
-        quiz: [
-          { q: "When does Black Friday take place?", options: ["On the day after Thanksgiving, in late November", "On New Year's Day", "In the middle of summer"], answer: 0 },
-          { q: "What does Black Friday mark for many people?", options: ["The unofficial start of the Christmas shopping season", "The end of all shopping", "A national day of rest"], answer: 0 },
-          { q: "What is one popular explanation for the name?", options: ["Shops make so many sales that they move 'into the black,' meaning a clear profit", "The sky turns black", "Everyone wears black"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1127-2",
-        title: "How Do Barcodes Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Look at almost any product in a shop, and you will find it: a small rectangle of black lines of different widths, printed on the packaging. This is a barcode. At the checkout, a shop assistant passes it over a scanner, there is a quick beep, and the price appears instantly. It seems simple, but a barcode is a clever way of writing information in a form that a machine can read very quickly.\n\nThe key idea is that a barcode is a code made of lines. The pattern of black bars and the white spaces between them is not just decoration. It represents a number, usually the unique number that identifies that particular product. Thick lines, thin lines, and the gaps between them are arranged in a careful pattern that stands for the digits of this number.\n\nSo how does the machine read it? The scanner shines a beam of light, often a red laser, across the barcode. The black bars absorb the light, while the white spaces reflect it back. A sensor in the scanner detects this pattern of reflected light, measuring where the light bounces back strongly and where it does not. In this way, it reads the pattern of bars and spaces and turns it back into the number.\n\nThe scanner then sends this number to the shop's computer, which looks it up to find the product's name and price.\n\nSo a barcode is simply a number written in light and dark stripes. It is a small, brilliant invention that has made shopping faster and helped shops keep track of millions of products with ease.",
-        summaryJa: "バーコードの仕組みについて。店のほぼどの商品を見ても見つかる。包装に印刷された、幅の異なる黒い線の小さな長方形だ。これがバーコードだ。レジで店員がスキャナーの上を通すと、素早くピッと鳴り、値段が即座に現れる。単純に見えるが、バーコードは機械がとても速く読める形で情報を書く巧妙な方法だ。鍵となる考えは、バーコードが線でできた符号だということだ。黒い棒と間の白い空間の模様は、単なる飾りではない。ある数字、たいていその特定の商品を識別する固有の番号を表す。太い線、細い線、その間の隙間が、この番号の各桁を表す入念な模様に並ぶ。では機械はどう読むのか。スキャナーは光の筋、しばしば赤いレーザーをバーコードに当てる。黒い棒は光を吸収し、白い空間は反射して返す。スキャナーのセンサーがこの反射光の模様を感知し、どこで光が強く跳ね返りどこで返らないかを測る。こうして棒と空間の模様を読み、番号に戻す。スキャナーはこの番号を店のコンピューターに送り、商品名と値段を調べる。要するに、光と暗の縞で書かれた番号だ。買い物を速くし、商品管理を容易にした見事な発明だ。",
-        quiz: [
-          { q: "What does the pattern of lines in a barcode represent?", options: ["A number, usually the one that identifies that product", "Just decoration", "The shop's address"], answer: 0 },
-          { q: "How does the scanner read a barcode?", options: ["It shines light; black bars absorb it and white spaces reflect it back", "It takes a photo and prints it", "It weighs the product"], answer: 0 },
-          { q: "What does the scanner do with the number it reads?", options: ["It sends it to the computer, which finds the product's name and price", "It throws it away", "It changes the price randomly"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1127-3",
-        title: "What Are Human Rights?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Imagine being told that you were not allowed to say what you think, or to follow your own beliefs. Imagine being punished without a fair trial, or being treated cruelly simply because of who you are. Most people feel, deep down, that this would be wrong. This feeling points to one of the most important ideas in the modern world: human rights.\n\nHuman rights are the basic rights and freedoms that belong to every single person, simply because they are human. They are not given by a government or earned through hard work. The idea is that every person is born with them, and no one should be allowed to take them away. Importantly, they belong to everyone equally, regardless of their country, their religion, their wealth, or their background.\n\nWhat are these rights? They include the right to life and safety, the freedom to think and speak, the right to be treated fairly and equally under the law, and the right to basic things like food, shelter, and education.\n\nAfter the terrible suffering of past wars, the countries of the world came together and wrote down a list of these rights, agreeing that they should be protected everywhere. This was a historic moment, a shared promise about how all human beings deserve to be treated.\n\nOf course, human rights are not always respected, and in many places people still struggle for them. But the idea itself remains powerful and hopeful. It says that every person, no matter who they are, has a basic dignity that deserves respect, and this belief continues to guide the world toward a fairer future.",
-        summaryJa: "人権とは何かについて。自分の考えを言うことも、自分の信念に従うことも許されないと告げられると想像しよう。公正な裁判なしに罰せられ、ただ自分が何者かという理由で残酷に扱われると想像しよう。ほとんどの人は心の奥で、これは間違っていると感じる。この感覚は現代世界で最も重要な考えの一つ、人権を指している。人権とは、人間であるというだけで、一人一人に属する基本的な権利と自由だ。政府が与えるものでも、努力で得るものでもない。すべての人が生まれながらに持ち、誰もそれを奪えてはならない、という考えだ。重要なのは、国・宗教・富・生い立ちにかかわらず、万人に等しく属することだ。これらの権利とは何か。生命と安全の権利、考え話す自由、法の下で公正かつ平等に扱われる権利、そして食料・住まい・教育といった基本的なものへの権利を含む。過去の戦争のひどい苦しみの後、世界の国々が集まりこれらの権利の一覧を書き記し、どこでも守られるべきだと合意した。歴史的な瞬間、全人類がどう扱われるべきかの共有の約束だった。常に尊重されるわけではなく、多くの場所で人々はなお人権を求めて闘う。だが考え自体は力強く希望に満ちる。",
-        quiz: [
-          { q: "What are human rights?", options: ["Basic rights and freedoms that belong to every person, just for being human", "Rights only for rich people", "Rewards you must earn through work"], answer: 0 },
-          { q: "Who do human rights belong to?", options: ["Everyone equally, regardless of country, religion, wealth, or background", "Only citizens of one country", "Only powerful leaders"], answer: 0 },
-          { q: "What did the countries of the world do after past wars?", options: ["They wrote down a list of rights and agreed to protect them everywhere", "They ignored the problem", "They removed all rights"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1127-4",
-        title: "Shoji: Japanese Paper Sliding Doors",
-        level: "★★☆",
-        genre: "日本",
-        text: "Step inside a traditional Japanese house, and you will notice that the walls are not quite what you might expect. Instead of solid, fixed walls, many of the inner dividers are light screens that can slide smoothly to one side. The most beautiful of these are called shoji: wooden frames filled in not with glass, but with soft white paper.\n\nA shoji screen is made of a delicate grid of thin wooden strips, over which a special, strong paper is stretched. The result is a panel that is light, graceful, and, most importantly, able to let light pass through it. During the day, sunlight shines softly through the white paper, filling the room with a gentle, even glow, without the harsh glare of direct sun.\n\nBecause shoji slide along grooves in the floor and ceiling, they are wonderfully flexible. A single large room can be divided into smaller spaces by sliding the screens closed, or opened up into one big area by sliding them aside. In this way, a Japanese home can easily change to suit the season or the moment.\n\nShoji also connect the inside of a house with the garden and nature outside. When slid open, they frame a view of the garden like a living picture.\n\nThis clever design reflects important ideas in Japanese culture: a love of natural materials, a preference for soft, gentle light, and a flexible, uncluttered way of using space. The shoji is simple, beautiful, and practical, a quiet work of art that forms the very walls of the traditional Japanese home.",
-        summaryJa: "障子、日本の紙の引き戸について。伝統的な日本の家に入ると、壁が予想とは少し違うことに気づく。固定された固い壁の代わりに、内側の仕切りの多くは、片側へ滑らかに滑らせられる軽い建具だ。中でも最も美しいものを障子と呼ぶ。ガラスでなく柔らかな白い紙を張った木の枠だ。障子は細い木の桟の繊細な格子でできて、その上に特別で丈夫な紙が張られる。できあがるのは、軽く優美で、何より光を通せる板だ。昼間、日光が白い紙を柔らかく通り、直射日光のまぶしさなしに、部屋を穏やかで均一な明るさで満たす。障子は床と天井の溝に沿って滑るので、見事に柔軟だ。一つの大きな部屋を、障子を閉じて小さな空間に分けたり、脇へ寄せて一つの広い空間に開いたりできる。こうして日本の家は季節や場面に合わせて容易に変わる。障子は家の内側と外の庭や自然もつなぐ。開ければ庭の眺めを生きた絵のように縁取る。自然素材への愛、柔らかな光の好み、柔軟で簡素な空間の使い方を映す。簡素で美しく実用的な、静かな芸術だ。",
-        quiz: [
-          { q: "What is a shoji screen made of?", options: ["A wooden frame filled with soft white paper", "Thick stone", "Solid metal"], answer: 0 },
-          { q: "Why is a room with shoji filled with a gentle glow?", options: ["Sunlight shines softly through the white paper", "There are many electric lamps", "The paper is painted black"], answer: 0 },
-          { q: "Why are shoji wonderfully flexible?", options: ["They slide to divide a room or open it into one big space", "They are fixed and never move", "They are very heavy"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1127-5",
-        title: "Why Do We Have Two Eyes?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "We have two eyes, two ears, and one nose. Having two ears helps us tell which direction a sound comes from. But why do we have two eyes, sitting so close together and both pointing forward? If they both look at the same thing, why not just have one? The answer reveals a wonderful trick that our brain performs every moment, giving us a special power: the ability to see the world in three dimensions.\n\nHere is the key. Although your two eyes are close together, they are not in exactly the same place. Your left eye sees the world from a point a few centimetres to the left of your right eye. This means each eye sees a slightly different view. You can prove this easily: hold up one finger, and look at it while closing one eye, then the other. The finger seems to jump from side to side, because each eye sees it against a slightly different background.\n\nYour clever brain takes these two slightly different pictures and combines them into a single image. By comparing the small differences between the two views, the brain can judge how far away things are. This gives us depth perception, the ability to see that some things are near and others are far.\n\nThis power is incredibly useful. It helps us catch a ball, pour water into a glass, or judge the distance of a step without falling.\n\nSo having two eyes is not just a spare in case one is damaged. It is the secret to seeing a rich, deep, three-dimensional world, built by a brain cleverly combining two flat pictures into one.",
-        summaryJa: "なぜ私たちは目が二つあるのかについて。私たちは目が二つ、耳が二つ、鼻が一つある。耳が二つあると音がどの方向から来るか分かる。だがなぜ目は二つあり、こんなに近くに並び、両方前を向くのか。両方同じ物を見るなら、一つでよいのでは。答えは、脳が毎瞬間行う見事な技を明かす。世界を三次元で見る特別な力を与えるのだ。鍵はこうだ。二つの目は近いが、まったく同じ場所にはない。左目は右目より数センチ左の点から世界を見る。つまり各目はわずかに異なる光景を見る。簡単に確かめられる。指を一本立て、片目を閉じて見て、次にもう片方で見る。指が左右に跳ぶように見える。各目がわずかに異なる背景に対して指を見るからだ。賢い脳はこの二つのわずかに異なる像を取り、一つの像に合わせる。二つの眺めの小さな違いを比べ、物がどれだけ遠いか判断できる。これが奥行き知覚、近い物と遠い物を見分ける力だ。この力はとても役立つ。ボールを捕らえ、コップに水を注ぎ、転ばず段差の距離を測るのを助ける。目が二つあるのは予備のためだけでない。豊かで奥行きある三次元の世界を見る秘密だ。",
-        quiz: [
-          { q: "Why do our two eyes each see a slightly different view?", options: ["They are in slightly different places, a few centimetres apart", "They point in opposite directions", "One eye is much bigger"], answer: 0 },
-          { q: "What does the brain do with the two different pictures?", options: ["It combines them and judges how far away things are", "It throws one away", "It keeps them completely separate"], answer: 0 },
-          { q: "What is 'depth perception' useful for?", options: ["Catching a ball, pouring water, or judging the distance of a step", "Hearing sounds better", "Smelling food"], answer: 0 }
         ]
       }
     ]
