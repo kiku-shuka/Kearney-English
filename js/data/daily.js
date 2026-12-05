@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-05",
+    passages: [
+      {
+        id: "d1205-1",
+        title: "Why Do We Use Money?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Every day, we hand over coins, notes, or a quick tap of a card to buy the things we need. We are so used to money that we rarely stop to ask a simple question: why do we use it at all? To understand the answer, it helps to imagine a world with no money.\n\nLong ago, before money existed, people traded by swapping goods directly. This is called barter. A farmer with too much wheat might swap some of it with a neighbour for a chicken. At first this sounds simple, but it has a big problem. Imagine you make shoes and you want some fish. You must find a fisherman who happens to want shoes at that very moment. If he does not need shoes, no trade can happen. This makes trading slow and difficult.\n\nMoney was invented to solve this problem. Money is something that everyone agrees to accept in exchange for goods and services. The shoemaker can now simply sell shoes to anyone for money, and then use that money to buy fish from the fisherman. The fisherman does not need shoes at all; he just needs the money, which he can spend on whatever he likes.\n\nMoney also makes it easy to compare the value of different things, and it can be saved for the future, unlike fish, which would quickly go bad.\n\nSo we use money because it makes trading simple, fair, and flexible. It is one of the most powerful and useful ideas humans have ever invented.",
+        summaryJa: "なぜお金を使うのかについて。毎日、私たちは必要なものを買うために硬貨や紙幣を手渡し、あるいはカードをさっとかざす。お金にあまりに慣れ、単純な問いをめったに立ち止まって尋ねない。そもそもなぜお金を使うのか。答えを理解するには、お金のない世界を想像すると助けになる。昔、お金が存在する前、人々は品を直に交換して取引した。これを物々交換という。小麦が余った農家は、一部を隣人の鶏と交換したかもしれない。初めは単純に聞こえるが、大きな問題がある。あなたが靴を作り、魚が欲しいとしよう。ちょうどその瞬間に靴を欲しがる漁師を見つけねばならない。彼が靴を要らなければ、取引は起こらない。これは取引を遅く難しくする。お金はこの問題を解くために発明された。お金は、品やサービスと交換に誰もが受け取ると同意する何かだ。靴屋は今や誰にでもお金で靴を売り、そのお金で漁師から魚を買える。漁師は靴はまったく要らない。お金が要るだけで、好きなものに使える。お金はまた異なるものの価値を比べやすくし、すぐ腐る魚と違い、将来のために蓄えられる。お金を使うのは、取引を単純・公平・柔軟にするからだ。人間が発明した最も強力で役立つ考えの一つだ。",
+        quiz: [
+          { q: "What is barter?", options: ["Trading by swapping goods directly, without money", "A kind of modern bank card", "A type of coin"], answer: 0 },
+          { q: "What big problem does barter have?", options: ["You must find someone who wants exactly what you have at that moment", "Goods are always too cheap", "It is too fast to control"], answer: 0 },
+          { q: "How does money solve this problem?", options: ["Everyone accepts money in exchange, so you can buy and sell freely", "It makes all goods disappear", "It stops people from trading"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1205-2",
+        title: "How Does a Camera Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "With a single press of a button, a camera can capture a moment forever, freezing a smiling face or a beautiful view into a picture we can keep for years. Whether it is a camera on a phone or a large professional one, the basic idea behind how it works is surprisingly simple, and it is quite similar to how our own eyes work.\n\nThe first key part of any camera is the lens. A lens is a specially shaped piece of clear glass or plastic. Its job is to gather the light that bounces off the scene in front of it and bend that light so that it comes together to form a sharp, clear image inside the camera.\n\nBut an image alone is not enough; the camera must also record it. In older cameras, the image was captured on a special film that reacted to light. In modern digital cameras and phones, the lens focuses the light onto an electronic sensor instead. This sensor is covered with millions of tiny points that measure the light falling on them, turning the picture into digital information the device can store.\n\nA camera must also control how much light enters. If too much light comes in, the picture looks too bright; if too little, it looks too dark. So the camera carefully controls the opening and the time the light is let in.\n\nSo a camera works by gathering light through a lens and recording the image it forms. It is, in a way, a mechanical eye with a perfect memory.",
+        summaryJa: "カメラの仕組みについて。ボタンを一度押すだけで、カメラは一瞬を永遠に捉え、ほほえむ顔や美しい景色を、何年も保てる写真に凍らせられる。電話のカメラでも大きな専門のものでも、その働きの背後の基本の考えは意外に単純で、私たち自身の目の働きによく似ている。どのカメラでも最初の鍵となる部分はレンズだ。レンズは特別な形をした透明なガラスか樹脂の片だ。その仕事は、前の景色から跳ね返る光を集め、その光を曲げて、カメラの中で鋭く明瞭な像を結ばせることだ。だが像だけでは足りない。カメラはそれを記録もせねばならない。古いカメラでは、像は光に反応する特別なフィルムに捉えられた。現代のデジタルカメラや電話では、レンズは代わりに光を電子センサーに集める。このセンサーは、当たる光を測る何百万もの小さな点で覆われ、絵を装置が保存できるデジタル情報に変える。カメラは入る光の量も制御せねばならない。光が入りすぎれば写真は明るすぎ、少なすぎれば暗すぎる。だからカメラは開口と光を入れる時間を慎重に制御する。カメラはレンズで光を集め、結ぶ像を記録して働く。いわば完璧な記憶を持つ機械の目だ。",
+        quiz: [
+          { q: "What is the job of the camera's lens?", options: ["To gather light and bend it to form a sharp image inside the camera", "To make a loud sound", "To store the pictures"], answer: 0 },
+          { q: "How do modern digital cameras record an image?", options: ["The lens focuses light onto an electronic sensor", "They paint it by hand", "They use special film only"], answer: 0 },
+          { q: "Why must a camera control how much light enters?", options: ["Too much light looks too bright and too little looks too dark", "Light has no effect on the picture", "To make the camera heavier"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1205-3",
+        title: "What Does the World Health Organization Do?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Diseases do not carry passports. A sickness that begins in one country can, if we are not careful, spread quickly across borders to affect people all over the world. Because health is a problem that crosses borders, the countries of the world decided they needed a way to work together to protect it. For this reason, they created the World Health Organization, often shortened to the WHO.\n\nThe WHO is a large international body whose goal is to help all people live healthier lives. Nearly every country in the world is a member. Rather than replacing each country's own doctors and hospitals, the WHO works alongside them, helping nations cooperate on health.\n\nThe WHO does many important jobs. One of the most vital is watching for and fighting the spread of disease. When a dangerous illness appears somewhere, the WHO helps to track it, warns other countries, and sends experts and supplies to help. It also runs huge programmes to protect people, for example by helping to vaccinate millions of children against serious diseases.\n\nThe WHO also gathers and shares reliable health information. It studies what makes people ill and advises countries on how to keep their people safe and well.\n\nOf course, with so many countries and such big challenges, the WHO's work is difficult, and it cannot solve every problem alone.\n\nSo the World Health Organization is, at heart, a way for the world to guard its health together, built on the simple truth that when it comes to disease, no country is truly alone.",
+        summaryJa: "世界保健機関（WHO）は何をするのかについて。病気はパスポートを持たない。ある国で始まった病は、気をつけないと、国境を越えて素早く広がり、世界中の人に影響しうる。健康は国境を越える問題なので、世界の国々はそれを守るために協力する方法が要ると決めた。このため、しばしばWHOと略される世界保健機関を作った。WHOは、すべての人がより健やかに暮らせるよう助けることを目標とする大きな国際組織だ。世界のほぼすべての国が加盟国だ。各国自身の医師や病院に取って代わるのでなく、WHOはそれらと並んで働き、国々が健康で協力するのを助ける。WHOは多くの重要な仕事をする。最も不可欠なものの一つは、病気の広がりを見張り、闘うことだ。危険な病がどこかに現れると、WHOはそれを追い、他の国に警告し、専門家や物資を送って助ける。人々を守る大規模な事業も運営し、例えば何百万もの子どもを重い病気から守る予防接種を助ける。WHOは信頼できる健康情報を集め分かち合いもする。何が人を病気にするか研究し、国々に人々を安全で健やかに保つ方法を助言する。もちろん、これほど多くの国と大きな課題があるので、WHOの仕事は難しく、独りですべての問題は解けない。WHOは要するに、世界が共に健康を守る方法で、病気に関しては真にひとりの国はないという単純な真実の上に築かれている。",
+        quiz: [
+          { q: "Why did countries create the World Health Organization?", options: ["Because health is a problem that crosses borders and needs cooperation", "To build hospitals on the Moon", "To stop all travel between countries"], answer: 0 },
+          { q: "What is one of the WHO's most vital jobs?", options: ["Watching for and fighting the spread of disease", "Selling medicine for profit", "Making films about doctors"], answer: 0 },
+          { q: "How does the WHO work with each country?", options: ["It works alongside them, helping nations cooperate on health", "It replaces all their doctors and hospitals", "It ignores them completely"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1205-4",
+        title: "Joya no Kane: The New Year's Eve Bells",
+        level: "★★☆",
+        genre: "日本",
+        text: "As the very last minutes of the year tick away on the thirty-first of December, a deep and beautiful sound drifts through the cold night air across Japan. From Buddhist temples everywhere, great bells begin to ring, slowly and solemnly, one deep note after another. This moving New Year's Eve custom is called joya no kane, \"the bell of the watch-night.\"\n\nWhat makes this custom special is the number of times the bell is rung. Each temple rings its great bell exactly 108 times. This particular number is deeply meaningful in Buddhist tradition. It is said that human beings have 108 worldly desires or troubles, such as anger, greed, and jealousy, that cause us suffering.\n\nWith each slow ring of the bell, one of these 108 troubles is said to be driven away. By the time the final note sounds, usually just as the new year begins, all of them have symbolically been cleared from the heart. In this way, people can enter the new year with a calm and purified mind, free from the troubles of the old year.\n\nThe bells are rung slowly, so that the 108 rings stretch across the final hour of the year and into the first moments of the new one. Many people visit a temple to listen, or even to take a turn at ringing the great bell themselves.\n\nSo joya no kane is a peaceful and thoughtful farewell to the year. Its deep, slow notes invite everyone to let go of their troubles and begin again.",
+        summaryJa: "除夜の鐘について。十二月三十一日、年のまさに最後の数分が刻々と過ぎるころ、深く美しい音が日本中の冷たい夜気に漂う。至る所の仏教寺院から、大きな鐘がゆっくり厳かに鳴り始め、深い一音また一音と続く。この心を動かす大晦日の習慣を除夜の鐘という。「夜を見守る鐘」の意だ。この習慣を特別にするのは、鐘を鳴らす回数だ。各寺はその大鐘をちょうど百八回鳴らす。この特別な数は仏教の伝統で深い意味を持つ。人間には、怒り・貪欲・嫉妬など、苦しみを起こす百八の煩悩があると言われる。鐘がゆっくり鳴るごとに、この百八の煩悩の一つが追い払われると言われる。最後の音が鳴るころ、たいてい新年が始まるちょうどその時、そのすべてが象徴的に心から払われている。こうして人々は、古い年の煩悩から自由に、穏やかで清められた心で新年に入れる。鐘はゆっくり鳴らされ、百八の音が年の最後の一時間から新しい年の最初の瞬間まで渡る。多くの人が寺を訪ね、聞いたり、自ら大鐘を鳴らす番に加わったりする。除夜の鐘は、年への平和で思慮深い別れだ。その深くゆっくりした音は、皆に煩悩を手放し、やり直すよう誘う。",
+        quiz: [
+          { q: "How many times is each temple bell rung for joya no kane?", options: ["Exactly 108 times", "Only once", "A thousand times"], answer: 0 },
+          { q: "What does the number 108 represent in this tradition?", options: ["The 108 worldly desires or troubles that cause people suffering", "The number of temples in Japan", "The hours in a day"], answer: 0 },
+          { q: "What is each ring of the bell said to do?", options: ["Drive away one of the 108 troubles from the heart", "Add a new wish", "Wake up the whole town"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1205-5",
+        title: "Why Is the Sky Blue?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "On a clear, sunny day, we look up and see a vast dome of beautiful blue stretching overhead. It is such a familiar sight that few people ask why. Why is the sky blue, and not green, or purple, or simply the black of space? The answer is a lovely piece of science hidden in ordinary sunlight.\n\nThe first surprising fact is that sunlight, which looks white or colourless, is actually made up of all the colours of the rainbow mixed together. We can see this when sunlight passes through a glass prism or forms a rainbow, splitting into red, orange, yellow, green, blue, and violet.\n\nThese different colours of light behave in slightly different ways. As sunlight travels down through the air, it bumps into the countless tiny molecules of gas that make up our atmosphere. Here is the key: the blue part of the light gets scattered, or bounced around, by these tiny molecules far more than the other colours do.\n\nSo as you look up at the daytime sky, blue light is being scattered in every direction all across the sky, and much of it is bounced down towards your eyes. This scattered blue light, coming from all over, is what you see as the colour of the sky.\n\nThis same effect explains sunsets. When the sun is low, its light travels through much more air, scattering away the blue and leaving the reds and oranges we love.\n\nSo the sky is blue simply because tiny molecules in the air scatter blue light best of all.",
+        summaryJa: "なぜ空は青いのかについて。よく晴れた日に、見上げると、頭上に広がる美しい青の巨大な天蓋が見える。あまりに見慣れた光景なので、なぜかと尋ねる人はほとんどいない。なぜ空は青く、緑や紫や、ただ宇宙の黒ではないのか。答えは、普通の日光に隠れた素敵な科学の一片だ。最初の意外な事実は、白く無色に見える日光が、実は虹のすべての色が混ざってできていることだ。日光がガラスのプリズムを通ったり虹を作ったりして、赤・橙・黄・緑・青・紫に分かれるとき、これが見える。これらの異なる色の光は、わずかに異なる振る舞いをする。日光が空気を通って降りてくるとき、大気を作る無数の小さな気体の分子にぶつかる。ここが鍵だ。光の青い部分は、この小さな分子に、他の色よりずっと多く散らされる、つまり跳ね回される。だから昼の空を見上げると、青い光が空一面であらゆる方向に散らされ、その多くがあなたの目に向かって跳ね下ろされる。この至る所から来る散らされた青い光が、空の色として見えるものだ。同じ効果が夕焼けを説明する。太陽が低いと、その光はずっと多くの空気を通り、青を散らし去り、私たちの好きな赤や橙を残す。空が青いのは、ただ空気中の小さな分子が青い光を最もよく散らすからだ。",
+        quiz: [
+          { q: "What is sunlight actually made of?", options: ["All the colours of the rainbow mixed together", "Only blue light", "Nothing but white paint"], answer: 0 },
+          { q: "Why does the sky look blue?", options: ["Tiny molecules in the air scatter blue light much more than other colours", "The sky is painted blue", "Space itself is blue"], answer: 0 },
+          { q: "Why do sunsets look red and orange?", options: ["The low sun's light travels through more air, scattering away the blue", "The sun changes colour at night", "Red light disappears at sunset"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-04",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Where is the system that controls our balance?", options: ["Deep inside each ear, beyond the hearing part", "In the stomach", "In the fingertips"], answer: 0 },
           { q: "How do the balance sensors work?", options: ["Tiny hairs feel fluid moving in looping tubes as the head tilts and turns", "They taste the air", "They count footsteps"], answer: 0 },
           { q: "Why can spinning around make you feel dizzy?", options: ["The fluid keeps moving even after you stop, confusing your brain", "Your eyes close", "Your ears grow bigger"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-28",
-    passages: [
-      {
-        id: "d1128-1",
-        title: "How Does Online Shopping Work?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Not long ago, buying something meant travelling to a shop, choosing an item from the shelf, and carrying it home. Today, millions of people buy things without leaving their homes at all. With a few taps on a phone, a product can appear at your door a day or two later. This is online shopping, and behind its simple, magical convenience lies a huge and carefully organised system.\n\nIt begins with the website or app, a kind of digital shop. Here, instead of walking down aisles, you look through pictures and descriptions of products. You can search for exactly what you want, compare prices, and read reviews from other customers, all in a few seconds.\n\nWhen you decide to buy, you pay electronically, usually with a card or a phone app. The moment your order is placed, a message is sent to a large building called a warehouse, far away. Inside this warehouse, workers, and increasingly robots, find your item among thousands of others, pack it into a box, and prepare it for its journey.\n\nThen the delivery begins. Your package travels by truck, and sometimes by plane, passing through sorting centres until it reaches a driver who brings it to your door.\n\nThis whole system depends on speed and organisation. Companies compete to deliver faster and more cheaply than ever before.\n\nOnline shopping has changed the world of business forever. It offers amazing choice and convenience, though it also means fewer visits to local shops. Behind every simple click to buy, a remarkable chain of computers, warehouses, and vehicles springs quietly into action.",
-        summaryJa: "オンラインショッピングの仕組みについて。少し前まで、何かを買うとは店へ行き、棚から品を選び、家へ持ち帰ることだった。今や何百万もの人が、家を一歩も出ずに物を買う。スマホを数回触れるだけで、一、二日後に商品が玄関に現れる。これがオンラインショッピングで、その単純で魔法のような便利さの裏には、巨大で入念に組織された仕組みがある。始まりはウェブサイトやアプリ、デジタルの店だ。ここでは通路を歩く代わりに、商品の写真と説明を見る。欲しい物を検索し、値段を比べ、他の客の評価を読める、すべて数秒で。買うと決めると電子的に、たいていカードやスマホアプリで払う。注文した瞬間、遠くの倉庫という大きな建物にメッセージが送られる。この倉庫の中で、作業員、そしてますます増えるロボットが、何千もの中からあなたの品を見つけ、箱に詰め、旅の支度をする。それから配達が始まる。荷物はトラック、時に飛行機で運ばれ、仕分け拠点を通り、玄関へ届ける運転手に届く。この仕組み全体は速さと組織に頼る。企業はより速く安く届けようと競う。業界を永遠に変えた。素晴らしい選択と便利さを与えるが、地元の店を訪れる機会は減る。",
-        quiz: [
-          { q: "What happens the moment you place an online order?", options: ["A message is sent to a warehouse to find and pack your item", "The shop closes", "Nothing happens for a year"], answer: 0 },
-          { q: "Who finds your item in the warehouse?", options: ["Workers, and increasingly robots", "Only the customer", "No one; it stays there"], answer: 0 },
-          { q: "What does the whole online shopping system depend on?", options: ["Speed and organisation", "Being as slow as possible", "Having no computers"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1128-2",
-        title: "How Do Rockets Reach Space?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "To send a satellite, a telescope, or a person into space, we need to escape the pull of the Earth. This is extraordinarily difficult. The Earth's gravity constantly pulls everything down towards it, and to break free, a machine must travel faster and push harder than almost anything else humans build. The machine that does this is the rocket.\n\nThe basic idea behind a rocket is surprisingly simple, and you can feel it yourself. If you blow up a balloon and let it go, it zooms around the room. As the air rushes out of the back, the balloon is pushed in the opposite direction, forwards. A rocket works on exactly this principle.\n\nInstead of air, a rocket burns a huge amount of fuel very quickly, creating a powerful stream of hot gas. This gas is forced out of the bottom of the rocket at tremendous speed. As the gas shoots downward, it pushes the rocket upward with equal force. This pushing force is called thrust, and it must be strong enough to lift the enormous weight of the rocket and overcome gravity.\n\nBecause rockets need so much fuel, they are mostly giant fuel tanks. They are often built in sections, called stages. As each stage uses up its fuel, it is dropped away, making the rocket lighter so it can keep accelerating.\n\nReaching space takes just a few minutes of burning, but a huge amount of planning and power. From launch to orbit, a rocket is one of the most powerful and dramatic machines ever built, carrying our dreams and our discoveries up beyond the sky.",
-        summaryJa: "ロケットはどうやって宇宙へ達するのかについて。衛星や望遠鏡、人を宇宙へ送るには、地球の引力から脱しなければならない。これは極めて難しい。地球の重力はあらゆるものを常に下へ引き、振り切るには、人間が作るほぼ何よりも速く進み強く押さねばならない。これを行う機械がロケットだ。ロケットの基本の考えは意外に単純で、自分で感じられる。風船を膨らませて放すと部屋中を飛び回る。空気が後ろから勢いよく出ると、風船は反対方向、前へ押される。ロケットはまさにこの原理で働く。空気の代わりに、ロケットは大量の燃料を非常に速く燃やし、熱いガスの強力な流れを作る。このガスがロケットの底からものすごい速さで押し出される。ガスが下へ噴き出すと、同じ力でロケットを上へ押す。この押す力を推力といい、ロケットの巨大な重さを持ち上げ重力に打ち勝つほど強くなければならない。燃料が大量に要るので、ロケットはほぼ巨大な燃料タンクだ。段という部分に分けて作られることが多い。各段が燃料を使い切ると切り離され、軽くなって加速を続けられる。宇宙に達するのは数分の燃焼だが、膨大な計画と力が要る。",
-        quiz: [
-          { q: "What simple example shows how a rocket works?", options: ["A balloon that zooms forward as air rushes out the back", "A stone falling to the ground", "A floating cloud"], answer: 0 },
-          { q: "What is 'thrust'?", options: ["The pushing force that lifts the rocket as gas shoots downward", "A kind of fuel tank", "The color of the rocket"], answer: 0 },
-          { q: "Why are rockets built in sections, or stages?", options: ["Each stage is dropped when empty, making the rocket lighter to keep accelerating", "To make them look nicer", "So they can carry more passengers"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1128-3",
-        title: "How Do Countries Bring Clean Water to Everyone?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "When you feel thirsty, you can probably turn on a tap and drink clean, safe water without a second thought. It is easy to forget that, for millions of people around the world, this simple act is not possible. In many places, clean water is scarce, and the water people do have may be dirty and full of germs that cause terrible diseases. Bringing clean, safe water to everyone on Earth is one of the world's most important challenges.\n\nThe problem is not always a lack of water itself. Often, the water is there, but it is not safe to drink, or it is very far away. In some villages, people, often women and children, must walk for hours every day just to collect water, which may still make them sick.\n\nSo how is the world working to solve this? There are several key efforts. One is building wells, which reach clean water deep underground, close to where people live. Another is building systems to clean dirty water and to carry it safely in pipes. Teaching people about hygiene, such as the importance of clean water for washing, is also vital.\n\nThis work is often done by governments, international organisations, and charities working together. Richer nations help pay for projects in poorer regions.\n\nProgress has been real and encouraging. Over the years, billions more people have gained access to clean water. Yet much work remains. Clean water is not a luxury; it is a basic human need, and ensuring that everyone, everywhere can drink safely is a goal worth striving for.",
-        summaryJa: "国々はどうやって皆に清潔な水を届けるのかについて。喉が渇けば、たいてい蛇口をひねり、何気なく清潔で安全な水を飲める。世界中の何百万もの人にとってこの単純な行為ができないことを忘れがちだ。多くの場所で清潔な水は乏しく、手に入る水も汚れていて、ひどい病気を起こす細菌に満ちていることがある。地球上の皆に清潔で安全な水を届けることは、世界で最も重要な課題の一つだ。問題は必ずしも水自体の不足ではない。しばしば水はあるが、飲むには安全でない、あるいはとても遠い。村によっては、人々、しばしば女性や子どもが、水を汲むためだけに毎日何時間も歩かねばならず、その水で病気になることさえある。では世界はどう解決しようとしているのか。いくつかの重要な取り組みがある。一つは井戸を掘ることで、人々の暮らす近くで地下深くの清潔な水に達する。もう一つは汚れた水をきれいにし、管で安全に運ぶ仕組みを作ることだ。衛生、例えば洗うための清潔な水の大切さを教えることも重要だ。政府・国際機関・慈善団体が協力して行うことが多い。豊かな国が貧しい地域の事業を助ける。進歩は本物だ。だがなお課題は多い。清潔な水は贅沢でなく、基本的な人間の必要だ。",
-        quiz: [
-          { q: "What is often the real problem with water?", options: ["The water is there but not safe to drink, or very far away", "There is never any water at all", "Water is too cheap"], answer: 0 },
-          { q: "What is one key effort to provide clean water?", options: ["Building wells that reach clean water deep underground", "Removing all the water", "Making water more expensive"], answer: 0 },
-          { q: "Who often does this work?", options: ["Governments, international organisations, and charities together", "Only one person", "No one at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1128-4",
-        title: "Geta: Japan's Traditional Wooden Sandals",
-        level: "★★☆",
-        genre: "日本",
-        text: "If you watch people wearing traditional clothing at a Japanese summer festival, you may hear a distinctive sound: a cheerful karan, koron as they walk. This pleasant clacking comes from their footwear, a kind of traditional wooden sandal called geta. For hundreds of years, geta have been a familiar part of Japanese life.\n\nA geta is quite different from a normal shoe. It is made of a flat wooden base, held onto the foot by a cloth strap that passes between the big toe and the second toe. Underneath the wooden base are usually two wooden teeth, which raise the whole sandal a few centimetres off the ground.\n\nThese raised teeth are very practical. In the past, roads were often muddy or wet, and the height of the geta kept the wearer's feet, and the bottom of their beautiful kimono, clean and dry above the dirt. In snow or rain, this was especially useful.\n\nThe famous clacking sound of geta comes from these wooden teeth tapping against hard ground. To many Japanese people, this sound brings back warm memories of summer festivals, firework displays, and relaxed evenings in a light cotton kimono.\n\nToday, most people wear modern shoes in daily life. But geta are still worn on special occasions, especially with traditional clothing at summer festivals or when staying at a traditional inn.\n\nSo geta are more than just old-fashioned footwear. They are a simple, clever design, and their gentle, clacking music remains one of the charming, nostalgic sounds of a Japanese summer.",
-        summaryJa: "下駄、日本の伝統的な木のサンダルについて。日本の夏祭りで伝統的な装いの人々を見ると、特徴的な音が聞こえるかもしれない。歩くときの陽気な「カラン、コロン」という音だ。この心地よいカランという音は、下駄という伝統的な木のサンダルの履物から来る。何百年も、下駄は日本の生活の身近な一部だった。下駄は普通の靴とかなり違う。平らな木の台でできて、親指と人さし指の間を通る布の鼻緒で足に留める。木の台の下にはたいてい二本の木の「歯」があり、サンダル全体を地面から数センチ持ち上げる。この高い歯はとても実用的だ。昔、道はしばしばぬかるみや濡れていて、下駄の高さが履く人の足と美しい着物の裾を、汚れの上に清潔で乾いたまま保った。雪や雨では特に役立った。下駄の有名なカランという音は、この木の歯が硬い地面を叩くことから来る。多くの日本人にとって、この音は夏祭りや花火、薄い浴衣で過ごすくつろいだ夕べの温かい思い出を呼び起こす。今日、多くの人は日常で現代の靴を履く。だが下駄は特別な時、特に夏祭りの伝統的な装いや旅館の滞在でなお履かれる。",
-        quiz: [
-          { q: "What is a geta?", options: ["A traditional wooden sandal, raised on wooden 'teeth'", "A kind of winter boot", "A type of hat"], answer: 0 },
-          { q: "Why were the raised 'teeth' of geta practical?", options: ["They kept the feet and kimono clean and dry above muddy ground", "They made the wearer run faster", "They played music by themselves"], answer: 0 },
-          { q: "When are geta still worn today?", options: ["On special occasions, like summer festivals or at a traditional inn", "Only when swimming", "Never at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1128-5",
-        title: "What Is a Supernova?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Stars seem eternal. Night after night, they shine in the same patterns, looking as if they will last forever. But stars are not truly eternal. They are born, they live for a very long time, and eventually they die. For some of the largest stars, this death is one of the most powerful and dramatic events in the entire universe: a gigantic explosion called a supernova.\n\nA star shines because, deep inside it, a constant and powerful reaction produces enormous energy, pushing outward. At the same time, the star's own huge gravity pulls everything inward. For most of a star's life, these two forces are balanced.\n\nBut a very large star eventually runs out of the fuel for its inner reaction. When this happens, the outward push suddenly stops, and gravity wins. The star collapses inward in an instant. This sudden, violent collapse causes a colossal explosion, blasting the star's outer layers into space. For a short time, a single exploding star can shine as brightly as billions of ordinary stars put together.\n\nThough a supernova is a death, it is also a kind of beginning. The explosion scatters important materials, the very atoms needed to make planets and even living things, across space. In fact, many of the materials in our own bodies were created inside ancient stars and spread by supernovas long ago.\n\nSo a supernova is far more than a distant explosion. It is the dramatic death of a giant star, and, remarkably, the source of the very stuff from which new worlds, and we ourselves, are made.",
-        summaryJa: "超新星（スーパーノヴァ）とは何かについて。星は永遠に見える。夜ごと同じ並びで輝き、永遠に続くように見える。だが星は本当に永遠ではない。生まれ、とても長く生き、やがて死ぬ。最も大きな星の一部にとって、この死は宇宙全体で最も強力で劇的な出来事の一つ、超新星という巨大な爆発だ。星が輝くのは、その奥深くで絶え間ない強力な反応が膨大なエネルギーを生み、外へ押すからだ。同時に、星自身の巨大な重力があらゆるものを内へ引く。星の一生のほとんどで、この二つの力は釣り合っている。だが非常に大きな星はやがて内部の反応の燃料を使い果たす。すると外への押しが突然止まり、重力が勝つ。星は一瞬で内へ崩れる。この突然で激しい崩壊が途方もない爆発を起こし、星の外層を宇宙へ吹き飛ばす。短い間、一つの爆発する星が、普通の星を何十億も合わせたほど明るく輝ける。超新星は死だが、ある種の始まりでもある。爆発は重要な物質、惑星や生き物さえ作るのに必要な原子を宇宙へまき散らす。実際、私たちの体の多くの物質は、昔の星の中で作られ、はるか昔に超新星でまき散らされた。新しい世界の素なのだ。",
-        quiz: [
-          { q: "What two forces are balanced in a star for most of its life?", options: ["An outward push from its reaction and the inward pull of gravity", "Heat and cold water", "Wind and rain"], answer: 0 },
-          { q: "What causes a supernova?", options: ["A very large star runs out of fuel, so gravity makes it collapse and explode", "The star gets wet", "Another star hits it"], answer: 0 },
-          { q: "Why is a supernova also a kind of beginning?", options: ["It scatters materials needed to make planets and living things", "It creates nothing new", "It makes the universe smaller"], answer: 0 }
         ]
       }
     ]
