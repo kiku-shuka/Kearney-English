@@ -259,7 +259,19 @@ KE_DATA.extraSentences = [
   { id: "w2648-s09", ja: "その前提で進めてよろしいですか。", en: "May I proceed on that assumption?", note: "assumption = 前提・仮定" },
   { id: "w2648-s10", ja: "一旦ここで区切りましょう。", en: "Let's pause here for now.", note: "pause = 区切る・中断する" },
   { id: "w2648-s11", ja: "お手数ですが、ご確認をお願いします。", en: "Sorry to trouble you, but please check this.", note: "sorry to trouble you = お手数ですが" },
-  { id: "w2648-s12", ja: "良いお年をお迎えください。", en: "I hope you have a happy New Year.", note: "happy New Year = 良いお年を" }
+  { id: "w2648-s12", ja: "良いお年をお迎えください。", en: "I hope you have a happy New Year.", note: "happy New Year = 良いお年を" },
+  { id: "w2649-s01", ja: "本題に入りましょう。", en: "Let's get down to business.", note: "get down to business = 本題に入る" },
+  { id: "w2649-s02", ja: "現時点で分かっていることを共有します。", en: "Let me share what we know so far.", note: "so far = 現時点まで" },
+  { id: "w2649-s03", ja: "それは私の担当範囲外です。", en: "That's outside my area of responsibility.", note: "area of responsibility = 担当範囲" },
+  { id: "w2649-s04", ja: "誤解があったようです。", en: "It seems there was a misunderstanding.", note: "misunderstanding = 誤解" },
+  { id: "w2649-s05", ja: "こちらで対応します。", en: "I'll take care of it.", note: "take care of = 対応する・引き受ける" },
+  { id: "w2649-s06", ja: "優先順位を見直す必要があります。", en: "We need to reconsider our priorities.", note: "reconsider = 見直す / priorities = 優先順位" },
+  { id: "w2649-s07", ja: "最新の状況を教えていただけますか。", en: "Could you give me an update?", note: "update = 最新情報" },
+  { id: "w2649-s08", ja: "その数字の根拠は何ですか。", en: "What are these figures based on?", note: "based on = 〜に基づく" },
+  { id: "w2649-s09", ja: "期限に間に合いそうにありません。", en: "I'm afraid we won't make the deadline.", note: "make the deadline = 期限に間に合う" },
+  { id: "w2649-s10", ja: "代替案を用意しています。", en: "We have a backup plan ready.", note: "backup plan = 代替案・予備の計画" },
+  { id: "w2649-s11", ja: "今年も大変お世話になりました。", en: "Thank you for all your help this year.", note: "年末の定番の挨拶" },
+  { id: "w2649-s12", ja: "来年もよろしくお願いいたします。", en: "I look forward to working with you again next year.", note: "look forward to ...ing = 〜を楽しみにする" }
 ];
 
 /* 型・表現の追加（phrases.js の items と同スキーマ: {id, en, ja, tip}） */
@@ -733,6 +745,24 @@ KE_DATA.extraShadowing = [
       { s: "A", en: "That works for me. I'll send an invitation.", ja: "それで大丈夫です。招待を送ります。" },
       { s: "B", en: "Great. Thank you, everyone, for a productive meeting.", ja: "いいですね。皆さん、実りある会議をありがとうございました。" }
     ]
+  },
+  {
+    id: "w2649-sh1",
+    title: "年末の挨拶と来年の計画の相談",
+    level: "★★☆",
+    description: "年末に取引先と電話で一年の感謝を伝え、来年の打ち合わせの予定を軽く相談する場面。",
+    lines: [
+      { s: "A", en: "Hello, this is Tanaka from Sakura Trading. Do you have a moment?", ja: "もしもし、さくら貿易の田中です。少しお時間よろしいですか？" },
+      { s: "B", en: "Of course. It's good to hear from you.", ja: "もちろんです。お電話いただけてうれしいです。" },
+      { s: "A", en: "I just wanted to thank you for all your support this year.", ja: "今年一年のご支援に、お礼を申し上げたくてお電話しました。" },
+      { s: "B", en: "Thank you. We really enjoyed working with your team.", ja: "ありがとうございます。御社のチームと働けて本当に良かったです。" },
+      { s: "A", en: "I hope we can do even more together next year.", ja: "来年はさらに一緒に多くのことができればと思います。" },
+      { s: "B", en: "So do I. Shall we set up a meeting in early January?", ja: "私もです。1月の初めに打ち合わせを設定しましょうか？" },
+      { s: "A", en: "That would be great. How about the second week?", ja: "ぜひお願いします。第2週はいかがですか？" },
+      { s: "B", en: "The second week works for me. I'll check the exact day and email you.", ja: "第2週で大丈夫です。正確な日を確認してメールします。" },
+      { s: "A", en: "Perfect. Thank you again, and have a wonderful New Year.", ja: "完璧です。改めてありがとうございます。良いお年をお迎えください。" },
+      { s: "B", en: "You too. I look forward to talking in the new year.", ja: "そちらも。新年にお話しできるのを楽しみにしています。" }
+    ]
   }
 ];
 
@@ -989,6 +1019,18 @@ KE_DATA.extraPrep = [
   {
     id: "w2648-t03", ja: "子どもは早いうちから外国語を学び始めるべきだと思いますか？", en: "Should children start learning a foreign language at an early age?",
     sample: { point: "Yes, I believe starting a foreign language early is usually a great advantage for children.", reason: "The main reason is that young children pick up new sounds and languages very naturally, often more easily than adults, and early exposure builds confidence.", example: "For example, a child who hears and plays in another language from a young age often speaks it with a natural accent that is much harder to gain later in life.", point2: "So as long as the learning is fun and does not add too much pressure, an early start can give children a valuable lifelong skill." }
+  },
+  {
+    id: "w2649-t01", ja: "企業は従業員が完全に在宅で働くことを認めるべきだと思いますか？", en: "Should companies allow employees to work from home full-time?",
+    sample: { point: "I think companies should offer full-time home working as an option, but it should not be forced on everyone.", reason: "The main reason is that working from home saves commuting time and lets people focus, yet some tasks and new team members still benefit from being together in person.", example: "For example, an experienced worker doing focused tasks may do their best work at home, while a new employee often learns faster by sitting near helpful colleagues.", point2: "So allowing full-time home work as a choice, rather than a rule, usually suits both the company and its staff." }
+  },
+  {
+    id: "w2649-t02", ja: "企業は採用の判断にAI（人工知能）を使うべきだと思いますか？", en: "Should companies use AI to help make hiring decisions?",
+    sample: { point: "I think AI can help with hiring, but it should support human decisions, not replace them.", reason: "The main reason is that AI can quickly handle large numbers of applications and reduce some human bias, yet it can also repeat unfair patterns and miss a person's true potential.", example: "For example, AI might sort hundreds of CVs in minutes, but a warm, motivated candidate could be rejected simply because their words did not match the program's expectations.", point2: "So AI is useful as a helpful first step, as long as a real person makes the final choice." }
+  },
+  {
+    id: "w2649-t03", ja: "仕事では、一つの分野の専門家になるのと、幅広い技能を持つ人になるのとでは、どちらが良いと思いますか？", en: "In your career, is it better to be a specialist in one field or a generalist with many skills?",
+    sample: { point: "I think both have value, but for most people a mix, with one strong area, works best.", reason: "The main reason is that deep expertise makes you valuable for difficult tasks, while a range of skills helps you adapt when jobs and technology change.", example: "For example, an engineer who also understands design and communication can lead projects far more easily than someone who knows only one narrow task.", point2: "So building real depth in one field, while staying curious about others, is usually the wisest path." }
   }
 ];
 
@@ -1049,6 +1091,26 @@ KE_DATA.extraScenarios = [
       { speaker: "user", task: "返品の手間を減らす案を伝える", model: "Please don't worry about returning it. We'll arrange a free pickup, so you don't have to do anything.", ja: "ご返送のご心配は要りません。無料の集荷を手配しますので、何もしていただく必要はありません。", hints: ["don't worry about ...", "arrange a free pickup"] },
       { speaker: "partner", en: "All right, that sounds fair. Thank you.", ja: "分かりました、それなら納得です。ありがとう。" },
       { speaker: "user", task: "感謝と再発防止の一言で締める", model: "Thank you for your patience. We'll also check our packaging to make sure this doesn't happen again.", ja: "ご辛抱いただきありがとうございます。再発しないよう梱包も見直します。", hints: ["Thank you for your patience", "make sure this doesn't happen again"] }
+    ]
+  },
+  {
+    id: "w2649-rp1",
+    title: "上司への業務改善提案",
+    level: "★★☆",
+    userRole: "チームメンバー（あなた）",
+    partnerRole: "上司（Ms. Lee）",
+    description: "日々の報告作業に時間がかかりすぎているため、作業を自動化・簡素化する改善案を上司に提案し、試験導入の承諾を得る場面。",
+    turns: [
+      { speaker: "partner", en: "You wanted to see me? What's on your mind?", ja: "話したいことがあるそうだね。どうしたの？" },
+      { speaker: "user", task: "相談の目的を切り出す（日々の報告作業について提案がある）", model: "Yes, thank you for your time. I have an idea about our daily reporting that I'd like to suggest.", ja: "はい、お時間ありがとうございます。日々の報告作業について、提案したいアイデアがあります。", hints: ["I have an idea about ...", "I'd like to suggest"] },
+      { speaker: "partner", en: "Go ahead. What's the problem?", ja: "どうぞ。何が問題なのかな？" },
+      { speaker: "user", task: "現状の問題を具体的に説明する（毎日1時間ほどかかっている）", model: "Right now, we spend about an hour every day putting the report together by hand, which takes time away from our main work.", ja: "今は毎日1時間ほどかけて手作業で報告書をまとめており、本来の業務の時間が削られています。", hints: ["we spend about an hour every day", "by hand"] },
+      { speaker: "partner", en: "I see. So what do you suggest we do?", ja: "なるほど。それで、どうすればいいと思う？" },
+      { speaker: "user", task: "改善案を提案する（表計算のテンプレートで自動集計）", model: "I'd suggest using a spreadsheet template that adds up the numbers automatically, so the report almost makes itself.", ja: "数字を自動で集計する表計算のテンプレートを使うことを提案します。そうすれば報告書がほぼ自動で仕上がります。", hints: ["I'd suggest using ...", "automatically"] },
+      { speaker: "partner", en: "That sounds interesting, but will it be reliable?", ja: "面白そうだね。でも、信頼できるのかな？" },
+      { speaker: "user", task: "懸念に答える（まず小規模に試す）", model: "That's a fair concern. I suggest we test it on one team for two weeks first and check the results carefully.", ja: "もっともなご懸念です。まず1チームで2週間試し、結果を慎重に確認することを提案します。", hints: ["test it ... first", "check the results"] },
+      { speaker: "partner", en: "All right. Let's try it and see how it goes.", ja: "わかった。試して様子を見よう。" },
+      { speaker: "user", task: "承諾に感謝し、次の行動を約束して締める", model: "Thank you. I'll set up the template and share a short guide with the team by Friday.", ja: "ありがとうございます。テンプレートを用意し、金曜までにチームへ簡単な手引きを共有します。", hints: ["I'll set up ...", "share a short guide"] }
     ]
   }
 ];
