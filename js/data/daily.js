@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-07",
+    passages: [
+      {
+        id: "d1207-1",
+        title: "Why Do Prices Change?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Have you ever noticed that the price of something can change from week to week? Strawberries might be cheap in summer but expensive in winter. A hotel room may cost far more during a holiday than on an ordinary weekday. Prices are always moving up and down. But what decides a price, and why does it change? The answer lies in two powerful forces: supply and demand.\n\nDemand means how much people want something and are willing to buy. Supply means how much of that thing is available to sell. The balance between these two forces is what shapes a price.\n\nThink about what happens when demand is high but supply is low. Imagine a popular toy at holiday time: everyone wants it, but the shops have only a few. Because so many buyers are chasing so few toys, sellers can charge a high price, and people will still pay. The price goes up.\n\nNow imagine the opposite. If a farmer grows a huge crop of tomatoes, the shops are suddenly full of them. There are far more tomatoes than people want to buy. To sell them all before they spoil, sellers must lower the price. The price goes down.\n\nThis is why strawberries are cheaper in summer: in season, the supply is large. In winter, they are rare, so they cost more.\n\nSo prices change because they are always balancing how much people want something against how much of it exists. It is a quiet dance between supply and demand.",
+        summaryJa: "なぜ値段は変わるのかについて。あるものの値段が週ごとに変わると気づいたことはないだろうか。苺は夏には安いが冬には高いかもしれない。ホテルの部屋は、普通の平日より休暇中にずっと高くつくかもしれない。値段は常に上下に動いている。だが何が値段を決め、なぜ変わるのか。答えは二つの強力な力、供給と需要にある。需要とは、人々がどれだけそれを欲しがり、買う気があるかを意味する。供給とは、そのものがどれだけ売りに出ているかを意味する。この二つの力の釣り合いが値段を形づくる。需要が高く供給が低いとき何が起こるか考えよう。休暇時の人気の玩具を想像しよう。皆が欲しがるが、店には少ししかない。とても多くの買い手がとても少ない玩具を追うので、売り手は高い値をつけられ、人々はそれでも払う。値段は上がる。では逆を想像しよう。農家がトマトを大量に育てると、店は急にそれでいっぱいになる。人々が買いたいよりずっと多くのトマトがある。腐る前に売り切るため、売り手は値を下げねばならない。値段は下がる。だから苺は夏に安い。旬には供給が多い。冬には稀なので高くつく。値段が変わるのは、人々がどれだけ欲しがるかと、どれだけ存在するかを、常に釣り合わせているからだ。供給と需要の静かな踊りだ。",
+        quiz: [
+          { q: "What two forces mainly decide a price?", options: ["Supply and demand", "Colour and size", "Day and night"], answer: 0 },
+          { q: "What happens to the price when demand is high but supply is low?", options: ["The price goes up", "The price goes down", "The price disappears"], answer: 0 },
+          { q: "Why are strawberries usually cheaper in summer?", options: ["In season, the supply is large", "People stop wanting them", "They are harder to grow in summer"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1207-2",
+        title: "How Does a Microphone Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "When you sing into a phone, speak on a video call, or hear a singer's voice fill a huge concert hall, a small but clever device is doing the work: the microphone. Its job is to capture a sound and turn it into an electrical signal that machines can record, send, or make louder. But how can a device catch something as invisible as sound?\n\nTo understand this, we first need to know what sound really is. When you speak, your voice makes the air vibrate, creating tiny, fast waves that travel through the air. These waves are sound. When they reach your ear, they make your eardrum vibrate, and that is how you hear.\n\nA microphone works in a surprisingly similar way to your ear. Inside the microphone is a very thin, light piece of material called a diaphragm, a little like an artificial eardrum. When sound waves hit the diaphragm, they make it vibrate back and forth, exactly copying the pattern of the sound.\n\nHere is the clever part. The microphone is built so that these tiny vibrations of the diaphragm are turned into a matching electrical signal. A strong, loud sound makes a strong signal; a soft sound makes a weak one. In this way, the shape of the sound is copied into electricity.\n\nThis electrical signal can then be recorded, sent down a wire, or made much louder through a speaker.\n\nSo a microphone is really an artificial ear. It listens to the vibrations of the air and translates them faithfully into the language of electricity.",
+        summaryJa: "マイクの仕組みについて。電話に歌い、ビデオ通話で話し、あるいは歌手の声が巨大な演奏会場を満たすのを聞くとき、小さいが巧妙な装置が働いている。マイクだ。その仕事は、音を捉え、機械が記録し、送り、大きくできる電気信号に変えることだ。だが音のように目に見えないものを、装置はどう捉えられるのか。これを理解するには、まず音とは本当は何かを知る必要がある。話すとき、声は空気を振動させ、空気を伝わる小さく速い波を作る。この波が音だ。耳に届くと鼓膜を振動させ、そうしてあなたは聞く。マイクは、驚くほど耳に似た仕方で働く。マイクの中には、振動板と呼ばれる、とても薄く軽い材料の片があり、人工の鼓膜のようなものだ。音の波が振動板に当たると、前後に振動させ、音の型をそのまま写し取る。ここが巧妙だ。マイクは、この振動板の小さな振動が、対応する電気信号に変わるよう作られている。強く大きな音は強い信号を、柔らかい音は弱い信号を作る。こうして音の形が電気に写される。この電気信号は、記録したり、線を通して送ったり、スピーカーを通してずっと大きくしたりできる。マイクは実は人工の耳だ。空気の振動を聞き、それを忠実に電気の言葉へ翻訳する。",
+        quiz: [
+          { q: "What is a microphone's job?", options: ["To capture a sound and turn it into an electrical signal", "To make light brighter", "To cool down a room"], answer: 0 },
+          { q: "What is sound, according to the passage?", options: ["Tiny, fast waves that make the air vibrate", "A kind of light", "A type of liquid"], answer: 0 },
+          { q: "What does the diaphragm inside a microphone do?", options: ["It vibrates when sound hits it, copying the pattern of the sound", "It stores electricity forever", "It produces its own music"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1207-3",
+        title: "What Is Foreign Aid?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Our world is a place of great differences. Some countries are wealthy, with good hospitals, schools, and roads, while others are much poorer and struggle to provide even the basics for their people. Sometimes, a country is suddenly hit by a disaster, such as an earthquake or a drought, that it cannot handle alone. In these situations, one country may choose to help another. This help is known as foreign aid.\n\nForeign aid is assistance given by one country, or by an international organisation, to another country that needs it. This help can take many forms. Sometimes it is emergency aid, sent quickly after a disaster: food, clean water, medicine, tents, and rescue teams to save lives. At other times it is long-term aid, meant to help a country grow stronger over many years, such as money and skills to build schools, improve farming, or fight disease.\n\nWhy do countries give aid? There are several reasons. Many people and governments feel a simple human duty to help others who are suffering. But aid can also build friendship and trust between nations, and a more stable, healthy world is safer and better for everyone.\n\nForeign aid is not always simple. People sometimes debate how to give it wisely, so that it truly helps and does not create new problems. The best aid helps people stand on their own feet, rather than depend on help forever.\n\nSo foreign aid is, at its heart, one country reaching out a hand to another, in the belief that we share one world.",
+        summaryJa: "対外援助（外国援助）とは何かについて。私たちの世界は大きな違いのある場所だ。良い病院・学校・道路を持つ豊かな国もあれば、ずっと貧しく、人々に基本的なものさえ与えるのに苦労する国もある。時に、国は地震や干ばつなど、独りでは対処できない災害に突然襲われる。こうした状況で、ある国が別の国を助けることを選ぶかもしれない。この助けを対外援助という。対外援助とは、ある国、あるいは国際組織が、それを必要とする別の国に与える支援だ。この助けは多くの形をとりうる。災害の後に素早く送られる緊急援助のこともある。命を救う食料・清潔な水・薬・テント・救助隊だ。長期の援助のこともあり、国が長年かけてより強くなるのを助けることを意図する。学校を建て、農業を改善し、病気と闘う資金や技能などだ。なぜ国は援助するのか。幾つかの理由がある。多くの人や政府は、苦しむ他者を助ける単純な人としての務めを感じる。だが援助は国々の間の友好と信頼も築き、より安定し健やかな世界は皆にとってより安全でより良い。対外援助は常に単純ではない。真に役立ち新たな問題を生まないよう、賢く与える方法を人々は時に論じる。最良の援助は、永遠に助けに頼らせるのでなく、人々が自分の足で立つのを助ける。対外援助は要するに、一つの世界を分かち合うという信念のもと、ある国が別の国へ手を差し伸べることだ。",
+        quiz: [
+          { q: "What is foreign aid?", options: ["Assistance given by one country or organisation to another that needs it", "A kind of foreign money that is worthless", "A tax paid by travellers"], answer: 0 },
+          { q: "What is 'emergency aid' usually sent after?", options: ["A disaster, such as an earthquake or a drought", "A sports match", "A national holiday"], answer: 0 },
+          { q: "According to the passage, what does the best aid do?", options: ["Helps people stand on their own feet rather than depend on help forever", "Keeps a country weak", "Replaces a country's government"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1207-4",
+        title: "Otoshidama: New Year Money Gifts for Children",
+        level: "★★☆",
+        genre: "日本",
+        text: "For children in Japan, the new year brings one especially exciting tradition. On New Year's Day, when families gather together, the children receive a special gift from the adults: small, beautifully decorated envelopes containing money. This cheerful custom is called otoshidama, and for many children it is one of the happiest parts of the whole year.\n\nThe gift is given in a special little envelope called a pochibukuro. These envelopes are often decorated with cute pictures or lucky designs, which makes receiving them even more fun. Inside is a sum of money, usually larger for older children and smaller for little ones.\n\nOtoshidama is given by parents, grandparents, aunts, uncles, and other relatives. For a child with a large family, the new year can therefore be a surprisingly profitable time! Children often save the money they receive, or spend it on something special they have been wanting for a long time.\n\nThe custom teaches children a few gentle lessons too. They learn to receive a gift politely, with thanks and a proper bow, and many learn their first lessons about saving and managing money.\n\nAlthough the amounts are usually small, the real meaning goes beyond the money. Otoshidama is a warm way for adults to show their love and good wishes for the children, hoping they will grow healthy and happy in the year to come.\n\nSo otoshidama is a joyful New Year tradition. It fills children with excitement and reminds the whole family of the warmth of giving.",
+        summaryJa: "お年玉、子どもへの新年のお金の贈り物について。日本の子どもにとって、新年は特にわくわくする伝統を一つもたらす。元日、家族が集まると、子どもは大人から特別な贈り物を受け取る。お金の入った、小さく美しく飾られた封筒だ。この明るい習慣をお年玉といい、多くの子どもにとって一年で最も幸せな部分の一つだ。贈り物はぽち袋という特別な小さな封筒で渡される。この封筒はよくかわいい絵や縁起の良い意匠で飾られ、受け取るのをいっそう楽しくする。中にはお金が入っており、たいてい年上の子には多く、小さな子には少ない。お年玉は親・祖父母・おば・おじ、その他の親族から渡される。だから大家族の子にとって、新年は意外にも実入りの良い時になりうる。子どもはよく受け取ったお金を貯めたり、長く欲しかった特別なものに使ったりする。この習慣は子どもにいくつかのやさしい教訓も教える。感謝ときちんとしたお辞儀とともに礼儀正しく贈り物を受け取ることを学び、多くは貯蓄とお金の管理についての最初の学びを得る。金額はたいてい少ないが、本当の意味はお金を超える。お年玉は、子どもが来る年に健やかで幸せに育つことを願い、大人が愛と祝福を示す温かい方法だ。お年玉は喜びに満ちた新年の伝統だ。子どもをわくわくで満たし、家族全体に与えることの温かさを思い出させる。",
+        quiz: [
+          { q: "What is otoshidama?", options: ["Money given to children in decorated envelopes at New Year", "A special New Year soup", "A game played at school"], answer: 0 },
+          { q: "What is the special little envelope called?", options: ["A pochibukuro", "A kimono", "A furoshiki"], answer: 0 },
+          { q: "What gentle lessons does the custom teach children?", options: ["To receive a gift politely and to begin saving and managing money", "To spend all their money at once", "To refuse all gifts"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1207-5",
+        title: "Robots in Space: Exploring Distant Worlds",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "When we think of exploring space, we often imagine brave astronauts in rockets. But in truth, most of our exploration of the solar system and beyond has been done not by people, but by robots. These robotic explorers, called space probes, travel to places far too distant and dangerous for humans to go, and send their discoveries back to us on Earth.\n\nA space probe is an uncrewed spacecraft, packed with cameras, sensors, and scientific instruments instead of people. Once launched, it may travel for many years to reach its target. Some probes have flown past distant planets, taking the first close-up photographs of them. Others have landed on the surface of a planet or a moon to study the ground beneath them.\n\nOne of the most amazing facts about these probes is how far they can travel. A few have journeyed so far from Earth, past all the planets, that they are now in the space between the stars. They are the most distant human-made objects in existence.\n\nAt such huge distances, even communication becomes strange. A probe sends its information back to Earth using radio signals, which travel at the speed of light. Yet the distance is so vast that a signal from the most distant probes can take many hours, or even a full day, to reach us.\n\nSo although they are quiet machines, these robotic explorers are among humanity's greatest adventurers. Travelling alone across unimaginable distances, they are our eyes and ears in the far reaches of space.",
+        summaryJa: "宇宙のロボット、遠い世界を探ることについて。宇宙を探ると考えるとき、私たちはよくロケットに乗った勇敢な宇宙飛行士を思い描く。だが実は、太陽系とその先の探査の多くは、人でなくロボットによって行われてきた。宇宙探査機と呼ばれるこのロボットの探検家は、人が行くには遠すぎ危険すぎる場所へ旅し、発見を地球の私たちに送り返す。宇宙探査機は、人の代わりにカメラ・センサー・科学機器を詰めた、乗員のいない宇宙船だ。打ち上げられると、目標に達するまで何年も旅することがある。遠い惑星のそばを飛び、初めての接写を撮った探査機もある。惑星や衛星の表面に着陸し、足元の地面を調べたものもある。この探査機の最も驚くべき事実の一つは、どれほど遠くへ旅できるかだ。いくつかは、すべての惑星を越え、地球からあまりに遠く旅し、今や星と星の間の宇宙にいる。存在する中で最も遠い人工物だ。そんな巨大な距離では、通信さえ奇妙になる。探査機は光の速さで進む電波を使って情報を地球に送り返す。だが距離があまりに広大なので、最も遠い探査機からの信号が私たちに届くのに何時間も、丸一日さえかかりうる。静かな機械だが、このロボットの探検家は人類の最も偉大な冒険者の一つだ。想像を絶する距離を独りで旅し、遠い宇宙における私たちの目であり耳だ。",
+        quiz: [
+          { q: "What is a space probe?", options: ["An uncrewed spacecraft carrying cameras, sensors, and instruments instead of people", "A rocket full of astronauts", "A telescope on the ground"], answer: 0 },
+          { q: "What is remarkable about a few of these probes?", options: ["They have traveled so far they are now in the space between the stars", "They never leave the Earth", "They can carry people to the Sun"], answer: 0 },
+          { q: "Why can a signal from the most distant probes take many hours to reach us?", options: ["The distance is so vast, even at the speed of light", "The signals travel very slowly, like a car", "The probes forget to send them"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-06",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What does a snowflake need to start forming around?", options: ["Something tiny, often a microscopic speck of dust", "A drop of oil", "A piece of metal"], answer: 0 },
           { q: "Why do almost all snowflakes have six arms?", options: ["Because of the way water molecules join when they freeze", "Because people cut them that way", "Because of the colour of the cloud"], answer: 0 },
           { q: "Why does each snowflake look unique?", options: ["Each one takes a slightly different path and grows a different pattern", "They are all painted by hand", "They are all exactly the same"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-11-30",
-    passages: [
-      {
-        id: "d1130-1",
-        title: "What Is Insurance?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Life is full of risks. A house could catch fire, a car could crash, or a person could suddenly become ill and unable to work. Such events are usually rare, but if they happen, they can cost a huge amount of money, far more than most people could easily afford. To protect against these big, frightening costs, people use a clever idea called insurance.\n\nThe basic idea of insurance is simple: many people share a risk together. Each person pays a small amount of money regularly to an insurance company. This payment is called a premium. The company collects these payments from a large number of people and keeps the money in a big pool.\n\nHere is the clever part. Most of those people will be lucky and will not suffer a disaster. But a few, unluckily, will. When one of them does, for example, if their house burns down, the insurance company pays them a large sum from the shared pool, enough to help them recover.\n\nIn this way, the small payments of the many help to cover the huge loss of the few. Everyone pays a little to protect themselves against a disaster that would be impossible to pay for alone.\n\nThere is insurance for many things: homes, cars, health, travel, and more. People hope they will never need to use it, but they feel safer knowing it is there.\n\nSo insurance is a way of turning a frightening, uncertain risk into a small, manageable cost. It is a powerful example of how people, by sharing a risk together, can protect one another from disaster.",
-        summaryJa: "保険とは何かについて。人生は危険に満ちている。家が火事になる、車が衝突する、人が突然病気で働けなくなる、など。こうした出来事はたいてい稀だが、起これば、多くの人が簡単には払えないほど、莫大な費用がかかりうる。この大きく恐ろしい費用に備えるため、人々は保険という巧妙な考えを使う。保険の基本の考えは単純だ。多くの人が一緒に危険を分かち合う。各人が定期的に少額を保険会社に払う。この支払いを保険料という。会社は多数の人からこの支払いを集め、大きな溜まりにお金を保つ。ここが巧妙だ。その多くは運よく災難に遭わない。だが少数は不運にも遭う。一人が遭うと、例えば家が焼ければ、保険会社は共有の溜まりから大きな金額を払い、立ち直るのを助ける。こうして多数の小さな支払いが、少数の巨大な損失を賄う助けになる。皆が少し払って、一人では払えない災難から身を守る。家・車・健康・旅行など多くのものに保険がある。使わずに済むことを願うが、あると知って安心できる。恐ろしく不確かな危険を、小さく扱える費用に変える方法だ。",
-        quiz: [
-          { q: "What is the basic idea of insurance?", options: ["Many people share a risk together by paying small amounts into a pool", "One person pays for everyone's holidays", "A way to avoid all taxes"], answer: 0 },
-          { q: "What is a 'premium'?", options: ["The small payment each person makes regularly to the insurance company", "A kind of disaster", "A free gift"], answer: 0 },
-          { q: "How does insurance help after a disaster?", options: ["The company pays the unlucky person a large sum from the shared pool", "It makes the disaster worse", "It takes more money away"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1130-2",
-        title: "How Does a Thermostat Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "On a cold winter day, a home with central heating stays at a comfortable, steady temperature. The heating switches on when the house gets too cold, and switches off again once it is warm enough, all by itself. You do not have to watch it constantly. The small device that controls all this, acting like the brain of the heating system, is called a thermostat.\n\nThe job of a thermostat is simple but important: to keep a room at a temperature you choose. You set your desired temperature, say twenty degrees, and the thermostat works to keep the room close to that number. To do this, it must be able to do two things: sense the current temperature, and switch the heating on or off.\n\nFirst, sensing. Inside the thermostat is a part that reacts to heat and cold. In older types, this was often a strip made of two different metals joined together. Because the two metals expand by different amounts when warmed, the strip bends as the temperature changes. Modern thermostats usually use an electronic sensor instead, but the goal is the same: to measure the temperature accurately.\n\nThen, switching. The thermostat constantly compares the room's temperature with the one you set. If the room grows colder than your chosen temperature, the thermostat switches the heating on. Once the room warms up and reaches your temperature, it switches the heating off again.\n\nBy repeating this simple check, on and off, again and again, the thermostat keeps your home at a steady, comfortable warmth, quietly saving energy and keeping you comfortable without any effort from you.",
-        summaryJa: "サーモスタット（温度調節器）の仕組みについて。寒い冬の日、セントラルヒーティングのある家は快適で一定の温度に保たれる。家が冷えすぎると暖房が入り、十分暖まると切れる、すべてひとりでに。絶えず見張る必要はない。これを制御する小さな装置、暖房系の頭脳のように働くものをサーモスタットという。サーモスタットの仕事は単純だが重要だ。部屋を選んだ温度に保つことだ。希望の温度、例えば二十度を設定すると、サーモスタットは部屋をその数値に近く保とうと働く。そのために二つのことができねばならない。今の温度を感知することと、暖房を入れたり切ったりすることだ。まず感知。サーモスタットの中には、熱と冷たさに反応する部分がある。古い型では、二つの異なる金属を貼り合わせた板のことが多かった。二つの金属は温まると膨らむ量が違うので、温度が変わると板が曲がる。現代のものはたいてい電子センサーを使うが、目的は同じ、温度を正確に測ることだ。次に切り替え。サーモスタットは絶えず部屋の温度と設定温度を比べる。部屋が設定より冷えれば暖房を入れ、達すれば切る。この単純な確認を繰り返し、家を一定の快適な暖かさに保ち、静かにエネルギーを省く。",
-        quiz: [
-          { q: "What is the job of a thermostat?", options: ["To keep a room at the temperature you choose", "To make the room as cold as possible", "To play music"], answer: 0 },
-          { q: "What two things must a thermostat be able to do?", options: ["Sense the temperature and switch the heating on or off", "Cook food and clean floors", "Count people and open doors"], answer: 0 },
-          { q: "What does the thermostat do if the room gets colder than your chosen temperature?", options: ["It switches the heating on", "It switches the heating off", "It does nothing"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1130-3",
-        title: "How Do Countries Make Air Travel Safe and Possible?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Every single day, tens of thousands of airplanes take off and land all around the world, carrying millions of people safely across borders and oceans. A plane might begin its journey in one country, fly over several others, and land in a place thousands of kilometres away. This incredible global system seems to run smoothly, but it is only possible because the countries of the world work closely together.\n\nThink about the challenges. A pilot flying between countries must be able to talk clearly to control towers in different nations. Planes built in one country must be safe to fly in all others. And no country wants dangerous or unexpected aircraft entering its skies. To solve these problems, nations have agreed on a huge set of shared rules and standards.\n\nFor example, countries have agreed that pilots and air traffic controllers around the world will speak to each other in one common language, usually English, to avoid dangerous misunderstandings. They have agreed on common safety rules for how aircraft must be built and checked. They have also agreed on the invisible roads in the sky that planes follow, and on how to hand over control of a plane safely as it crosses from one country's airspace into another's.\n\nTravelers, too, pass through this system of agreements, showing passports and following rules that countries have accepted together.\n\nSo the simple act of flying from one country to another rests on a vast, mostly invisible web of international cooperation. It is a powerful, everyday example of how nations, by agreeing on shared rules, can achieve together what none could do alone.",
-        summaryJa: "国々はどうやって航空旅行を安全に、可能にしているのかについて。毎日、何万もの飛行機が世界中で離着陸し、何百万もの人を国境や海を越えて安全に運ぶ。飛行機はある国で旅を始め、いくつもの国の上を飛び、何千キロも離れた場所に着くかもしれない。この驚くべき世界的な仕組みは滑らかに動くように見えるが、世界の国々が密に協力してのみ可能だ。課題を考えよう。国々の間を飛ぶ操縦士は、異なる国の管制塔とはっきり話せねばならない。ある国で作られた飛行機は他のすべての国でも安全に飛べねばならない。どの国も危険な・予期せぬ航空機が自国の空に入るのを望まない。これらを解決するため、国々は膨大な共有の規則と標準に合意した。例えば、危険な誤解を避けるため、世界中の操縦士と管制官が一つの共通言語、たいてい英語で話すと合意した。航空機の作り方や点検の共通安全規則にも合意した。飛行機がたどる空の見えない「道」や、ある国の空域から別の国へ越える際に飛行機の管制を安全に引き継ぐ方法にも合意した。旅行者もパスポートを示しこの合意の仕組みを通る。国々が共有の規則に合意し、一国ではできないことを共に達成する日常の例だ。",
-        quiz: [
-          { q: "Why is a common language used by pilots and controllers?", options: ["To avoid dangerous misunderstandings between different nations", "Because other languages are banned", "To make flying slower"], answer: 0 },
-          { q: "What have countries agreed about aircraft?", options: ["Common safety rules for how planes must be built and checked", "That planes need no checks", "That each country builds totally different planes"], answer: 0 },
-          { q: "What does global air travel rest on?", options: ["A vast web of international cooperation and shared rules", "The decisions of one single country", "No rules at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1130-4",
-        title: "Tanabata: The Star Festival",
-        level: "★★☆",
-        genre: "日本",
-        text: "On a summer evening in Japan, you may see something charming: bamboo branches set up in streets and homes, covered with hundreds of colourful paper strips fluttering in the breeze. On each strip, someone has written a wish. This is part of Tanabata, the beautiful Star Festival, one of the most poetic celebrations in Japan.\n\nTanabata is based on an old and romantic legend about the stars. The story tells of two lovers, represented by two bright stars in the summer sky. According to the legend, these two were separated and allowed to meet only once a year, on this single special night, when they cross the great river of stars we call the Milky Way.\n\nBecause the festival is connected to this story of a wish coming true, it has become a time for people to make their own wishes. The custom is to write a wish on a small, colourful strip of paper, called a tanzaku, and to tie it to a branch of bamboo. People wish for success in their studies, good health, happiness, or a dream they hope to achieve.\n\nThe result is beautiful. Bamboo branches become covered in these cheerful strips of paper, along with other handmade decorations, turning streets and shopping centres into a sea of gentle colour.\n\nSo Tanabata is more than just a festival. It is a lovely blend of an ancient star legend and the simple, universal human act of making a wish and hoping, just for a moment, that it might come true.",
-        summaryJa: "七夕、星祭りについて。日本の夏の夕べ、心温まる光景を目にするかもしれない。通りや家に立てられた竹の枝が、そよ風に揺れる何百もの色とりどりの短冊で覆われている。各短冊には願い事が書かれている。これが七夕、美しい「星祭り」の一部で、日本で最も詩的な祝いの一つだ。七夕は星にまつわる古くロマンチックな伝説に基づく。物語は、夏の空の二つの明るい星で表される二人の恋人を語る。伝説によれば、二人は引き離され、年に一度、この特別な夜だけ会うことを許される。天の川と呼ぶ星の大河を渡るのだ。祭りがこの願いがかなう物語に結びつくため、人々が自分の願いをする時になった。習慣は、短冊という小さな色とりどりの紙に願いを書き、竹の枝に結ぶことだ。学業の成功、健康、幸せ、かなえたい夢を願う。結果は美しい。竹の枝がこの陽気な紙の短冊や手作りの飾りで覆われ、通りや商業施設を穏やかな色の海に変える。七夕は祭り以上だ。古い星の伝説と、願いをかけ一瞬それがかなうことを望む普遍的な行為の、美しい融合だ。",
-        quiz: [
-          { q: "What is Tanabata based on?", options: ["An old legend about two lovers represented by stars", "A famous battle", "A cooking contest"], answer: 0 },
-          { q: "What is the custom during Tanabata?", options: ["Writing a wish on a paper strip and tying it to a bamboo branch", "Eating only rice", "Sleeping all day"], answer: 0 },
-          { q: "According to the legend, how often do the two star lovers meet?", options: ["Only once a year, on this special night", "Every day", "Never"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1130-5",
-        title: "How Do Our Muscles Work?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Every movement your body makes, from lifting a heavy box to blinking your eye, is powered by muscles. You have hundreds of them all over your body. But how do these muscles actually move your bones, allowing you to walk, run, and pick things up?\n\nThe secret is surprisingly simple: a muscle can only do one thing. It can pull, by squeezing itself shorter. This is called contracting. A muscle cannot push. It can only shorten and pull, or relax and let go. When a muscle contracts, it pulls on the bone it is attached to, and that part of your body moves.\n\nBut this creates a puzzle. If a muscle can only pull a bone one way, how do you move it back again? The clever answer is that muscles work in pairs. Think about your arm. To bend your elbow, a muscle on the top of your upper arm contracts and pulls your lower arm up. To straighten your arm again, that muscle relaxes, and a different muscle, on the underside of your arm, contracts and pulls your arm back down.\n\nSo for most movements, one muscle pulls in one direction, while its partner pulls in the opposite direction. By taking turns to contract and relax, these pairs of muscles can move your body smoothly back and forth.\n\nMuscles also need energy to work, which is why we feel tired after a lot of exercise, and why we must eat food to fuel them.\n\nSo the next time you move, remember the amazing teamwork happening inside you: hundreds of muscles, pulling in pairs, quietly moving your body all day long.",
-        summaryJa: "筋肉はどう働くのかについて。重い箱を持ち上げることから目をまばたくことまで、体のあらゆる動きは筋肉で動かされる。体中に何百もある。だがこの筋肉はどうやって骨を動かし、歩き、走り、物を持ち上げさせるのか。秘密は意外に単純だ。筋肉は一つのことしかできない。自分を縮めて引くことだ。これを収縮という。筋肉は押せない。縮んで引くか、緩めて放すだけだ。筋肉が収縮すると、つながった骨を引き、その体の部分が動く。だがここで謎が生じる。筋肉が骨を一方向にしか引けないなら、どうやって元に戻すのか。巧妙な答えは、筋肉が対で働くことだ。腕を考えよう。肘を曲げるには、上腕の上側の筋肉が収縮して前腕を上へ引く。再び腕を伸ばすには、その筋肉が緩み、別の筋肉、腕の下側のものが収縮して腕を下へ引き戻す。だからほとんどの動きで、一つの筋肉が一方向に引き、相棒が反対方向に引く。収縮と弛緩を交代で行い、対の筋肉が体を滑らかに前後に動かせる。筋肉は働くのにエネルギーも要る。だから運動後に疲れ、食べて補給せねばならない。何百もの筋肉が対で引き、一日中静かに体を動かす見事な連携だ。",
-        quiz: [
-          { q: "What is the one thing a muscle can do?", options: ["Pull, by contracting (squeezing itself shorter)", "Push, by growing longer", "Nothing at all"], answer: 0 },
-          { q: "Why do muscles work in pairs?", options: ["One pulls a bone one way; its partner pulls it the opposite way", "To make the body heavier", "They do not work in pairs"], answer: 0 },
-          { q: "Why do we feel tired after a lot of exercise?", options: ["Muscles need energy to work, which gets used up", "Muscles disappear", "Exercise adds new bones"], answer: 0 }
         ]
       }
     ]
