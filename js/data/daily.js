@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-09",
+    passages: [
+      {
+        id: "d1209-1",
+        title: "What Is a Budget?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Imagine you receive some money at the start of the month. You have many things you would like to do with it: pay for food and travel, buy a gift, save a little, and perhaps enjoy a treat. How do you make sure the money lasts and is used wisely? The answer is to make a budget, one of the most useful tools in both business and everyday life.\n\nA budget is simply a plan for your money. It looks at two things: how much money is coming in, called income, and how much is going out, called expenses. By writing these down and comparing them, a budget helps you decide in advance how your money will be used.\n\nMaking a budget is helpful for several reasons. First, it stops you from spending more than you have, which can lead to debt and worry. Second, it helps you plan for the future, by setting aside money for big goals, such as a holiday or a new computer. Third, it shows you clearly where your money is actually going, which can be surprising.\n\nCompanies use budgets too, but on a much larger scale. A business must plan carefully how much it will spend on wages, materials, and rent, and make sure its income will cover these costs.\n\nA good budget is not about never spending; it is about spending with a plan.\n\nSo a budget is a simple but powerful map for your money. By planning where it goes, you stay in control, avoid trouble, and move steadily towards the things you truly want.",
+        summaryJa: "予算とは何かについて。月の初めにいくらかお金を受け取ると想像しよう。それでやりたいことは多い。食費や交通費を払い、贈り物を買い、少し貯め、おそらくごほうびも楽しむ。どうやってお金を長持ちさせ、賢く使えるようにするか。答えは予算を立てることで、商いと日常の両方で最も役立つ道具の一つだ。予算とは単に、お金の計画だ。二つのことを見る。入ってくるお金、収入と、出ていくお金、支出だ。これらを書き出して比べることで、予算はお金をどう使うか前もって決める助けになる。予算を立てるのはいくつかの理由で役立つ。第一に、持っている以上に使うのを止め、借金や心配につながるのを防ぐ。第二に、休暇や新しい計算機など大きな目標のためにお金を取り分け、将来に備える助けになる。第三に、お金が実際どこへ行っているかをはっきり示し、それは驚きでありうる。会社も予算を使うが、ずっと大きな規模で。商いは賃金・材料・家賃にいくら使うか慎重に計画し、収入がこの費用を賄うようにせねばならない。よい予算は決して使わないことではなく、計画を持って使うことだ。予算はお金の単純だが強力な地図だ。どこへ行くか計画することで、主導権を保ち、困難を避け、本当に望むものへ着実に進める。",
+        quiz: [
+          { q: "What is a budget?", options: ["A plan for your money, comparing income and expenses", "A kind of bank building", "A tax on shopping"], answer: 0 },
+          { q: "What are the two things a budget looks at?", options: ["Income (money coming in) and expenses (money going out)", "The weather and the time", "Colours and shapes"], answer: 0 },
+          { q: "According to the passage, what is a good budget about?", options: ["Spending with a plan, not never spending", "Never spending any money at all", "Spending everything at once"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1209-2",
+        title: "How Does a Lightbulb Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "With the simple flick of a switch, a dark room fills with light. We do it so often that we never stop to think about it. But how does a small glass bulb turn invisible electricity into bright, useful light? The answer depends on the kind of bulb, and the story begins with the older, traditional type.\n\nAn old-fashioned lightbulb works using heat. Inside the glass bulb is a very thin coil of metal wire, called a filament. When you switch on the light, electricity is forced to flow through this thin filament. Because the wire is so thin, the electricity struggles to pass through it, and this struggle makes the filament extremely hot, so hot that it glows brightly, giving off light. It is the same reason that metal glows red when it is heated in a fire.\n\nThere is one problem: making light this way also makes a great deal of heat, which wastes energy. For this reason, these bulbs have largely been replaced by a much better modern invention: the LED.\n\nAn LED, which stands for light-emitting diode, is very different. Instead of heating a wire, it is a special material that produces light directly from electricity, with very little heat. This makes LEDs far more efficient. They use only a small amount of electricity and can last for many years.\n\nSo a lightbulb turns electricity into light, either by heating a wire until it glows, or, in modern bulbs, by cleverly making light directly, saving energy as it brightens our homes.",
+        summaryJa: "電球はどう働くのかについて。スイッチをさっと入れるだけで、暗い部屋が光で満ちる。あまりによくするので、考えて立ち止まることがない。だが小さなガラスの球は、どうやって目に見えない電気を明るく役立つ光に変えるのか。答えは電球の種類による。物語は古い伝統的な型から始まる。昔ながらの電球は熱を使って働く。ガラスの球の中には、フィラメントと呼ばれるとても細い金属線のコイルがある。明かりを点けると、電気がこの細いフィラメントを流れるよう強いられる。線がとても細いので、電気は通り抜けるのに苦労し、この苦労がフィラメントを非常に熱くする。明るく光るほど熱く、光を放つ。金属が火で熱せられると赤く光るのと同じ理由だ。一つ問題がある。この方法で光を作ると大量の熱も作り、エネルギーを無駄にする。このため、この電球はずっと優れた現代の発明、LEDにほぼ置き換えられた。LED、発光ダイオードの略は、まったく違う。線を熱する代わりに、電気からほとんど熱なしに直接光を生む特別な材料だ。これはLEDをはるかに効率的にする。わずかな電気しか使わず、何年も持つ。電球は電気を光に変える。線を光るまで熱するか、現代の電球では巧妙に直接光を作り、家を明るくしながらエネルギーを省く。",
+        quiz: [
+          { q: "How does an old-fashioned lightbulb make light?", options: ["Electricity heats a thin filament until it glows", "It burns oil quietly", "It uses moonlight"], answer: 0 },
+          { q: "Why does the thin filament get so hot?", options: ["The electricity struggles to pass through the thin wire", "It is near a fire", "It is filled with hot water"], answer: 0 },
+          { q: "Why are LEDs better than old bulbs?", options: ["They make light with very little heat, so they use less energy", "They are much hotter", "They never give any light"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1209-3",
+        title: "Why Does Each Country Have Its Own Money?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "If you travel from one country to another, you quickly notice something interesting: the money changes. In Japan, people pay with yen; in the United States, with dollars; across much of Europe, with euros. There are many different kinds of money, called currencies, around the world. But why doesn't everyone just use the same money, and what happens when currencies meet?\n\nEach country usually has its own currency because money is closely tied to a nation's government and economy. A country controls its own currency, which lets it manage its economy in its own way. This independence is important to most nations, which is why separate currencies have remained common.\n\nBut this creates a question: if an American company wants to buy goods from Japan, the Japanese seller wants yen, not dollars. So the money must be exchanged. This is done at a price called the exchange rate, which tells you how much of one currency you get for another.\n\nHere is the interesting part: exchange rates are always changing. Depending on how well a country's economy is doing and how much people want its currency, its value rises and falls against others. One day a dollar might buy a certain number of yen; a month later, a little more or less.\n\nThese rates matter hugely for trade and travel. They affect the price of everything bought and sold between countries.\n\nSo different currencies exist because each nation keeps control of its own money, and exchange rates are the ever-shifting bridges that connect them.",
+        summaryJa: "なぜ各国は独自のお金を持つのかについて。ある国から別の国へ旅すると、すぐ面白いことに気づく。お金が変わる。日本では円で払い、アメリカではドルで、ヨーロッパの多くではユーロで払う。世界には通貨と呼ばれる、多くの異なる種類のお金がある。だがなぜ皆が同じお金を使わないのか、通貨が出会うと何が起こるのか。各国がたいてい独自の通貨を持つのは、お金が国の政府や経済と密に結びつくからだ。国は自国の通貨を管理し、それにより自国のやり方で経済を運営できる。この独立は多くの国に重要で、だから別々の通貨が一般的であり続けてきた。だがこれは問いを生む。アメリカの会社が日本から品を買いたいなら、日本の売り手はドルでなく円を望む。だからお金は交換されねばならない。これは為替相場と呼ばれる価格で行われ、一つの通貨で他の通貨がどれだけ得られるかを示す。ここが面白い。為替相場は常に変わっている。国の経済がどれだけ好調か、人々がその通貨をどれだけ望むかによって、その価値は他に対して上下する。ある日は一ドルで一定の円が買え、一か月後には少し多く、または少なく買える。この相場は貿易と旅行にとって非常に重要だ。国々の間で売買されるすべての値段に影響する。異なる通貨があるのは、各国が自国のお金の管理を保つからで、為替相場はそれらをつなぐ、絶えず変わる橋だ。",
+        quiz: [
+          { q: "Why does each country usually have its own currency?", options: ["Money is closely tied to a nation's government and economy, which it wants to control", "Because other money is illegal everywhere", "To make travel impossible"], answer: 0 },
+          { q: "What is the 'exchange rate'?", options: ["The price telling you how much of one currency you get for another", "A kind of tax on food", "The speed of a train"], answer: 0 },
+          { q: "What is true about exchange rates?", options: ["They are always changing as economies and demand change", "They never change", "They are the same for every country"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1209-4",
+        title: "Furoshiki: The Japanese Wrapping Cloth",
+        level: "★★☆",
+        genre: "日本",
+        text: "In Japan, there is a simple object that is clever, beautiful, and kind to the environment, all at the same time. It is just a square piece of cloth, often decorated with lovely patterns, called a furoshiki. For hundreds of years, people have used the furoshiki to wrap and carry all sorts of things, and today it is admired as a wonderfully useful idea.\n\nSo what can you do with a simple square of cloth? The answer is: a surprising amount. By folding and tying it in different ways, a furoshiki can be turned into a wrapping for a gift, a bag to carry books or shopping, a cover for a lunch box, or a way to carry a bottle. The same cloth can be used again and again, in countless different shapes.\n\nThe furoshiki has a long history. Its name comes from its early use around the bath, but over time it became an everyday tool for carrying belongings, long before modern bags and paper wrapping existed.\n\nToday, the furoshiki is enjoying new popularity, and it is easy to see why. In a world worried about waste, a furoshiki is a perfect answer. Instead of using paper and plastic that are thrown away, a person can wrap a gift in a beautiful cloth that becomes part of the present, or carry their shopping in a cloth they use for years.\n\nSo the furoshiki is a beautiful example of simple, clever design. One plain square of cloth, folded with a little skill, becomes endlessly useful.",
+        summaryJa: "風呂敷、日本の包み布について。日本には、巧妙で、美しく、環境にやさしい、それをすべて同時に備えた単純な品がある。ただの四角い布で、しばしば美しい模様で飾られ、風呂敷と呼ばれる。何百年もの間、人々は風呂敷であらゆる物を包み運んできた。今日それは、素晴らしく役立つ考えとして称賛される。では単純な四角い布で何ができるのか。答えは、驚くほど多く、だ。異なる仕方で折り結ぶことで、風呂敷は贈り物の包み、本や買い物を運ぶ袋、弁当箱の覆い、瓶を運ぶ方法になる。同じ布が、数えきれぬ異なる形で、何度も使える。風呂敷は長い歴史を持つ。その名は風呂の周りでの初期の使い方から来るが、時とともに、現代の袋や紙の包装がずっと前に存在する前から、持ち物を運ぶ日常の道具になった。今日、風呂敷は新たな人気を楽しんでおり、理由は分かりやすい。無駄を心配する世界で、風呂敷は完璧な答えだ。捨てられる紙やプラスチックを使う代わりに、贈り物の一部になる美しい布で包んだり、何年も使う布で買い物を運んだりできる。風呂敷は単純で巧妙な意匠の美しい例だ。一枚の無地の四角い布が、少しの技で折られ、限りなく役立つものになる。",
+        quiz: [
+          { q: "What is a furoshiki?", options: ["A square piece of cloth used to wrap and carry things", "A type of Japanese food", "A musical instrument"], answer: 0 },
+          { q: "What can a furoshiki be turned into?", options: ["A gift wrapping, a bag, a lunch-box cover, or a bottle carrier", "A pair of shoes", "A window"], answer: 0 },
+          { q: "Why is the furoshiki popular again today?", options: ["It can be reused, unlike paper and plastic that are thrown away", "It can only be used once", "It is made of metal"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1209-5",
+        title: "How Do Bees Make Honey?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Honey is one of nature's sweetest gifts, a golden, sticky treat that we love to eat. But have you ever wondered where it really comes from, and how tiny honeybees manage to make it? The process is a remarkable example of teamwork and natural chemistry.\n\nIt all begins with flowers. Honeybees fly from flower to flower, collecting a sweet liquid called nectar, which the flowers produce. A bee sucks up the nectar and stores it in a special pouch inside its body, a kind of honey stomach. When the bee is full, it flies back to the hive.\n\nBack at the hive, the magic continues. The bee passes the nectar to other worker bees. As they pass it along and work on it, the nectar slowly changes, becoming thicker and richer. The bees then place this liquid into the little six-sided wax cells of the honeycomb.\n\nBut the nectar is still too watery to be honey. So the bees do something clever: they beat their wings fast, fanning the honeycomb with air to dry out the extra water. Slowly, the thin nectar becomes thick, sweet honey. Finally, the bees seal each full cell with a cap of wax, saving the honey as food for the whole colony, especially for winter.\n\nBees make far more honey than they need, which is why people can carefully collect some to enjoy.\n\nSo honey is really flower nectar, gathered and transformed by thousands of busy bees working together. Every spoonful is the product of countless tiny journeys between the flowers and the hive.",
+        summaryJa: "ミツバチはどうやって蜂蜜を作るのかについて。蜂蜜は自然の最も甘い贈り物の一つ、私たちが食べるのを好む黄金色の粘つくごちそうだ。だがそれが本当はどこから来て、小さなミツバチがどうやって作るのか、不思議に思ったことはあるだろうか。この過程は、連携と自然の化学の見事な例だ。すべては花から始まる。ミツバチは花から花へ飛び、花が作る蜜という甘い液体を集める。ハチは蜜を吸い上げ、体の中の特別な袋、一種の蜜胃に蓄える。いっぱいになると、ハチは巣へ飛んで戻る。巣に戻ると、魔法が続く。ハチは蜜を他の働きバチに渡す。渡し合い手を加えるうち、蜜はゆっくり変わり、より濃く豊かになる。ハチはそれからこの液体を、蜂の巣の小さな六角形の蝋の房に入れる。だが蜜はまだ蜂蜜になるには水っぽすぎる。そこでハチは巧妙なことをする。翼を速く動かし、蜂の巣に空気を送って余分な水を乾かす。ゆっくり、薄い蜜は濃く甘い蜂蜜になる。最後にハチは満ちた房を一つずつ蝋の蓋で封じ、群れ全体の、とりわけ冬の食料として蜂蜜を蓄える。ハチは必要よりずっと多くの蜂蜜を作り、だから人は一部を注意深く集めて楽しめる。蜂蜜は実は花の蜜で、何千もの忙しいハチが共に働いて集め変えたものだ。ひとさじひとさじが、花と巣の間の数えきれぬ小さな旅の産物だ。",
+        quiz: [
+          { q: "What do bees collect from flowers to make honey?", options: ["A sweet liquid called nectar", "Small stones", "Leaves"], answer: 0 },
+          { q: "Why do the bees beat their wings over the honeycomb?", options: ["To fan it with air and dry out the extra water", "To cool themselves down only", "To scare away other animals"], answer: 0 },
+          { q: "Why can people collect some honey?", options: ["Bees make far more honey than they need", "Bees cannot eat honey", "Honey is useless to bees"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-08",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What do you need to count in order to measure time?", options: ["Something that repeats at a perfectly steady rate", "The number of people in a room", "The colour of the sky"], answer: 0 },
           { q: "What does a modern wristwatch use to keep time?", options: ["A tiny piece of quartz crystal that vibrates very fast", "A swinging pendulum", "A burning candle"], answer: 0 },
           { q: "Why does very precise timekeeping matter in daily life?", options: ["Satellite systems that find your phone's location depend on it", "It makes clocks look nicer", "It has no effect on daily life"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-02",
-    passages: [
-      {
-        id: "d1202-1",
-        title: "What Is a Supply Chain?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Think about a simple chocolate bar sitting in a shop. It seems like an ordinary object, but to reach that shelf, it has travelled through a long and complicated journey. The whole path that a product takes, from the very beginning to the moment you buy it, is called a supply chain.\n\nLet us follow our chocolate bar. First, cocoa beans must be grown on farms, often in warm countries far away. Then the beans are collected and sold to a company that turns them into chocolate. This factory also needs other ingredients, like sugar and milk, which come from their own farms and suppliers. Once the chocolate bar is made and wrapped, it must be packed into boxes, loaded onto trucks or ships, and carried to shops all around the world. Finally, a shop worker places it on the shelf, ready for you.\n\nEvery one of these steps, the farmers, the factories, the trucks, the shops, is a link in the supply chain. If just one link is broken, perhaps a ship is delayed or a crop fails, the whole chain can be affected, and the product may not arrive on time.\n\nBecause of this, companies work very hard to manage their supply chains smoothly. They plan carefully to make sure that materials, factories, and transport all work together.\n\nSo a supply chain is the hidden journey behind every product we use. The next time you pick something off a shelf, remember the long chain of people and steps that brought it to you.",
-        summaryJa: "サプライチェーン（供給の連鎖）とは何かについて。店に置かれた単純な板チョコを思い浮かべよう。ありふれた品に見えるが、その棚に届くまでに、長く複雑な旅をしてきた。商品がたどる道の全体、ごく初めから買う瞬間までを、サプライチェーンという。板チョコを追ってみよう。まずカカオ豆が農場で育てられねばならない。しばしば遠い暖かい国だ。次に豆が集められ、チョコに変える会社に売られる。この工場は砂糖や牛乳など他の材料も要り、それらも各自の農場や供給者から来る。チョコができて包まれると、箱に詰められ、トラックや船に積まれ、世界中の店へ運ばれる。最後に店員が棚に置き、あなたの用意が整う。これらの各段階、農家・工場・トラック・店は、連鎖の輪だ。たった一つの輪が切れれば、例えば船が遅れたり作物が不作だったりすれば、連鎖全体が影響を受け、商品が間に合わないかもしれない。だから会社は供給の連鎖を滑らかに管理しようと懸命に働く。材料・工場・輸送がすべて連携するよう、慎重に計画する。サプライチェーンは、使うすべての商品の背後の見えない旅だ。次に棚から何かを取るとき、それを届けた長い人と段階の連鎖を思い出そう。",
-        quiz: [
-          { q: "What is a supply chain?", options: ["The whole path a product takes from the beginning to when you buy it", "A type of metal chain", "A shop's cash register"], answer: 0 },
-          { q: "What can happen if one link in the chain is broken?", options: ["The whole chain can be affected and the product may be late", "The product becomes free", "Nothing changes at all"], answer: 0 },
-          { q: "Why do companies work hard to manage supply chains?", options: ["To make sure materials, factories, and transport all work together", "To make products disappear", "To avoid selling anything"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1202-2",
-        title: "How Does a Touchscreen Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "The screen of a modern phone or tablet feels almost magical. You touch it with your finger, and it instantly knows exactly where you pressed, letting you tap buttons, type messages, and slide pictures across the glass. But how does a flat sheet of glass know where your finger is?\n\nMost modern touchscreens use a clever idea based on electricity. The surface of the screen is covered with a thin, invisible layer that can carry a tiny electric charge. This layer holds a small, even amount of electricity all across the screen.\n\nHere is the clever part. The human body also conducts electricity. So when your finger touches the glass, it draws away a tiny bit of the screen's electric charge at that exact spot. The device is constantly measuring the electricity across the whole screen. When it notices a small change at one point, it knows that is where your finger is touching.\n\nThe screen is like a fine grid, and the device can work out the position of the change very precisely. It can even follow your finger as it moves, which is how sliding and swiping work. Clever screens can also notice two or more fingers at once, letting you zoom in and out.\n\nBecause this method relies on the electricity in your skin, it usually does not work if you wear thick gloves, since the glove blocks the connection.\n\nSo a touchscreen works by sensing the tiny electrical change your finger makes. It is a beautiful example of invisible science working silently under your fingertips.",
-        summaryJa: "タッチスクリーンの仕組みについて。現代の電話やタブレットの画面はほとんど魔法のように感じる。指で触れると、どこを押したか即座に正確に分かり、ボタンを押し、メッセージを打ち、ガラスの上で絵を滑らせられる。だが平らなガラスの板はどうして指の位置を知るのか。現代のタッチスクリーンの多くは、電気に基づく巧妙な考えを使う。画面の表面は、小さな電荷を運べる薄く見えない層で覆われている。この層は画面全体に小さく均一な量の電気を保つ。ここが巧妙だ。人の体も電気を通す。だから指がガラスに触れると、そのまさにその点で画面の電荷をほんの少し引き去る。装置は絶えず画面全体の電気を測っている。ある点で小さな変化に気づくと、そこが指の触れている所だと分かる。画面は細かい格子のようで、装置は変化の位置をとても正確に割り出せる。指が動くのを追うこともでき、これが滑らせる操作の仕組みだ。巧妙な画面は二本以上の指を同時に気づくこともでき、拡大縮小ができる。この方法は皮膚の電気に頼るので、厚い手袋をすると、手袋がつながりを遮るため、たいてい働かない。タッチスクリーンは、指が作る小さな電気の変化を感知して働く。指先の下で静かに働く見えない科学の美しい例だ。",
-        quiz: [
-          { q: "What does a modern touchscreen's surface hold?", options: ["A small, even amount of electric charge across the screen", "A layer of water", "Tiny moving gears"], answer: 0 },
-          { q: "What happens when your finger touches the glass?", options: ["It draws away a tiny bit of the screen's electric charge at that spot", "It heats the whole screen", "It adds colour to the glass"], answer: 0 },
-          { q: "Why might a touchscreen not work with thick gloves?", options: ["The glove blocks the electrical connection with your skin", "The glove is too warm", "The screen cannot see the glove's colour"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1202-3",
-        title: "What Is the United Nations?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Our world is made up of around two hundred different countries, each with its own people, government, and ideas. With so many nations sharing one planet, problems and disagreements are bound to happen. To help countries talk to one another and work together peacefully, almost all of them belong to a single great organisation: the United Nations.\n\nThe United Nations, often shortened to the UN, was created after the Second World War, a terrible conflict that affected the whole world. Nations wanted to build a place where countries could discuss their problems with words instead of weapons, and so prevent such wars from happening again. Today, nearly every country in the world is a member.\n\nThe UN gives countries a place to meet and talk. Representatives from all the member nations gather to discuss the great issues of the day, such as peace, health, poverty, and the environment. When countries disagree, the UN tries to help them find a peaceful solution through discussion.\n\nThe UN does much more than talk, however. It also runs many programmes that help people around the world. It sends food to regions suffering from hunger, helps children get an education, fights diseases, and assists people who have had to flee their homes.\n\nOf course, with so many different countries, the UN cannot solve every problem, and nations do not always agree. But it remains a vital place where the world can come together.\n\nSo the United Nations is, above all, a meeting place for humanity, built on the simple hope that talking is better than fighting.",
-        summaryJa: "国際連合（国連）とは何かについて。私たちの世界は約二百の異なる国からなり、各国に独自の人々・政府・考えがある。これほど多くの国が一つの惑星を分け合えば、問題や対立は起こらざるをえない。国々が互いに話し、平和に協力するのを助けるため、ほぼすべての国が一つの大きな組織に属する。国際連合だ。国際連合、しばしば国連と略されるものは、第二次世界大戦の後に作られた。世界全体に影響した恐ろしい争いだ。国々は、武器でなく言葉で問題を論じ、そうした戦争の再発を防げる場を築きたかった。今日、世界のほぼすべての国が加盟国だ。国連は国々が会って話す場を与える。全加盟国の代表が集まり、平和・健康・貧困・環境など当代の大きな問題を論じる。国々が対立すると、国連は話し合いで平和的な解決を見つける手助けをしようとする。だが国連は話す以上のことをする。世界中の人を助ける多くの事業も運営する。飢えに苦しむ地域に食料を送り、子どもが教育を受けるのを助け、病気と闘い、家を追われた人を支える。もちろん、これほど多くの国があるので、国連はすべての問題を解けず、国々は常に一致するわけではない。それでも世界が集える不可欠な場であり続ける。国連は何より、話す方が戦うよりよいという単純な希望の上に築かれた人類の集いの場だ。",
-        quiz: [
-          { q: "Why was the United Nations created?", options: ["So countries could discuss problems with words instead of weapons", "To build a new country", "To sell goods between shops"], answer: 0 },
-          { q: "What is one thing the UN does besides talking?", options: ["It runs programmes that send food, fight diseases, and help children learn", "It builds cars", "It makes films"], answer: 0 },
-          { q: "What simple hope is the UN built on?", options: ["That talking is better than fighting", "That every country should be the same", "That weapons solve problems"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1202-4",
-        title: "Oseibo: Year-End Gifts of Thanks",
-        level: "★★☆",
-        genre: "日本",
-        text: "As the year comes to an end in December, a thoughtful custom appears in shops and homes across Japan. People carefully choose gifts to send to those they wish to thank. This warm tradition of giving year-end presents is called oseibo.\n\nThe idea behind oseibo is gratitude. Throughout the year, many people help and support us: a kind boss, a helpful teacher, a family doctor, or dear relatives. Oseibo is a way of saying thank you to these people for their care and kindness over the past year. It is less about the gift itself and more about expressing heartfelt appreciation.\n\nWhat do people give? Oseibo gifts are usually practical, everyday items that a household can enjoy. Popular choices include fine food and drink, such as beautiful fruit, sweets, cooking oil, ham, or tea. The gift is often nicely wrapped and sent during the first half of December.\n\nTraditionally, people would visit in person to deliver their gift and bow politely. Today, because life is busy, many people order oseibo from department stores and have it delivered directly, though the feeling of thanks remains just as important.\n\nTogether with the summer gift-giving custom called ochugen, oseibo marks one of the two main gift seasons in Japan.\n\nSo oseibo is a gentle and graceful way of closing the year. It is a reminder to pause, think of the people who have helped us, and thank them warmly before the new year begins.",
-        summaryJa: "お歳暮、年末の感謝の贈り物について。十二月に年が終わりに近づくと、思いやりのある習慣が日本中の店や家に現れる。人々は感謝したい相手に送る贈り物を丁寧に選ぶ。この年末の贈り物を贈る温かい伝統をお歳暮という。お歳暮の背後の考えは感謝だ。一年を通じ、多くの人が私たちを助け支える。親切な上司、助けてくれる先生、かかりつけの医師、大切な親族。お歳暮は、過ぎた一年の世話と親切への礼をこうした人に言う方法だ。贈り物そのものより、心からの感謝を表すことが大切だ。何を贈るのか。お歳暮の品はたいてい、家庭で楽しめる実用的な日用品だ。人気の選択は、美しい果物、菓子、食用油、ハム、茶など、よい食べ物や飲み物だ。品はよく美しく包まれ、十二月の前半に送られる。昔は人が直に訪ねて品を届け、礼儀正しく頭を下げた。今は暮らしが忙しいので、多くの人が百貨店でお歳暮を注文し直に配達させるが、感謝の気持ちは変わらず大切だ。お中元という夏の贈り物の習慣と並び、お歳暮は日本の二大贈り物の季節の一つを示す。お歳暮は、年を閉じる穏やかで優美な方法だ。立ち止まり、助けてくれた人を思い、新年の前に温かく礼を言う合図だ。",
-        quiz: [
-          { q: "What is the main idea behind oseibo?", options: ["Showing gratitude to people who have helped you during the year", "Winning a competition", "Selling old items"], answer: 0 },
-          { q: "What kind of gifts are usually given for oseibo?", options: ["Practical, everyday items like fine food and drink", "Cars and houses", "Live animals"], answer: 0 },
-          { q: "When is oseibo usually sent?", options: ["During the first half of December", "In the middle of summer", "On New Year's Day"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1202-5",
-        title: "How Does Our Sense of Smell Work?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Imagine walking into a kitchen and immediately smelling fresh bread, or catching the scent of flowers in a garden. Our sense of smell can bring us great pleasure, warn us of danger, and even stir powerful memories. But how does the nose actually detect all these different smells?\n\nThe secret is that smells are made of tiny, invisible particles floating in the air. When something has a smell, it is releasing these particles, which drift through the air around it. When you breathe in, these particles travel up into your nose along with the air.\n\nHigh up inside your nose is a special patch of cells that act as smell detectors. These cells are covered in tiny receptors, each shaped to catch particular kinds of particles, a little like locks waiting for the right keys. When a smell particle fits into a matching receptor, that cell sends a signal to the brain.\n\nYour brain then does the clever work. It receives the pattern of signals from many different smell cells and recognises it as a particular smell, such as coffee, rain, or roses. Humans can tell apart a huge number of different smells in this way.\n\nSmell is also closely linked to memory and emotion in the brain, which is why a single scent can suddenly bring back a strong memory from long ago.\n\nSo your sense of smell works by catching tiny particles from the air and turning them into signals your brain can understand. It is a quiet but powerful window onto the world around you.",
-        summaryJa: "嗅覚はどう働くのかについて。台所に入ってすぐ焼きたてのパンの匂いを嗅ぎ、庭で花の香りを捉えると想像しよう。嗅覚は大きな喜びをもたらし、危険を知らせ、強い記憶さえ呼び起こす。だが鼻はどうやってこれらの異なる匂いを感知するのか。秘密は、匂いが空気中に漂う小さく見えない粒でできていることだ。何かに匂いがあるとき、それはこの粒を放ち、周りの空気を漂う。息を吸うと、この粒が空気とともに鼻の中へ上っていく。鼻の奥高くに、匂いの感知器として働く特別な細胞の一画がある。この細胞は小さな受容体で覆われ、各受容体は特定の種類の粒を捉える形をしている。ちょうど正しい鍵を待つ錠のようだ。匂いの粒が合う受容体にはまると、その細胞は脳に信号を送る。次に脳が巧妙な仕事をする。多くの異なる匂い細胞からの信号の型を受け取り、珈琲・雨・薔薇など特定の匂いと認める。人はこうして膨大な数の異なる匂いを見分けられる。嗅覚は脳の中で記憶や感情とも密に結びつき、だから一つの香りが昔の強い記憶を突然呼び戻せる。嗅覚は、空気中の小さな粒を捉え、脳が分かる信号に変えて働く。周りの世界への静かだが強力な窓だ。",
-        quiz: [
-          { q: "What are smells made of?", options: ["Tiny, invisible particles floating in the air", "Small drops of coloured water", "Beams of light"], answer: 0 },
-          { q: "What do the smell receptors in your nose do?", options: ["Catch particular kinds of particles, like locks waiting for the right keys", "Make noise when you breathe", "Produce new smells"], answer: 0 },
-          { q: "Why can a single scent suddenly bring back an old memory?", options: ["Smell is closely linked to memory and emotion in the brain", "Smells are stored in the nose forever", "Memories are made in the nose"], answer: 0 }
         ]
       }
     ]
