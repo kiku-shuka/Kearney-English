@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-10",
+    passages: [
+      {
+        id: "d1210-1",
+        title: "What Makes a Good Leader?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "In every team, club, or company, there is usually someone whose job is to lead: to guide the group and help it reach its goals. But we all know that some leaders are far better than others. Under a good leader, people feel happy and work well; under a poor one, they may feel stressed and lose heart. So what is it that actually makes a good leader?\n\nFirst, a good leader gives clear direction. The team needs to know where they are going and what is expected of them. A good leader explains the goal clearly, so that everyone understands their part and can work together towards the same aim.\n\nSecond, a good leader listens. Rather than simply giving orders, they pay attention to the ideas, worries, and suggestions of their team. People work much harder when they feel that their voice is heard and valued.\n\nThird, a good leader sets a good example. If a leader asks the team to work hard and stay positive, but does the opposite themselves, the team will not respect them. The best leaders show, through their own behaviour, the standards they hope to see.\n\nFinally, a good leader supports and encourages people. They praise good work, help when someone is struggling, and stay calm when problems appear. This builds trust and confidence across the whole team.\n\nBeing a leader is not about being the loudest or the most powerful person. So a good leader is really someone who guides, listens, and supports, helping an entire team become better than it could be alone.",
+        summaryJa: "良い指導者とは何かについて。どのチーム、クラブ、会社にも、たいてい導く役目の人がいる。集団を導き、目標に達するのを助ける人だ。だが、ある指導者が他よりはるかに優れていることは皆知っている。良い指導者の下で人は幸せに感じよく働き、劣った指導者の下では緊張し気力を失うかもしれない。では実際、何が良い指導者を作るのか。第一に、良い指導者は明確な方向を与える。チームは、どこへ向かい、何を期待されているか知る必要がある。良い指導者は目標をはっきり説明し、皆が自分の役割を理解し、同じ目的へ共に働けるようにする。第二に、良い指導者は聞く。ただ命令を与えるのでなく、チームの考え・心配・提案に注意を払う。人は自分の声が聞かれ大切にされていると感じると、ずっと懸命に働く。第三に、良い指導者は良い手本を示す。指導者がチームに懸命に働き前向きでいるよう求めながら、自分は逆をすれば、チームは敬わない。最良の指導者は、自らの振る舞いで、見たいと願う基準を示す。最後に、良い指導者は人を支え励ます。良い仕事を称え、誰かが苦労すれば助け、問題が現れても落ち着いている。これはチーム全体に信頼と自信を築く。指導者であることは、最も声が大きい、最も力のある人であることではない。良い指導者は実は、導き、聞き、支える人で、チーム全体が独りでなれる以上に良くなるのを助ける。",
+        quiz: [
+          { q: "What is one thing a good leader does?", options: ["Gives the team clear direction so everyone understands the goal", "Keeps the goal a secret", "Does all the work alone"], answer: 0 },
+          { q: "Why does listening make a leader better?", options: ["People work harder when they feel their voice is heard and valued", "It wastes everyone's time", "It makes the team weaker"], answer: 0 },
+          { q: "What does 'setting a good example' mean for a leader?", options: ["Showing the standards they hope to see through their own behaviour", "Telling others to work while they relax", "Being the loudest person"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1210-2",
+        title: "How Does a Vacuum Cleaner Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Cleaning a dusty floor by hand would be slow and tiring. Luckily, we have a machine that does the hard work for us: the vacuum cleaner. With a gentle hum, it sucks up dust, crumbs, and dirt as if by magic. But how does it actually pull dirt off the floor and trap it inside?\n\nThe secret of a vacuum cleaner is moving air. Inside the machine is a powerful electric fan, called a motor. When you switch the vacuum on, this fan spins very fast, pushing air out of the back of the machine. This creates a space inside with less air than normal, a kind of partial emptiness, or low pressure.\n\nNature does not like this difference. The ordinary air outside, which is at higher pressure, rushes in through the opening at the bottom of the vacuum to fill the space. This creates a strong, fast stream of air flowing into the machine, and it is this rushing air that does the cleaning. As the air streams in, it grabs dust and small bits of dirt and carries them up into the vacuum along with it.\n\nBut the machine must keep the dirt while letting the air escape. So the dusty air is passed through a bag or a special filter. The filter has tiny holes that let air pass through but trap the dust behind, collecting it so it can be thrown away later.\n\nSo a vacuum cleaner works by creating a rush of air that carries dirt along with it, then filtering the dirt out, a clever use of simple moving air.",
+        summaryJa: "掃除機の仕組みについて。ほこりっぽい床を手で掃除するのは遅く疲れる。幸い、大変な仕事を代わりにする機械がある。掃除機だ。やさしくうなりながら、まるで魔法のようにほこり・くず・汚れを吸い上げる。だが実際どうやって床から汚れを引き離し、中に閉じ込めるのか。掃除機の秘密は動く空気だ。機械の中には、モーターと呼ばれる強力な電動の扇がある。掃除機を点けると、この扇が非常に速く回り、機械の後ろから空気を押し出す。これが中に、普通より空気の少ない空間、一種の部分的な空っぽ、つまり低い圧力を作る。自然はこの差を好まない。外の普通の空気は、より高い圧力なので、空間を満たそうと掃除機の底の開口から勢いよく入る。これが機械へ流れ込む強く速い空気の流れを作り、この勢いよく流れる空気が掃除をする。空気が流れ込むと、ほこりや小さな汚れの粒をつかみ、一緒に掃除機の中へ運び上げる。だが機械は、空気を逃がしつつ汚れを保たねばならない。そこでほこりっぽい空気は袋か特別なフィルターを通される。フィルターには、空気は通すがほこりは後ろに閉じ込める小さな穴があり、後で捨てられるよう集める。掃除機は、汚れを運ぶ空気の勢いを作り、それから汚れをこし取って働く。単純な動く空気の巧妙な利用だ。",
+        quiz: [
+          { q: "What is the secret of how a vacuum cleaner works?", options: ["Moving air created by a fast-spinning fan", "A hidden broom inside", "Magnets that pull dirt"], answer: 0 },
+          { q: "Why does outside air rush into the vacuum?", options: ["The fan lowers the pressure inside, so higher-pressure air rushes in", "The machine blows air outward at the bottom", "The dirt pushes it in"], answer: 0 },
+          { q: "How does the vacuum keep the dirt but let the air escape?", options: ["The air passes through a bag or filter that traps the dust", "It keeps everything, including the air", "It lets the dirt back out"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1210-3",
+        title: "What Is a Passport?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "If you want to travel to another country, there is one small book you almost always need to carry: a passport. This official document, usually small enough to fit in your hand, is one of the most important items a traveller can own. But what exactly is a passport, and why do countries require one?\n\nA passport is an official document, given by your own country's government, that proves two important things: who you are, and which country you belong to, that is, your citizenship. Inside, it contains your name, your photograph, your date of birth, and a special number, all confirming your identity.\n\nWhy is this needed? Every country has the right to control who enters and leaves it. When you arrive at the border of a foreign country, the officials there need to know that you are a real, identified person, and that your own country recognises you as its citizen. Your passport provides this proof, which is why it is checked carefully when you cross borders.\n\nA passport is also a kind of request for help. By carrying it, your home country is, in a sense, asking other nations to let you pass safely, and promising to take responsibility for you as its citizen.\n\nSometimes, to enter a country, a passport is not enough, and a traveller also needs special permission called a visa.\n\nSo a passport is far more than a little booklet. It is your trusted key to the world, a document recognised across the globe that proves who you are and allows you to travel between nations.",
+        summaryJa: "パスポート（旅券）とは何かについて。別の国へ旅したいなら、ほぼ必ず持ち歩く必要のある小さな冊子が一つある。パスポートだ。この公式の文書は、たいてい手に収まるほど小さく、旅行者が持てる最も重要な品の一つだ。だがパスポートとは正確には何で、なぜ国はそれを求めるのか。パスポートは、自国の政府が与える公式の文書で、二つの重要なことを証明する。あなたが誰か、そしてどの国に属するか、つまり国籍だ。中には、名前・写真・生年月日・特別な番号が含まれ、すべてがあなたの身元を確かめる。なぜこれが要るのか。どの国も、誰が入り出るかを管理する権利を持つ。外国の国境に着くと、そこの職員は、あなたが本当の、身元の確かな人であり、自国があなたを市民と認めていることを知る必要がある。パスポートはこの証明を与え、だから国境を越えるとき慎重に確認される。パスポートは一種の助けの要請でもある。それを持つことで、母国はある意味、他の国々にあなたを安全に通すよう頼み、市民として責任を負うと約束している。時に、国に入るにはパスポートだけでは足りず、旅行者はビザという特別な許可も要る。パスポートは小さな冊子をはるかに超える。世界中で認められ、あなたが誰かを証明し、国々の間を旅せる、世界への信頼された鍵だ。",
+        quiz: [
+          { q: "What two things does a passport prove?", options: ["Who you are and which country you belong to (your citizenship)", "How rich you are and where you work", "Your favourite food and colour"], answer: 0 },
+          { q: "Why do border officials check passports carefully?", options: ["Every country has the right to control who enters and leaves it", "To collect interesting photographs", "To practise reading numbers"], answer: 0 },
+          { q: "What extra permission might a traveller also need to enter some countries?", options: ["A visa", "A new name", "A different photograph"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1210-4",
+        title: "Shinkansen: Japan's Bullet Train",
+        level: "★★☆",
+        genre: "日本",
+        text: "Imagine a train so fast and smooth that it glides across the country at the speed of a small aeroplane, yet arrives so exactly on time that you can set your watch by it. In Japan, such trains are real, and they are famous all over the world. They are called the Shinkansen, often known in English as the bullet train.\n\nThe Shinkansen is a network of high-speed railway lines that connects the major cities of Japan. The first line opened in 1964, and at the time it amazed the world with its speed. Today, these sleek, long-nosed trains race across the country at around 300 kilometres per hour, carrying huge numbers of passengers quickly and comfortably.\n\nWhat makes the Shinkansen so admired? The first reason is speed. A journey that would take many hours by car can be completed in a fraction of the time. The second reason is its incredible reliability. The trains are famous for being almost never late; their average delay is measured in seconds, not minutes.\n\nThe Shinkansen is also remarkably safe and smooth. Thanks to careful design and special tracks, passengers can relax, work, or even enjoy a meal as the scenery flies past the window.\n\nFor many people, the bullet train is a proud symbol of modern Japan, showing how careful engineering can serve people every single day.\n\nSo the Shinkansen is far more than just a fast train. It is a model of speed, safety, and reliability that has inspired high-speed railways all around the world.",
+        summaryJa: "新幹線、日本の弾丸列車について。小型飛行機の速さで国を横切って滑りながら、あまりに正確に時間通り着くので時計を合わせられるほどの、速く滑らかな列車を想像しよう。日本では、そんな列車が本物で、世界中で有名だ。新幹線と呼ばれ、英語ではしばしばbullet train（弾丸列車）として知られる。新幹線は、日本の主要都市を結ぶ高速鉄道の路線網だ。最初の路線は1964年に開通し、当時その速さで世界を驚かせた。今日、この滑らかで長い鼻の列車は、時速約300キロで国を駆け、膨大な数の乗客を速く快適に運ぶ。なぜ新幹線はそれほど称賛されるのか。第一の理由は速さだ。車で何時間もかかる旅が、わずかな時間で終えられる。第二の理由は、その信じがたい信頼性だ。列車はほとんど遅れないことで有名で、平均の遅れは分でなく秒で測られる。新幹線は著しく安全で滑らかでもある。入念な設計と特別な線路のおかげで、乗客は景色が窓の外を飛び去る間、くつろぎ、働き、食事さえ楽しめる。多くの人にとって、弾丸列車は現代日本の誇らしい象徴で、入念な工学が毎日人々に役立てることを示す。新幹線はただ速い列車をはるかに超える。速さ・安全・信頼の手本で、世界中の高速鉄道に影響を与えてきた。",
+        quiz: [
+          { q: "What is the Shinkansen?", options: ["A network of high-speed railway lines connecting Japan's major cities", "A kind of aeroplane", "A type of boat"], answer: 0 },
+          { q: "What is the Shinkansen famous for, besides speed?", options: ["Its incredible reliability — it is almost never late", "Being very slow", "Breaking down often"], answer: 0 },
+          { q: "How is the average delay of the trains measured?", options: ["In seconds, not minutes", "In hours", "In whole days"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1210-5",
+        title: "Why Is the Sea Salty?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "If you have ever swum in the sea and accidentally swallowed a mouthful of water, you will know at once that the sea is salty. Yet the rain that falls and the rivers that flow into the sea are fresh, not salty at all. So where does all the salt in the ocean come from, and why has it been collecting there for so long?\n\nThe surprising answer begins on land, with rain. When rain falls on rocks and soil, it is not completely pure. As the water flows over and through the ground, it slowly dissolves tiny amounts of minerals and salts from the rocks. You cannot taste these tiny amounts, but they are there.\n\nThis slightly salty water then flows into streams and rivers, which carry it, along with its dissolved minerals, all the way down to the sea. Every river in the world is constantly delivering a small amount of salt to the ocean.\n\nHere is the key. When water in the sea is warmed by the sun, some of it evaporates, rising into the air to form clouds. But when water evaporates, it leaves its salt behind. The water goes, but the salt stays in the sea.\n\nSo, over millions and millions of years, rivers have kept adding salt, while evaporation has kept removing fresh water and leaving the salt behind. Little by little, the salt has built up.\n\nSo the sea is salty because of a slow, endless cycle: rivers bring in salt, the sun takes out fresh water, and the salt is left behind to gather over vast ages.",
+        summaryJa: "なぜ海は塩辛いのかについて。海で泳いでうっかり一口水を飲んだことがあれば、海が塩辛いとすぐ分かる。だが降る雨や海へ流れ込む川は真水で、まったく塩辛くない。では海のすべての塩はどこから来て、なぜそれほど長くそこに集まってきたのか。意外な答えは陸で、雨から始まる。雨が岩や土に降るとき、それは完全に純粋ではない。水が地面の上を、また中を流れるうち、岩から少量の鉱物と塩をゆっくり溶かす。この少量は味わえないが、そこにある。このわずかに塩辛い水は、それから小川や川に流れ込み、溶けた鉱物とともに、はるばる海まで運ぶ。世界のどの川も、絶えず少量の塩を海へ届けている。ここが鍵だ。海の水が太陽に温められると、一部が蒸発し、空へ上って雲を作る。だが水が蒸発するとき、塩を後に残す。水は去るが、塩は海に残る。だから何百万年もの間、川は塩を加え続け、蒸発は真水を取り除き塩を残し続けた。少しずつ、塩が積み上がった。海が塩辛いのは、ゆっくりした終わりのない循環のためだ。川が塩を運び入れ、太陽が真水を取り出し、塩が後に残され、果てしない年月をかけて集まる。",
+        quiz: [
+          { q: "Where does the salt in the sea originally come from?", options: ["Minerals and salts that rain dissolves from rocks and soil on land", "Salt factories under the sea", "Fish that make salt"], answer: 0 },
+          { q: "How does the salt reach the sea?", options: ["Rivers carry the dissolved minerals down to the sea", "It falls directly from clouds as salt", "People pour it in"], answer: 0 },
+          { q: "Why does the salt stay in the sea when water evaporates?", options: ["When water evaporates, it leaves its salt behind", "The salt evaporates first", "The salt turns into water"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-09",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is one of the most important jobs that sleep does for the body?", options: ["Rest and repair — the body repairs itself and builds up energy", "Making the body colder", "Stopping the heart"], answer: 0 },
           { q: "What do scientists believe the brain does while you sleep?", options: ["Sorts information, strengthens memories, and clears away waste", "Forgets everything learned that day", "Stops working completely forever"], answer: 0 },
           { q: "Why does sleep matter for learning?", options: ["Students who sleep well often remember their lessons better", "Sleep erases all lessons", "Learning only happens while awake all night"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-03",
-    passages: [
-      {
-        id: "d1203-1",
-        title: "What Is a Franchise?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Have you ever noticed that the same fast-food restaurant, coffee shop, or convenience store can be found in many different cities, and even in different countries? Each shop looks the same, sells the same products, and uses the same name. Often, this is possible because of a clever business idea called a franchise.\n\nA franchise is an arrangement between two sides. On one side is a successful company that has built a popular brand, a proven way of doing business, and a well-known name. On the other side is a person, often called the franchisee, who wants to run their own shop but would like to use that successful brand.\n\nHere is how it works. The company allows the person to open a shop using its name, its products, and its methods. In return, the person pays the company a fee, and usually a share of the money the shop earns. The company also teaches the owner how to run the business properly, so that every shop keeps the same high standard.\n\nThis idea has advantages for both sides. The shop owner gets to start a business with a trusted name and a ready-made plan, instead of building everything alone. The company, meanwhile, can spread to many new places quickly without paying for every shop itself.\n\nThis is why familiar shops seem to appear everywhere. So a franchise is really a partnership: one side lends its famous name and know-how, and the other side brings the energy to run a new shop.",
-        summaryJa: "フランチャイズとは何かについて。同じファストフード店、喫茶店、コンビニが多くの異なる都市、さらには異なる国で見つかると気づいたことはないだろうか。どの店も同じに見え、同じ商品を売り、同じ名前を使う。しばしばこれは、フランチャイズという巧妙な商いの考えのおかげで可能になる。フランチャイズは二者の取り決めだ。一方は、人気の商標、実証済みの商いの仕方、よく知られた名前を築いた成功した会社だ。他方は、しばしば加盟者と呼ばれる人で、自分の店を営みたいが、その成功した商標を使いたい人だ。仕組みはこうだ。会社はその人に、自社の名前・商品・方法を使って店を開くことを許す。見返りにその人は会社に料金を払い、たいてい店の稼ぎの一部も払う。会社はまた店主に商いの正しい営み方を教え、どの店も同じ高い水準を保つ。この考えは双方に利点がある。店主は、すべてを独りで築く代わりに、信頼される名前と出来合いの計画で商いを始められる。一方会社は、店ごとに自ら払わずに、多くの新しい場所へ素早く広がれる。だから見慣れた店がどこにでも現れるように見える。フランチャイズは実は協業だ。一方が有名な名前と知識を貸し、他方が新しい店を営む活力を持ち込む。",
-        quiz: [
-          { q: "What is a franchise?", options: ["An arrangement where a person runs a shop using a successful company's brand and methods", "A shop that has no name", "A government office"], answer: 0 },
-          { q: "What does the shop owner give the company in return?", options: ["A fee and usually a share of the money the shop earns", "Nothing at all", "Their own house"], answer: 0 },
-          { q: "What is one advantage for the company?", options: ["It can spread to many new places quickly without paying for every shop itself", "It has to build each shop alone", "It loses its brand name"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1203-2",
-        title: "How Do Satellites Watch the Earth?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Far above our heads, hundreds of kilometres up in space, hundreds of machines are silently circling our planet. These are satellites. While some satellites help with phone calls or television, a great many of them have a special job: to look down and watch the Earth itself. But how do they do this, and why is it so useful?\n\nA satellite that watches the Earth is placed into an orbit, a path that lets it travel around the planet again and again without falling. From this high position, it has a wide and clear view of the land, the oceans, and the clouds below.\n\nThese satellites carry special instruments, a little like very powerful cameras. Some take detailed pictures of the ground. Others do not just see ordinary light; they can measure heat, moisture, or the colour of the sea, gathering information that human eyes could never notice from so far away.\n\nThe information they collect is extremely useful. Weather satellites watch storms and clouds, helping forecasters tell us if rain is coming. Other satellites track the health of forests and crops, measure the melting of ice, and help make the maps we use every day.\n\nBecause a satellite can see a huge area at once, and can pass over the same place regularly, it can watch how our planet changes over time.\n\nSo Earth-watching satellites are like patient eyes in the sky. They help us understand our weather, care for our environment, and see the whole planet as one connected world.",
-        summaryJa: "人工衛星はどうやって地球を見ているのかについて。頭上はるか、宇宙の何百キロも上で、何百もの機械が静かに私たちの惑星を回っている。人工衛星だ。電話やテレビを助ける衛星もあるが、その多くには特別な仕事がある。見下ろして地球そのものを見ることだ。だがどうやって、なぜそれがそれほど役立つのか。地球を見る衛星は軌道に置かれる。落ちずに惑星の周りを何度も巡る道だ。この高い位置から、下の陸・海・雲を広くはっきり見渡せる。この衛星は特別な機器を積む。とても強力なカメラのようなものだ。地面の詳細な写真を撮るものもある。普通の光を見るだけでなく、熱・湿り・海の色を測り、これほど遠くから人の目では決して気づけない情報を集めるものもある。集める情報はきわめて役立つ。気象衛星は嵐や雲を見張り、予報士が雨の到来を伝える助けになる。他の衛星は森林や作物の健康を追い、氷の融解を測り、毎日使う地図を作る助けになる。衛星は一度に広大な地域を見られ、同じ場所を定期的に通れるので、惑星が時とともにどう変わるかを見張れる。地球を見る衛星は、空の忍耐強い目のようだ。天気を理解し、環境を世話し、惑星全体を一つのつながった世界として見る助けになる。",
-        quiz: [
-          { q: "What special job do many satellites have?", options: ["To look down and watch the Earth", "To cook food in space", "To carry people to the Moon every day"], answer: 0 },
-          { q: "What can some Earth-watching instruments measure besides ordinary light?", options: ["Heat, moisture, or the colour of the sea", "The taste of food", "The sound of music"], answer: 0 },
-          { q: "Why can a satellite watch how the planet changes over time?", options: ["It can see a huge area and pass over the same place regularly", "It never moves at all", "It stays on the ground"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1203-3",
-        title: "What Is a Treaty?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "When two friends make an important promise to each other, they might shake hands, or perhaps write it down so that neither forgets. Countries do something similar. When nations decide to agree on something important, they often create a formal written agreement called a treaty.\n\nA treaty is a serious, official promise between two or more countries. The leaders or representatives of each nation discuss carefully what they want to agree on. Once they are happy with the words, they sign the document, and their countries promise to follow what it says. Because a treaty is written down and signed, it is much stronger and clearer than a spoken promise.\n\nCountries make treaties about many different things. Some treaties are about peace, ending a conflict or promising not to attack one another. Others are about trade, allowing countries to buy and sell goods more easily. Still others deal with shared problems that no single country can solve alone, such as protecting the oceans, caring for the environment, or exploring space.\n\nTreaties matter because our world is deeply connected. Many challenges and opportunities cross borders, and treaties give nations a trusted way to work together and to keep their word.\n\nOf course, a treaty depends on trust. It works only if the countries that sign it keep their promises. When they do, treaties can bring years of peace and cooperation.\n\nSo a treaty is, at heart, a written promise between nations, a powerful tool that lets the countries of the world build agreements they can rely on.",
-        summaryJa: "条約とは何かについて。二人の友が互いに重要な約束をするとき、握手するか、どちらも忘れぬよう書き留めるかもしれない。国々も似たことをする。国家が重要な何かに合意すると決めると、しばしば条約と呼ばれる正式な書面の合意を作る。条約は、二つ以上の国の間の真剣で公式な約束だ。各国の指導者や代表が、何に合意したいか慎重に論じる。言葉に満足すると、文書に署名し、その国々は書かれた内容に従うと約束する。条約は書き留められ署名されるので、口頭の約束よりずっと強く明確だ。国々は多くの異なることについて条約を作る。平和についての条約もあり、争いを終えたり互いに攻めないと約束したりする。貿易についてのものもあり、国々が品をより容易に売買できるようにする。一国だけでは解けない共有の問題を扱うものもあり、海を守る、環境を世話する、宇宙を探るなどだ。条約が大切なのは、世界が深くつながっているからだ。多くの課題や好機が国境を越え、条約は国々が協力し約束を守る信頼できる方法を与える。もちろん条約は信頼に頼る。署名した国々が約束を守ってこそ働く。守れば、条約は長年の平和と協力をもたらしうる。条約は要するに国家間の書面の約束で、世界の国々が頼れる合意を築ける強力な道具だ。",
-        quiz: [
-          { q: "What is a treaty?", options: ["A formal written agreement between two or more countries", "A kind of map", "A spoken joke between friends"], answer: 0 },
-          { q: "Why is a treaty stronger than a spoken promise?", options: ["Because it is written down and signed", "Because it is kept secret", "Because it is said very loudly"], answer: 0 },
-          { q: "What does a treaty ultimately depend on?", options: ["Trust — the countries keeping their promises", "The weather", "The size of each country"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1203-4",
-        title: "Toshikoshi Soba: New Year's Eve Noodles",
-        level: "★★☆",
-        genre: "日本",
-        text: "On the last evening of the year, the thirty-first of December, millions of families across Japan share a simple but meaningful meal. They sit down together to eat a warm bowl of soba, long thin noodles made from buckwheat. This special New Year's Eve dish is called toshikoshi soba, which means \"year-crossing noodles.\"\n\nWhy noodles, and why on this particular night? The tradition carries several gentle meanings. One idea comes from the shape of the noodles. Because soba noodles are long and thin, people eat them hoping for a long and healthy life in the year to come.\n\nThere is a second, lovely meaning. Soba noodles are quite soft and break easily when you bite them. For this reason, eating them on New Year's Eve is said to represent cutting off the hardships, worries, and bad luck of the old year, so that you can start the new year fresh and free.\n\nThe dish itself is simple and comforting. The noodles are usually served in a warm, savoury broth, sometimes with toppings such as green onion, tempura, or a slice of fish cake. Families often eat them late in the evening, as the old year comes to a close.\n\nEating toshikoshi soba is a quiet, thoughtful custom, very different from a loud party. It is a peaceful moment of reflection shared with loved ones.\n\nSo these humble noodles are much more than a late-night snack. They are a warm wish for long life and a clean, hopeful start to the new year.",
-        summaryJa: "年越しそばについて。年の最後の夕べ、十二月三十一日、日本中の何百万もの家族が、単純だが意味深い食事を分かち合う。皆で座り、温かい一杯のそば、蕎麦から作る長く細い麺を食べる。この特別な大晦日の料理を年越しそばといい、「年を越す麺」を意味する。なぜ麺で、なぜこの特別な夜なのか。この伝統は幾つかの穏やかな意味を持つ。一つの考えは麺の形から来る。そばの麺は長く細いので、人々は来る年の長く健やかな命を願って食べる。二つ目の素敵な意味がある。そばの麺はかなり柔らかく、噛むと容易に切れる。このため、大晦日に食べることは、古い年の苦労・心配・悪運を断ち切り、新しい年を新たに自由に始められるよう表すと言われる。料理そのものは単純で心地よい。麺はたいてい温かく風味豊かな汁で供され、時に葱・天ぷら・かまぼこの一切れなどの具が添えられる。家族はよく、古い年が終わりに近づく夜遅くに食べる。年越しそばを食べるのは、騒がしい宴とはまるで違う、静かで思慮深い習慣だ。愛する人と分かち合う平和な省みの時だ。この質素な麺は夜食以上だ。長い命と、新しい年への清く希望に満ちた始まりへの、温かい願いだ。",
-        quiz: [
-          { q: "What does 'toshikoshi soba' mean?", options: ["Year-crossing noodles", "Morning rice", "Summer sweets"], answer: 0 },
-          { q: "Why do people eat long, thin soba noodles on New Year's Eve?", options: ["Hoping for a long and healthy life in the coming year", "Because they are the cheapest food", "To stay awake all night"], answer: 0 },
-          { q: "What is said to be represented by the noodles breaking easily?", options: ["Cutting off the hardships and bad luck of the old year", "Breaking the dishes for fun", "Making the meal last longer"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1203-5",
-        title: "How Do We Measure Time So Precisely?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "We all use clocks every day, but have you ever wondered how a clock actually keeps time? And how can some special clocks be so accurate that they would not lose even a single second in millions of years? The answer lies in a simple idea: to measure time, you need to count something that repeats at a perfectly steady rate.\n\nThink of an old pendulum clock. The pendulum swings back and forth, and each swing takes the same amount of time. The clock simply counts these steady swings to measure the passing seconds. A modern wristwatch uses the same idea, but instead of a swinging pendulum, it uses a tiny piece of quartz crystal that vibrates very fast when a small electric current passes through it. Counting these rapid, regular vibrations gives very accurate time.\n\nBut scientists wanted to measure time even more precisely, so they looked at something astonishingly steady: atoms. Tiny atoms naturally vibrate at an incredibly fast and regular rate, always the same. A clock that counts these atomic vibrations is called an atomic clock, and it is the most accurate kind of clock we have.\n\nWhy does such precision matter? Surprisingly, it affects daily life. The satellite systems that help your phone find its location depend on atomic clocks. Without such precise timekeeping, the maps on our phones would not work properly.\n\nSo measuring time is really the art of counting something steady, from a slow swinging pendulum to the invisible, perfectly regular beat of an atom.",
-        summaryJa: "どうやってそれほど精密に時間を測るのかについて。私たちは毎日時計を使うが、時計が実際にどう時を刻むか考えたことはあるだろうか。そしてなぜ、ある特別な時計は何百万年に一秒も狂わぬほど正確なのか。答えは単純な考えにある。時間を測るには、完全に一定の割合で繰り返す何かを数える必要がある。古い振り子時計を考えよう。振り子は前後に揺れ、各揺れは同じ時間がかかる。時計はこの一定の揺れを数えて、過ぎる秒を測るだけだ。現代の腕時計も同じ考えを使うが、揺れる振り子でなく、小さな電流が通ると非常に速く振動する水晶の小片を使う。この速く規則的な振動を数えると、とても正確な時間が得られる。だが科学者はさらに精密に測りたかったので、驚くほど一定の何か、原子に目を向けた。小さな原子は自然に、信じがたく速く規則的な割合で、常に同じく振動する。この原子の振動を数える時計を原子時計といい、私たちの持つ最も正確な時計だ。なぜそんな精密さが大切なのか。意外にも日常に影響する。電話の位置を見つける助けになる衛星の仕組みは原子時計に頼る。そんな精密な計時がなければ、電話の地図はきちんと働かない。時間を測ることは、ゆっくり揺れる振り子から、原子の見えない完全に規則的な拍動まで、一定の何かを数える技だ。",
-        quiz: [
-          { q: "What do you need to count in order to measure time?", options: ["Something that repeats at a perfectly steady rate", "The number of people in a room", "The colour of the sky"], answer: 0 },
-          { q: "What does a modern wristwatch use to keep time?", options: ["A tiny piece of quartz crystal that vibrates very fast", "A swinging pendulum", "A burning candle"], answer: 0 },
-          { q: "Why does very precise timekeeping matter in daily life?", options: ["Satellite systems that find your phone's location depend on it", "It makes clocks look nicer", "It has no effect on daily life"], answer: 0 }
         ]
       }
     ]
