@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-11",
+    passages: [
+      {
+        id: "d1211-1",
+        title: "What Is Teamwork?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Think about a football team winning a match, or a group of builders raising a house. In both cases, something is achieved that no single person could manage alone. This is the power of teamwork, and it lies at the heart of almost every successful business.\n\nTeamwork means a group of people working together towards a shared goal. Instead of each person working alone on their own small task, the members of a team combine their efforts, their skills, and their ideas to achieve something bigger. In a company, a project is often far too large or complex for one person, so people must work as a team.\n\nWhy is teamwork so powerful? One reason is that people have different strengths. In a good team, one person may be creative, another may be excellent with numbers, and a third may be a careful organiser. By combining these different skills, the team can do what no individual could.\n\nTeamwork also lightens the load. When a big job is shared among several people, it can be finished faster and more easily. And when one person is tired or stuck, a teammate can step in to help.\n\nBut good teamwork does not happen by magic. It requires clear communication, so that everyone knows what the others are doing, and it requires respect, so that every member feels valued and listened to.\n\nSo teamwork is the art of working well together. By combining their different talents and supporting one another, a team can achieve far more than the same people working alone.",
+        summaryJa: "チームワーク（協働）とは何かについて。試合に勝つサッカーチーム、家を建てる職人の集団を考えよう。どちらの場合も、一人では成し遂げられないことが達成される。これがチームワークの力で、ほぼすべての成功する商いの中心にある。チームワークとは、人々の集団が共有の目標へ向かって共に働くことだ。各人が自分の小さな仕事を独りでするのでなく、チームの一員が努力・技能・考えを合わせ、より大きな何かを達成する。会社では、仕事はしばしば一人には大きすぎ複雑すぎるので、人々はチームとして働かねばならない。なぜチームワークはそれほど強力なのか。一つの理由は、人には異なる強みがあることだ。良いチームでは、ある人は創造的、別の人は数字に優れ、三人目は入念な整理役かもしれない。この異なる技能を合わせることで、チームは個人にできないことができる。チームワークは負担も軽くする。大きな仕事が数人で分けられると、より速くより容易に終えられる。そして一人が疲れたり行き詰まったりすると、仲間が助けに入れる。だが良いチームワークは魔法では起こらない。皆が他の人が何をしているか分かるよう、明確な意思疎通が要り、各人が大切にされ聞かれていると感じるよう、敬意が要る。チームワークは共にうまく働く技だ。異なる才能を合わせ互いを支えることで、チームは同じ人々が独りで働くよりはるかに多くを達成できる。",
+        quiz: [
+          { q: "What does teamwork mean?", options: ["A group of people working together towards a shared goal", "One person doing everything alone", "People competing against each other"], answer: 0 },
+          { q: "Why is teamwork so powerful?", options: ["People have different strengths that combine to do more", "Everyone has exactly the same skills", "It makes work slower"], answer: 0 },
+          { q: "What does good teamwork require?", options: ["Clear communication and respect among the members", "Keeping secrets from teammates", "Ignoring everyone else"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1211-2",
+        title: "How Does a Washing Machine Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Before washing machines existed, cleaning clothes was hard, tiring work, done by hand in tubs of water. Today, we simply put our dirty clothes into a machine, press a button, and walk away. A short time later, the clothes come out clean. But what is happening inside that spinning drum to get our clothes clean?\n\nA washing machine does its job in a few clear stages. First, it fills with water and adds the soap, or detergent, that you have put in. Detergent is special because it helps to loosen dirt and grease from the cloth and lets them float away in the water.\n\nNext comes the washing itself. The clothes sit inside a large drum, which turns round and round. As the drum turns, the clothes are lifted up and then tumble back down into the water, over and over. This constant movement, together with the detergent, loosens the dirt and washes it out of the fabric.\n\nAfter washing, the dirty, soapy water is drained away, and fresh, clean water is added to rinse the clothes, removing the last of the soap and dirt.\n\nFinally comes the clever spinning stage. The drum spins extremely fast, and this flings most of the water out of the clothes through tiny holes in the drum, leaving them only slightly damp and ready to dry.\n\nSo a washing machine cleans clothes by combining water, detergent, and movement, then spins them nearly dry, doing in minutes what once took hours of hard work by hand.",
+        summaryJa: "洗濯機の仕組みについて。洗濯機が存在する前、衣服を洗うのは大変で疲れる仕事で、水の桶で手で行われた。今日、私たちは汚れた衣服を機械に入れ、ボタンを押し、立ち去るだけだ。少し後、衣服はきれいになって出てくる。だが衣服をきれいにするため、回る槽の中では何が起きているのか。洗濯機は仕事をいくつかの明確な段階で行う。まず、水で満たし、入れた石けん、つまり洗剤を加える。洗剤は特別で、布から汚れや油を緩め、水の中へ浮かせて去らせる助けをする。次に洗濯そのものが来る。衣服は大きな槽の中にあり、ぐるぐる回る。槽が回ると、衣服は持ち上げられ、また水の中へ転がり落ち、繰り返される。この絶えざる動きが、洗剤とともに、汚れを緩め、布地から洗い出す。洗濯の後、汚れた石けん水は排出され、新鮮なきれいな水が加えられて衣服をすすぎ、石けんと汚れの最後を取り除く。最後に巧妙な脱水の段階が来る。槽が非常に速く回り、これが衣服から水の大半を槽の小さな穴を通して振り飛ばし、わずかに湿っただけの乾かす準備ができた状態にする。洗濯機は水・洗剤・動きを合わせて衣服を洗い、それからほぼ乾くまで回し、かつて手で何時間もかかった仕事を数分で行う。",
+        quiz: [
+          { q: "What does detergent do?", options: ["It loosens dirt and grease and lets them float away in the water", "It makes clothes dirtier", "It dries the clothes"], answer: 0 },
+          { q: "How does the drum help wash the clothes?", options: ["It turns so clothes are lifted and tumble back into the water, loosening dirt", "It freezes the water", "It stays completely still"], answer: 0 },
+          { q: "What does the fast spinning stage do?", options: ["It flings most of the water out of the clothes through tiny holes", "It adds more soap", "It heats the clothes until dry"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1211-3",
+        title: "How Do Countries Work Together to Protect Wild Animals?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Many of the world's most wonderful animals, such as elephants, tigers, whales, and sea turtles, are in danger. Their numbers have fallen, sometimes sharply, because of hunting, the loss of their natural homes, and other threats. Saving these animals is a huge challenge, and it is one that no single country can solve alone. This is because wild animals and the dangers they face do not respect borders.\n\nConsider a whale that swims across many different oceans, or a bird that flies between continents each year. To protect such an animal, all the countries along its journey must cooperate. If one country protects it but another does not, the animal is still in danger. For this reason, nations have learned that they must work together.\n\nCountries cooperate in several important ways. They make international agreements, promising together to protect certain species and the places they live. Many countries have also agreed to control or ban the trade in products made from endangered animals, such as ivory, which removes the reason for hunting them.\n\nNations also share knowledge and money. Richer countries may help poorer ones to create safe parks, train guards to stop illegal hunting, and study animals to understand how best to help them.\n\nThis cooperation is not always easy, and many species are still at risk. But together, countries have managed to bring some animals back from the edge of disappearing.\n\nSo protecting wild animals is a truly global effort, a reminder that caring for our shared planet is a task for the whole world.",
+        summaryJa: "国々はどうやって協力して野生動物を守るのかについて。象・虎・鯨・海亀など、世界の最も素晴らしい動物の多くが危機にある。その数は、狩猟・自然のすみかの喪失・その他の脅威のため、時に急激に減ってきた。この動物を救うのは巨大な課題で、一国だけでは解けないものだ。なぜなら、野生動物とそれが直面する危険は、国境を敬わないからだ。多くの異なる海を泳ぐ鯨、毎年大陸の間を飛ぶ鳥を考えよう。そんな動物を守るには、その旅沿いのすべての国が協力せねばならない。一国が守っても別の国が守らなければ、動物はなお危険だ。このため、国々は共に働かねばならないと学んだ。国々はいくつかの重要な仕方で協力する。国際的な合意を作り、特定の種とその住む場所を共に守ると約束する。多くの国はまた、象牙など絶滅危惧動物から作られる製品の取引を規制または禁止することに合意し、それが狩る理由を取り除く。国々は知識とお金も分かち合う。豊かな国は貧しい国が安全な公園を作り、違法な狩猟を止める監視員を訓練し、どう助けるのが最善か動物を研究するのを助けるかもしれない。この協力は常に容易ではなく、多くの種がなお危機にある。だが共に、国々はいくつかの動物を消失の縁から呼び戻すことができた。野生動物を守ることは真に世界的な取り組みで、共有の惑星を世話することが世界全体の務めだと思い出させる。",
+        quiz: [
+          { q: "Why can't one country protect migrating animals alone?", options: ["Wild animals and their dangers do not respect borders", "One country owns all the animals", "Animals never move at all"], answer: 0 },
+          { q: "What is one way countries cooperate to protect animals?", options: ["Making agreements and banning trade in products like ivory", "Hunting more animals together", "Removing all the parks"], answer: 0 },
+          { q: "How do richer countries help poorer ones?", options: ["Helping create parks, train guards, and study animals", "Taking their animals away", "Closing their borders forever"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1211-4",
+        title: "Bento: The Japanese Boxed Lunch",
+        level: "★★☆",
+        genre: "日本",
+        text: "At lunchtime in Japan, in schools, offices, and on trains, you will see people opening a special box filled with a carefully prepared meal. This is the bento, the Japanese boxed lunch, an everyday tradition that is both practical and surprisingly beautiful.\n\nA bento is a single-portion meal, packed neatly into a box with separate sections or small dividers. A typical bento is admired for its balance. It usually contains rice, a portion of protein such as fish, meat, or egg, and a colourful variety of cooked or pickled vegetables. In one small box, a person has a complete, varied meal.\n\nWhat makes the bento special is the care taken in preparing it. Many people, especially parents making lunches for their children, arrange the food to look attractive, with bright colours and neat shapes. Some even create cute designs, turning rice and vegetables into little animals or faces. A bento made with such care is a quiet way of showing love.\n\nBento are eaten everywhere. Children take them to school, workers take them to the office, and travellers buy a special kind, called ekiben, to enjoy on long train journeys.\n\nThe bento is practical too. It allows people to bring a healthy, home-made meal with them, saving money and controlling what they eat.\n\nSo the bento is far more than a packed lunch. It is a small, portable work of care and balance, bringing a complete and beautiful meal to wherever the day takes you.",
+        summaryJa: "弁当、日本の箱入り昼食について。日本の昼食時、学校・会社・電車の中で、丁寧に用意された食事で満たされた特別な箱を開ける人を見るだろう。これが弁当、日本の箱入り昼食で、実用的でありながら驚くほど美しい日常の伝統だ。弁当は一人分の食事で、仕切りや小さな区切りのある箱にきちんと詰められる。典型的な弁当はその均衡で称賛される。たいてい米、魚・肉・卵などのたんぱく質、そして色とりどりの様々な調理または漬けた野菜を含む。一つの小さな箱に、完全で変化に富んだ食事がある。弁当を特別にするのは、用意にかける心遣いだ。多くの人、とりわけ子どものために昼食を作る親は、鮮やかな色ときちんとした形で、食べ物を魅力的に見えるよう並べる。米や野菜を小さな動物や顔に変え、かわいい意匠を作る人さえいる。そんな心遣いで作られた弁当は、静かに愛を示す方法だ。弁当はどこででも食べられる。子どもは学校へ持って行き、働く人は会社へ持って行き、旅行者は長い電車の旅で楽しむ駅弁という特別な種類を買う。弁当は実用的でもある。健康的な手作りの食事を持参でき、お金を節約し、何を食べるか管理できる。弁当は箱入り昼食をはるかに超える。心遣いと均衡の、小さく持ち運べる作品で、一日が連れて行くどこへでも、完全で美しい食事をもたらす。",
+        quiz: [
+          { q: "What does a typical bento contain?", options: ["Rice, a protein such as fish or egg, and a variety of vegetables", "Only sweets", "Just a drink"], answer: 0 },
+          { q: "What makes a bento special?", options: ["The care taken to arrange the food attractively", "That it is always cold and plain", "That it has no vegetables"], answer: 0 },
+          { q: "What is 'ekiben'?", options: ["A special kind of bento bought to enjoy on long train journeys", "A type of train ticket", "A cooking pot"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1211-5",
+        title: "Why Do Birds Migrate?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Twice a year, an astonishing event takes place in the skies above us. Millions upon millions of birds take to the air and travel enormous distances, some flying thousands of kilometres across continents and oceans. This great seasonal journey is called migration. But why do these birds make such a long and dangerous trip, instead of simply staying in one place?\n\nThe main reason birds migrate is to follow their food and the warm weather. Many birds that spend the summer in cooler places, such as northern Europe or North America, face a serious problem when winter comes. The cold arrives, plants stop growing, and the insects and other food they depend on disappear. If they stayed, they would struggle to survive.\n\nSo, as winter approaches, these birds fly south to warmer lands where food is still plentiful. There, they spend the cold months in comfort. Then, when spring returns to their northern homes, they make the long journey back, to enjoy the long summer days and raise their young where food is once again abundant.\n\nHow birds find their way across such huge distances is one of nature's great wonders. Scientists believe they use many clues, including the position of the sun and stars, and even the Earth's invisible magnetic field, to navigate.\n\nMigration is hard and risky, and it takes great strength. But for these birds, the long journey is worth it.\n\nSo birds migrate to chase the seasons, always travelling to where the weather is kind and food is plentiful, in a rhythm as old as the birds themselves.",
+        summaryJa: "なぜ鳥は渡りをするのかについて。年に二度、私たちの上空で驚くべき出来事が起こる。何百万もの鳥が空へ舞い上がり、途方もない距離を旅し、一部は大陸と海を越えて何千キロも飛ぶ。この大きな季節の旅を渡りという。だがなぜこの鳥は、単に一か所にとどまる代わりに、そんなに長く危険な旅をするのか。鳥が渡る主な理由は、食べ物と暖かい天気を追うためだ。北ヨーロッパや北アメリカなど涼しい場所で夏を過ごす多くの鳥は、冬が来ると深刻な問題に直面する。寒さが来て、植物は育つのをやめ、頼りにする昆虫やその他の食べ物が消える。とどまれば、生き延びるのに苦労するだろう。だから冬が近づくと、この鳥は、食べ物がまだ豊富な暖かい土地へ南へ飛ぶ。そこで寒い数か月を心地よく過ごす。それから北のすみかに春が戻ると、長い旅をして戻り、長い夏の日を楽しみ、食べ物が再び豊富な場所で雛を育てる。鳥がそんな巨大な距離をどうやって道を見つけるかは、自然の大きな驚異の一つだ。科学者は、太陽や星の位置、さらには地球の見えない磁場さえ含む多くの手がかりを使って進むと考えている。渡りは大変で危険で、大きな力が要る。だがこの鳥にとって、長い旅はその価値がある。鳥は季節を追って渡り、常に天気がやさしく食べ物が豊富な場所へ旅する。鳥そのものと同じくらい古いリズムで。",
+        quiz: [
+          { q: "What is the main reason birds migrate?", options: ["To follow their food and the warm weather", "To avoid other birds", "Because they dislike flying"], answer: 0 },
+          { q: "What problem do summer birds face when winter comes?", options: ["Food such as insects disappears in the cold", "There is too much food", "The days become too long"], answer: 0 },
+          { q: "How do scientists think birds find their way?", options: ["Using clues like the sun, stars, and Earth's magnetic field", "By following road signs", "They never know where they are going"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-10",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is sunlight actually made of?", options: ["All the colours of the rainbow mixed together", "Only blue light", "Nothing but white paint"], answer: 0 },
           { q: "Why does the sky look blue?", options: ["Tiny molecules in the air scatter blue light much more than other colours", "The sky is painted blue", "Space itself is blue"], answer: 0 },
           { q: "Why do sunsets look red and orange?", options: ["The low sun's light travels through more air, scattering away the blue", "The sun changes colour at night", "Red light disappears at sunset"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-04",
-    passages: [
-      {
-        id: "d1204-1",
-        title: "What Is Competition in Business?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Imagine you want to buy a new pair of shoes. You walk down a busy shopping street and find not one shoe shop, but five, all selling similar shoes and all hoping that you will choose them. This situation, where several businesses are all trying to win the same customers, is called competition. It is one of the most important forces in the world of business.\n\nWhy does competition matter so much? The answer is that it pushes businesses to do better. If a shop knows that a customer can easily walk next door to a rival, it cannot afford to be lazy. To win your money, each shop must offer something attractive. One might lower its prices. Another might offer shoes of higher quality. A third might give friendlier service, or invent a clever new design.\n\nIn this way, competition tends to be very good for customers. Because businesses are fighting for our attention, we usually enjoy better products, lower prices, and more choice than we would if only one company existed.\n\nCompetition also encourages new ideas. A company that wants to stay ahead of its rivals must keep improving and inventing, which is one reason why products such as phones and computers keep getting better over time.\n\nOf course, competition can be hard for the businesses themselves, since they must work constantly to keep their customers.\n\nSo competition is the healthy rivalry between businesses. By pushing companies to improve, lower prices, and invent, it quietly works to the benefit of us all.",
-        summaryJa: "ビジネスにおける競争とは何かについて。新しい靴を一足買いたいと想像しよう。にぎやかな商店街を歩くと、靴屋が一軒でなく五軒あり、どれも似た靴を売り、あなたに選んでほしいと願っている。この、幾つもの企業が同じ客を勝ち取ろうとする状況を競争という。商いの世界で最も重要な力の一つだ。なぜ競争はそれほど大切なのか。答えは、企業により良くするよう迫るからだ。客がすぐ隣の競合へ歩いて行けると店が知っていれば、怠けてはいられない。あなたのお金を勝ち取るため、各店は何か魅力的なものを差し出さねばならない。ある店は値を下げるかもしれない。別の店はより高い品質の靴を出すかもしれない。三軒目はより親切な接客をしたり、巧妙な新しい意匠を考え出したりするかもしれない。こうして競争はたいてい客にとても良い。企業が私たちの注目を争うので、たいてい一社しかない場合より良い商品・低い値段・多くの選択肢を楽しめる。競争は新しい考えも促す。競合の先を行きたい会社は改良し発明し続けねばならず、これが電話や計算機のような商品が時とともに良くなり続ける一因だ。もちろん競争は企業自身には厳しい。客を保つため絶えず働かねばならないからだ。競争は企業間の健全な競い合いだ。会社に改良・値下げ・発明を迫り、静かに私たち皆の利益のために働く。",
-        quiz: [
-          { q: "What is competition in business?", options: ["Several businesses all trying to win the same customers", "A single shop with no rivals", "A tax on shops"], answer: 0 },
-          { q: "Why is competition usually good for customers?", options: ["Businesses offer better products, lower prices, and more choice", "Prices always rise", "There is less to choose from"], answer: 0 },
-          { q: "Why does competition encourage new ideas?", options: ["Companies must keep improving and inventing to stay ahead of rivals", "Companies stop trying once they have rivals", "New ideas are forbidden"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1204-2",
-        title: "How Does a Refrigerator Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "In almost every kitchen there is a machine that quietly keeps our food cold and fresh, day and night: the refrigerator. We open it countless times without thinking about it, but how does this box actually make the air inside so cold? The surprising answer is that a refrigerator does not create cold at all. Instead, it cleverly moves heat from the inside to the outside.\n\nThe secret is a special liquid, called a refrigerant, that flows through pipes all around the fridge. This liquid has a very useful property: it can turn into a gas and back into a liquid easily. And here is the key idea: when a liquid turns into a gas, it absorbs heat from everything around it.\n\nInside the fridge, the cold refrigerant flows through pipes and turns into a gas, drinking up the heat from the food and air inside. This makes the inside cold. The gas, now carrying that heat, is pumped to pipes on the outside or back of the fridge. There, it is squeezed and turns back into a liquid, releasing the heat it collected into your kitchen.\n\nThis is why the back of a refrigerator often feels warm. The machine is simply carrying heat out of the cold box and dumping it into the room.\n\nThe refrigerant then flows back inside to collect more heat, repeating the cycle again and again.\n\nSo a refrigerator keeps your food cold not by making cold, but by patiently moving heat away, a clever trick that has transformed the way we store food.",
-        summaryJa: "冷蔵庫の仕組みについて。ほぼどの台所にも、昼も夜も静かに食べ物を冷たく新鮮に保つ機械がある。冷蔵庫だ。何も考えず数えきれぬほど開けるが、この箱は実際どうやって中の空気をそれほど冷たくするのか。意外な答えは、冷蔵庫は冷たさを作りはしないということだ。代わりに、巧妙に熱を内から外へ移す。秘密は、冷媒と呼ばれる特別な液体で、冷蔵庫中の管を流れる。この液体はとても役立つ性質を持つ。容易に気体になり、また液体に戻れる。そして鍵となる考えはこうだ。液体が気体になるとき、周りのすべてから熱を吸う。冷蔵庫の中で、冷たい冷媒が管を流れて気体になり、中の食べ物や空気から熱を吸い上げる。これで中が冷たくなる。その熱を運ぶ気体は、冷蔵庫の外側や背面の管へ押し送られる。そこで圧縮されて液体に戻り、集めた熱を台所へ放つ。だから冷蔵庫の背面はよく温かく感じる。機械は冷たい箱から熱を運び出し、部屋に捨てているだけだ。それから冷媒は中へ戻ってさらに熱を集め、この循環を何度も繰り返す。冷蔵庫は冷たさを作るのでなく、辛抱強く熱を運び去って食べ物を冷たく保つ。食べ物の保存の仕方を変えた巧妙な工夫だ。",
-        quiz: [
-          { q: "How does a refrigerator keep food cold?", options: ["By moving heat from the inside to the outside", "By creating cold from nothing", "By blowing in cold air from outside"], answer: 0 },
-          { q: "What happens when the refrigerant turns into a gas inside the fridge?", options: ["It absorbs heat from the food and air inside", "It adds heat to the food", "It turns into water"], answer: 0 },
-          { q: "Why does the back of a refrigerator often feel warm?", options: ["The heat collected from inside is released there", "It is close to the oven", "The light inside heats it"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1204-3",
-        title: "How Does International Trade Work?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Look around your home, and you will find objects from all over the world. Your phone might be designed in one country and built in another. Your coffee may come from a warm land far away, and your car from yet another nation. This everyday mixing of goods from across the globe is the result of international trade, the buying and selling of products between countries.\n\nBut why do countries trade at all? Why not simply make everything at home? The answer is that different countries are good at different things. Some have warm climates perfect for growing coffee or fruit. Others have rich supplies of oil, or skilled workers and factories that build excellent machines. No single country can produce everything well, or cheaply.\n\nSo countries do what makes sense: each concentrates on what it does best, and then trades with others for the things it lacks. When a country sells its goods to another country, this is called an export. When it buys goods from abroad, that is an import. A healthy flow of exports and imports lets each nation enjoy a far wider range of goods than it could ever make alone.\n\nTrade also brings countries closer together. When nations depend on one another for goods, they have good reasons to stay on friendly terms.\n\nOf course, trade can be complicated, and countries sometimes disagree about its rules. But at its heart, international trade is beautifully simple: by sharing what we each do best, the whole world ends up richer.",
-        summaryJa: "国際貿易はどう働くのかについて。家の中を見回せば、世界中からの品が見つかる。電話はある国で設計され、別の国で作られたかもしれない。珈琲は遠い暖かい土地から、車はさらに別の国から来るかもしれない。この、地球中からの品が日常で混ざり合うことは、国際貿易、つまり国々の間の商品の売買の結果だ。だがなぜ国々は貿易するのか。なぜ単にすべてを自国で作らないのか。答えは、異なる国が異なることを得意とするからだ。珈琲や果物を育てるのに完璧な暖かい気候を持つ国もある。豊かな石油や、優れた機械を作る熟練した労働者や工場を持つ国もある。一国だけですべてを上手に、安くは作れない。だから国々は理にかなうことをする。各国が最も得意なことに集中し、足りないものを他国と交易する。国が自国の品を別の国に売ることを輸出という。外国から品を買うことを輸入という。輸出と輸入の健全な流れは、各国が単独で作れるよりずっと広い種類の品を楽しめるようにする。貿易は国々を近づけもする。品で互いに頼り合うと、友好を保つ十分な理由ができる。もちろん貿易は複雑でありえ、国々はその規則で対立することもある。だが根本では国際貿易は美しく単純だ。各自が最も得意なことを分かち合うことで、世界全体が豊かになる。",
-        quiz: [
-          { q: "Why do countries trade with one another?", options: ["Different countries are good at different things and cannot produce everything well", "Every country can make everything cheaply", "Trading is required by one world government"], answer: 0 },
-          { q: "What is it called when a country sells its goods to another country?", options: ["An export", "An import", "A tax"], answer: 0 },
-          { q: "How does trade bring countries closer together?", options: ["Depending on one another for goods gives them reasons to stay friendly", "It forces them to stop talking", "It makes them identical"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1204-4",
-        title: "Kotatsu: The Japanese Heated Table",
-        level: "★★☆",
-        genre: "日本",
-        text: "When winter arrives in Japan and the air turns cold, many families gather around a very special piece of furniture to stay warm. It looks like a low wooden table, but it hides a cosy secret. This wonderful invention is called a kotatsu, and for many people it is the warm heart of the home in winter.\n\nSo what exactly is a kotatsu? It is a low table with a small electric heater attached underneath it. Over the frame of the table, before the tabletop is placed on top, a thick blanket or quilt is spread. When you sit on the floor and slip your legs under the blanket, the warmth from the heater is trapped all around you, keeping your lower body beautifully snug.\n\nTraditional Japanese houses were often not heated throughout, so the kotatsu offered a clever solution: instead of warming the whole room, it warms the people directly. It uses little energy and feels wonderfully comforting on a cold day.\n\nThe kotatsu is more than just a heater, though. It is a place where the family naturally comes together. People gather around it to eat, chat, watch television, read, or even doze off. Many Japanese people have fond memories of winter afternoons spent under the warm blanket, perhaps with a cat curled up nearby.\n\nSo the kotatsu is a simple but brilliant idea. It keeps people warm, saves energy, and gently draws the whole family together in the cold of winter.",
-        summaryJa: "こたつ、日本の暖かい机について。日本に冬が来て空気が冷たくなると、多くの家族が暖まるためにとても特別な家具の周りに集まる。低い木の机に見えるが、心地よい秘密を隠している。この素晴らしい発明をこたつといい、多くの人にとって冬の家の暖かい中心だ。では、こたつとは正確には何か。下に小さな電気の暖房が取りつけられた低い机だ。机の枠の上に、天板を乗せる前に、厚い毛布か掛け布団を広げる。床に座って足を毛布の下に滑り込ませると、暖房の暖かさが周りに閉じ込められ、下半身がとても心地よく暖まる。伝統的な日本の家はしばしば全体は暖房されなかったので、こたつは巧妙な解決を与えた。部屋全体を暖める代わりに、人を直に暖める。ほとんどエネルギーを使わず、寒い日に素晴らしく心地よく感じる。だがこたつは暖房以上だ。家族が自然に集まる場だ。人々はその周りに集まって食べ、話し、テレビを見、本を読み、うたた寝さえする。多くの日本人が、暖かい毛布の下で過ごした冬の午後の、おそらく近くで丸くなった猫との、懐かしい思い出を持つ。こたつは単純だが見事な考えだ。人を暖め、エネルギーを省き、冬の寒さの中で家族全体をやさしく引き寄せる。",
-        quiz: [
-          { q: "What is a kotatsu?", options: ["A low table with a small electric heater underneath and a blanket", "A type of cooking pot", "A winter coat"], answer: 0 },
-          { q: "How does a kotatsu save energy?", options: ["It warms the people directly instead of the whole room", "It uses no electricity and burns wood", "It only works in summer"], answer: 0 },
-          { q: "Besides keeping people warm, what else does the kotatsu do?", options: ["It draws the family together to eat, chat, and relax", "It cleans the floor", "It cooks the dinner"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1204-5",
-        title: "Why Do We Sleep?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Every single night, we lie down, close our eyes, and spend hours in a strange state in which we are barely aware of the world around us. We spend about a third of our entire lives doing it. This is sleep, something so normal that we rarely stop to wonder about it. But why exactly do we, and almost all animals, need to sleep?\n\nScientists are still studying sleep, but they have learned that it does many important jobs for the body and mind. One of the most important is rest and repair. While you sleep, your body works quietly to repair itself, to grow, and to build up energy for the next day. This is why you often feel so much better after a good night's sleep when you are tired or unwell.\n\nSleep is also vital for the brain. During the day, your brain takes in a huge amount of information. Scientists believe that while you sleep, the brain sorts through this information, strengthens important memories, and clears away waste. In a sense, sleep helps to tidy up your mind.\n\nThis is why sleep matters so much for learning. Students who sleep well often remember their lessons better than those who stay up all night.\n\nWhen we do not get enough sleep, we feel tired, grumpy, and find it hard to think clearly.\n\nSo although sleep may look like doing nothing, it is really a busy and essential time. It quietly repairs our bodies and organises our minds, preparing us for each new day.",
-        summaryJa: "なぜ眠るのかについて。毎晩、私たちは横になり、目を閉じ、周りの世界をほとんど意識しない奇妙な状態で何時間も過ごす。人生全体の約三分の一をそれに費やす。これが睡眠で、あまりに普通なので、ほとんど立ち止まって不思議に思わない。だがなぜ私たちは、そしてほぼすべての動物は、眠る必要があるのか。科学者はまだ睡眠を研究中だが、それが体と心に多くの重要な仕事をすると分かってきた。最も重要なものの一つは休息と修復だ。眠る間、体は静かに自らを修復し、成長し、翌日のためのエネルギーを蓄えようと働く。だから疲れていたり具合が悪かったりするとき、ぐっすり眠った後にずっと気分が良くなることが多い。睡眠は脳にも不可欠だ。昼の間、脳は膨大な量の情報を取り込む。科学者は、眠る間に脳がこの情報を整理し、重要な記憶を強め、老廃物を片づけると考えている。ある意味、睡眠は心を片づける助けになる。だから睡眠は学習にとても大切だ。よく眠る生徒は、徹夜する生徒より授業をよく覚えていることが多い。十分眠らないと、疲れ、不機嫌になり、はっきり考えるのが難しくなる。睡眠は何もしていないように見えても、実は忙しく不可欠な時だ。静かに体を修復し心を整理し、新しい一日に備えさせる。",
-        quiz: [
-          { q: "What is one of the most important jobs that sleep does for the body?", options: ["Rest and repair — the body repairs itself and builds up energy", "Making the body colder", "Stopping the heart"], answer: 0 },
-          { q: "What do scientists believe the brain does while you sleep?", options: ["Sorts information, strengthens memories, and clears away waste", "Forgets everything learned that day", "Stops working completely forever"], answer: 0 },
-          { q: "Why does sleep matter for learning?", options: ["Students who sleep well often remember their lessons better", "Sleep erases all lessons", "Learning only happens while awake all night"], answer: 0 }
         ]
       }
     ]
