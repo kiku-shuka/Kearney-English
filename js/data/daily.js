@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-12",
+    passages: [
+      {
+        id: "d1212-1",
+        title: "What Is Profit?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Why do people start businesses? There are many reasons, but for most companies, one goal is essential: to make a profit. Profit is one of the most important ideas in all of business, and understanding it is simple once you see how it works.\n\nProfit is the money a business has left over after it has paid for all of its costs. Imagine a small bakery. Each day, it earns money by selling bread and cakes. This money coming in is called revenue. But the bakery also has to spend money: on flour and sugar, on the wages of its workers, on electricity, and on rent for the shop. These are its costs.\n\nProfit is simply what remains when you take the costs away from the revenue. If the bakery earns 1,000 in a day but spends 700 on all its costs, its profit is 300. If, however, the costs are higher than the revenue, the business makes a loss, which is the opposite of a profit.\n\nWhy does profit matter so much? Profit is what allows a business to survive and grow. A company can use its profit to pay its owners, to save for hard times, or to invest in becoming bigger and better, perhaps by opening a new shop or buying better equipment.\n\nA business that never makes a profit cannot last for long.\n\nSo profit is the reward that is left after all the bills are paid. It is the lifeblood that keeps a business alive and gives it the means to grow.",
+        summaryJa: "利益とは何かについて。なぜ人は商いを始めるのか。理由は多いが、ほとんどの会社にとって、一つの目標が不可欠だ。利益を上げることだ。利益は商い全体で最も重要な考えの一つで、どう働くか分かれば理解は単純だ。利益とは、商いがすべての費用を払った後に残るお金だ。小さなパン屋を想像しよう。毎日、パンや菓子を売ってお金を稼ぐ。この入ってくるお金を収益という。だがパン屋はお金を使いもせねばならない。小麦粉や砂糖に、働く人の賃金に、電気に、店の家賃に。これが費用だ。利益は単に、収益から費用を引いて残るものだ。パン屋が一日に1,000稼ぎ、すべての費用に700使えば、利益は300だ。だが費用が収益より高ければ、商いは損失を出し、それは利益の逆だ。なぜ利益はそれほど大切なのか。利益は、商いが生き延び成長できるようにするものだ。会社は利益を、持ち主に払うのに、苦しい時に備えて蓄えるのに、あるいはより大きくより良くなる投資に使える。おそらく新しい店を開いたり、より良い設備を買ったりして。決して利益を上げない商いは長く続けない。利益は、すべての勘定を払った後に残る報酬だ。商いを生かし続け、成長する手段を与える命の血だ。",
+        quiz: [
+          { q: "What is profit?", options: ["The money left over after a business pays all its costs", "The total money coming in before any costs", "A kind of tax"], answer: 0 },
+          { q: "If a bakery earns 1,000 but spends 700 on costs, what is its profit?", options: ["300", "1,000", "700"], answer: 0 },
+          { q: "Why does profit matter so much?", options: ["It allows a business to survive and grow", "It makes a business close down", "It has no real use"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1212-2",
+        title: "How Does a Lock and Key Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Every day we trust locks to keep our homes, our bicycles, and our valuables safe. We slide in a key, give it a turn, and the lock opens as if by magic, yet the wrong key will not work at all. How does a simple metal lock know the difference between the right key and the wrong one?\n\nThe most common type of lock contains a clever system of small pins. Inside the lock is a round part called the plug, which must turn in order to open the lock. But the plug is held still by a set of small metal pins of different lengths, which drop down and block it from turning. As long as these pins are in the way, the plug cannot move, and the door stays locked.\n\nHere is where the key comes in. If you look closely at a key, you will see that its top edge is cut into a jagged shape of different heights. When you push the correct key into the lock, these bumps and dips push each pin up by exactly the right amount. When every pin is lifted to precisely the correct height, they all line up and clear the way, allowing the plug to turn freely and the lock to open.\n\nA wrong key has the wrong pattern of bumps. It lifts the pins to the wrong heights, so they still block the plug, and the lock will not turn.\n\nSo a lock and key work like a tiny, precise puzzle. Only the key with exactly the right shape can solve it and open the lock.",
+        summaryJa: "錠と鍵の仕組みについて。毎日、私たちは家・自転車・貴重品を守るため錠を信頼する。鍵を差し込み、回すと、まるで魔法のように錠が開く。だが間違った鍵はまったく働かない。単純な金属の錠は、どうやって正しい鍵と間違った鍵の違いを知るのか。最も一般的な種類の錠は、小さなピンの巧妙な仕組みを含む。錠の中にはプラグと呼ばれる丸い部分があり、錠を開けるには回らねばならない。だがプラグは、異なる長さの小さな金属のピンの組に静止させられ、それが落ちて回転を妨げる。このピンが邪魔している限り、プラグは動けず、扉は施錠されたままだ。ここで鍵が登場する。鍵をよく見ると、その上の縁が異なる高さのぎざぎざの形に切られているのが分かる。正しい鍵を錠に押し込むと、この凸凹が各ピンをちょうど正しい分だけ押し上げる。すべてのピンが正確に正しい高さに持ち上げられると、みな一直線に並んで道を開け、プラグが自由に回り、錠が開く。間違った鍵は凸凹の型が違う。ピンを間違った高さに持ち上げるので、なおプラグを妨げ、錠は回らない。錠と鍵は小さく精密なパズルのように働く。ちょうど正しい形の鍵だけがそれを解き、錠を開けられる。",
+        quiz: [
+          { q: "What holds the plug still so the lock stays closed?", options: ["A set of small metal pins of different lengths", "A drop of glue", "A tiny battery"], answer: 0 },
+          { q: "What does the correct key do to the pins?", options: ["It pushes each pin up to exactly the right height so they line up", "It melts the pins", "It removes the pins completely"], answer: 0 },
+          { q: "Why does a wrong key fail to open the lock?", options: ["It lifts the pins to the wrong heights, so they still block the plug", "It is too heavy to turn", "It is the wrong colour"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1212-3",
+        title: "How Does International Mail Work?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Imagine writing a letter and posting it in a small box on your street. A week or two later, that same letter is delivered to a friend living on the other side of the world, in a completely different country. This everyday miracle happens millions of times a day, and it only works because the countries of the world cooperate in a remarkable way.\n\nAt first, there seems to be a problem. Each country has its own postal service, its own stamps, and its own language. How can a letter posted in one country be understood and delivered by a totally separate postal system in another?\n\nThe answer is international cooperation. Long ago, the nations of the world agreed to work together on mail. They created shared rules so that almost every country's post office agrees to accept, carry, and deliver letters coming from other countries.\n\nSo when you post an international letter, your own country's postal service collects it and carries it to the border. There, it is handed over to the destination country's postal service, which takes responsibility for the final delivery, carrying it the last distance to your friend's door.\n\nThe stamp you buy helps pay for this whole journey, and countries have systems to share these costs fairly between them.\n\nBecause of this quiet agreement, a letter can pass smoothly from the hands of one nation's postal workers into another's.\n\nSo international mail is a beautiful example of global teamwork, a worldwide chain of trust that carries our words and parcels across every border on Earth.",
+        summaryJa: "国際郵便はどう働くのかについて。手紙を書き、通りの小さな箱に投函すると想像しよう。一、二週間後、その同じ手紙が、世界の反対側、まったく異なる国に住む友人に届けられる。この日常の奇跡は毎日何百万回も起こり、それは世界の国々が見事な仕方で協力してのみ働く。初めは、問題があるように見える。どの国も独自の郵便事業、独自の切手、独自の言語を持つ。ある国で投函された手紙を、別の国のまったく別個の郵便の仕組みが、どう理解し届けられるのか。答えは国際協力だ。昔、世界の国々は郵便で協力することに合意した。共有の規則を作り、ほぼすべての国の郵便局が、他国から来る手紙を受け取り、運び、届けることに同意する。だから国際郵便を投函すると、自国の郵便事業がそれを集め、国境まで運ぶ。そこで宛先国の郵便事業に引き渡され、最後の配達の責任を負い、友人の戸口まで最後の距離を運ぶ。買う切手は、この旅全体の費用を払う助けになり、国々はこの費用を互いに公平に分ける仕組みを持つ。この静かな合意のおかげで、手紙は一つの国の郵便職員の手から別の国の手へ滑らかに渡れる。国際郵便は世界的な協働の美しい例で、私たちの言葉と小包を地球のあらゆる国境を越えて運ぶ、世界規模の信頼の鎖だ。",
+        quiz: [
+          { q: "Why is it surprising that international mail works?", options: ["Each country has its own postal service, stamps, and language", "Letters can walk by themselves", "Every country shares one post office"], answer: 0 },
+          { q: "What makes international mail possible?", options: ["Countries agreed on shared rules to accept and deliver each other's mail", "One country delivers all the world's mail", "Letters are carried only by travellers"], answer: 0 },
+          { q: "Who makes the final delivery to your friend's door?", options: ["The destination country's postal service", "Your own country's postal service", "The friend themselves"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1212-4",
+        title: "Origami: The Art of Paper Folding",
+        level: "★★☆",
+        genre: "日本",
+        text: "Take a simple square of paper. With nothing but careful folding, no scissors and no glue, it can be transformed into a graceful crane, a leaping frog, or a delicate flower. This beautiful art of folding paper is called origami, and it is one of Japan's most charming and well-loved traditions.\n\nThe word origami comes from two Japanese words meaning \"folding\" and \"paper.\" The rules are simple but strict: you start with a flat piece of paper, usually a square, and create your design using only folds. A skilled folder can make astonishingly detailed shapes, from simple animals to complex dragons, all from one uncut sheet.\n\nOrigami is enjoyed by people of all ages in Japan, and it is often one of the first crafts that children learn. It is far more than just play, however. Folding origami teaches patience, care, and the ability to follow steps in the right order. It also helps develop clever fingers and a good sense of shapes.\n\nThe most famous origami model of all is the paper crane. In Japan, the crane is a symbol of good luck and long life. There is a well-known belief that a person who folds a thousand paper cranes may be granted a wish, and strings of colourful cranes are often made as a heartfelt sign of hope.\n\nToday, origami is loved all around the world.\n\nSo origami is proof that great beauty can come from the simplest things. With patience and a single square of paper, anyone can create a small work of art.",
+        summaryJa: "折り紙、紙を折る芸術について。単純な一枚の四角い紙を取ろう。はさみも糊も使わず、丁寧に折るだけで、優美な鶴、跳ねる蛙、繊細な花に変えられる。この美しい紙を折る芸術を折り紙といい、日本の最も魅力的で愛される伝統の一つだ。折り紙という語は、「折る」と「紙」を意味する二つの日本語から来る。規則は単純だが厳格だ。平らな紙、たいてい四角から始め、折りだけで意匠を作る。熟練した折り手は、単純な動物から複雑な竜まで、驚くほど精巧な形を、一枚の切らない紙から作れる。折り紙は日本であらゆる年齢の人に楽しまれ、しばしば子どもが最初に学ぶ工作の一つだ。だが単なる遊びをはるかに超える。折り紙を折ることは、忍耐・心遣い・正しい順に手順を追う力を教える。器用な指と形の良い感覚を育てる助けにもなる。最も有名な折り紙の型は折り鶴だ。日本で鶴は幸運と長寿の象徴だ。千羽の折り鶴を折る人は願いがかなうかもしれないという有名な言い伝えがあり、色とりどりの鶴の連なりがしばしば心からの希望のしるしとして作られる。今日、折り紙は世界中で愛される。折り紙は、最も単純なものから大きな美が生まれうる証だ。忍耐と一枚の四角い紙があれば、誰でも小さな芸術作品を作れる。",
+        quiz: [
+          { q: "What are the rules of origami?", options: ["Start with a piece of paper and create a design using only folds, no scissors or glue", "Cut the paper into many pieces", "Use glue and paint only"], answer: 0 },
+          { q: "What skills does folding origami teach?", options: ["Patience, care, and following steps in the right order", "Running fast", "Shouting loudly"], answer: 0 },
+          { q: "What is the paper crane a symbol of in Japan?", options: ["Good luck and long life", "Bad weather", "Hunger"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1212-5",
+        title: "Why Does Ice Float?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Drop an ice cube into a glass of water, and it floats. Look at a frozen pond in winter, and you will see a solid layer of ice sitting on top of the liquid water below. We see this so often that it seems completely normal. But it is actually very strange, and understanding why reveals one of water's most unusual and important secrets.\n\nNormally, when a liquid becomes a solid, it gets denser and heavier, and the solid form sinks. Most substances behave this way. So we might expect ice, the solid form of water, to be heavier than liquid water and to sink to the bottom. Yet ice does the opposite: it floats.\n\nThe reason is that water is unusual. When water freezes into ice, its tiny particles arrange themselves into a special open pattern that actually takes up more space than the liquid. Because the same amount of water now fills more space as ice, the ice is lighter, or less dense, than the water around it. And anything less dense than water will float.\n\nThis strange behaviour is incredibly important for life. In winter, because ice floats, it forms a layer on top of a lake or pond, not the bottom. This floating ice acts like a blanket, keeping the water below from freezing solid. This allows fish and other creatures to survive the winter in the liquid water beneath the ice.\n\nSo ice floats because frozen water takes up more space and becomes lighter, a small, strange fact that helps keep life safe through the cold.",
+        summaryJa: "なぜ氷は浮くのかについて。氷の塊を水の入ったコップに落とすと、浮く。冬の凍った池を見ると、下の液体の水の上に固い氷の層が乗っているのが見える。あまりによく見るので、まったく普通に思える。だが実はとても奇妙で、なぜかを理解すると、水の最も珍しく重要な秘密の一つが明らかになる。普通、液体が固体になると、より密に重くなり、固体の形は沈む。ほとんどの物質はこう振る舞う。だから水の固体の形である氷は、液体の水より重く、底に沈むと思うかもしれない。だが氷は逆をする。浮くのだ。理由は、水が珍しいからだ。水が凍って氷になると、その小さな粒が、実は液体より多くの場所を取る特別な開いた型に自らを並べる。同じ量の水が今や氷としてより多くの場所を満たすので、氷は周りの水より軽い、つまり密度が低い。そして水より密度の低いものは何でも浮く。この奇妙な振る舞いは生命にとって信じがたく重要だ。冬、氷が浮くので、湖や池の底でなく上に層を作る。この浮く氷は毛布のように働き、下の水が固く凍るのを防ぐ。これが魚やその他の生き物が、氷の下の液体の水の中で冬を生き延びることを可能にする。氷が浮くのは、凍った水がより多くの場所を取り軽くなるからで、寒さの間、生命を安全に保つ助けになる、小さく奇妙な事実だ。",
+        quiz: [
+          { q: "What do most substances do when they turn from liquid to solid?", options: ["They get denser and the solid form sinks", "They always float", "They disappear"], answer: 0 },
+          { q: "Why does ice float on water?", options: ["Frozen water takes up more space, so ice is less dense than water", "Ice is heavier than water", "Ice is pushed up by fish"], answer: 0 },
+          { q: "Why is floating ice important for life?", options: ["It acts like a blanket, keeping the water below from freezing solid", "It makes the whole pond freeze faster", "It has no effect on living things"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-11",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What three ingredients does a plant need to make its food?", options: ["Sunlight, water, and carbon dioxide from the air", "Meat, salt, and sugar", "Sand, plastic, and metal"], answer: 0 },
           { q: "What is the process of a plant making its own food called?", options: ["Photosynthesis", "Digestion", "Evaporation"], answer: 0 },
           { q: "What useful gas does a plant release as it makes food?", options: ["Oxygen, which humans and animals breathe", "Smoke", "Carbon dioxide only"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-05",
-    passages: [
-      {
-        id: "d1205-1",
-        title: "Why Do We Use Money?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Every day, we hand over coins, notes, or a quick tap of a card to buy the things we need. We are so used to money that we rarely stop to ask a simple question: why do we use it at all? To understand the answer, it helps to imagine a world with no money.\n\nLong ago, before money existed, people traded by swapping goods directly. This is called barter. A farmer with too much wheat might swap some of it with a neighbour for a chicken. At first this sounds simple, but it has a big problem. Imagine you make shoes and you want some fish. You must find a fisherman who happens to want shoes at that very moment. If he does not need shoes, no trade can happen. This makes trading slow and difficult.\n\nMoney was invented to solve this problem. Money is something that everyone agrees to accept in exchange for goods and services. The shoemaker can now simply sell shoes to anyone for money, and then use that money to buy fish from the fisherman. The fisherman does not need shoes at all; he just needs the money, which he can spend on whatever he likes.\n\nMoney also makes it easy to compare the value of different things, and it can be saved for the future, unlike fish, which would quickly go bad.\n\nSo we use money because it makes trading simple, fair, and flexible. It is one of the most powerful and useful ideas humans have ever invented.",
-        summaryJa: "なぜお金を使うのかについて。毎日、私たちは必要なものを買うために硬貨や紙幣を手渡し、あるいはカードをさっとかざす。お金にあまりに慣れ、単純な問いをめったに立ち止まって尋ねない。そもそもなぜお金を使うのか。答えを理解するには、お金のない世界を想像すると助けになる。昔、お金が存在する前、人々は品を直に交換して取引した。これを物々交換という。小麦が余った農家は、一部を隣人の鶏と交換したかもしれない。初めは単純に聞こえるが、大きな問題がある。あなたが靴を作り、魚が欲しいとしよう。ちょうどその瞬間に靴を欲しがる漁師を見つけねばならない。彼が靴を要らなければ、取引は起こらない。これは取引を遅く難しくする。お金はこの問題を解くために発明された。お金は、品やサービスと交換に誰もが受け取ると同意する何かだ。靴屋は今や誰にでもお金で靴を売り、そのお金で漁師から魚を買える。漁師は靴はまったく要らない。お金が要るだけで、好きなものに使える。お金はまた異なるものの価値を比べやすくし、すぐ腐る魚と違い、将来のために蓄えられる。お金を使うのは、取引を単純・公平・柔軟にするからだ。人間が発明した最も強力で役立つ考えの一つだ。",
-        quiz: [
-          { q: "What is barter?", options: ["Trading by swapping goods directly, without money", "A kind of modern bank card", "A type of coin"], answer: 0 },
-          { q: "What big problem does barter have?", options: ["You must find someone who wants exactly what you have at that moment", "Goods are always too cheap", "It is too fast to control"], answer: 0 },
-          { q: "How does money solve this problem?", options: ["Everyone accepts money in exchange, so you can buy and sell freely", "It makes all goods disappear", "It stops people from trading"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1205-2",
-        title: "How Does a Camera Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "With a single press of a button, a camera can capture a moment forever, freezing a smiling face or a beautiful view into a picture we can keep for years. Whether it is a camera on a phone or a large professional one, the basic idea behind how it works is surprisingly simple, and it is quite similar to how our own eyes work.\n\nThe first key part of any camera is the lens. A lens is a specially shaped piece of clear glass or plastic. Its job is to gather the light that bounces off the scene in front of it and bend that light so that it comes together to form a sharp, clear image inside the camera.\n\nBut an image alone is not enough; the camera must also record it. In older cameras, the image was captured on a special film that reacted to light. In modern digital cameras and phones, the lens focuses the light onto an electronic sensor instead. This sensor is covered with millions of tiny points that measure the light falling on them, turning the picture into digital information the device can store.\n\nA camera must also control how much light enters. If too much light comes in, the picture looks too bright; if too little, it looks too dark. So the camera carefully controls the opening and the time the light is let in.\n\nSo a camera works by gathering light through a lens and recording the image it forms. It is, in a way, a mechanical eye with a perfect memory.",
-        summaryJa: "カメラの仕組みについて。ボタンを一度押すだけで、カメラは一瞬を永遠に捉え、ほほえむ顔や美しい景色を、何年も保てる写真に凍らせられる。電話のカメラでも大きな専門のものでも、その働きの背後の基本の考えは意外に単純で、私たち自身の目の働きによく似ている。どのカメラでも最初の鍵となる部分はレンズだ。レンズは特別な形をした透明なガラスか樹脂の片だ。その仕事は、前の景色から跳ね返る光を集め、その光を曲げて、カメラの中で鋭く明瞭な像を結ばせることだ。だが像だけでは足りない。カメラはそれを記録もせねばならない。古いカメラでは、像は光に反応する特別なフィルムに捉えられた。現代のデジタルカメラや電話では、レンズは代わりに光を電子センサーに集める。このセンサーは、当たる光を測る何百万もの小さな点で覆われ、絵を装置が保存できるデジタル情報に変える。カメラは入る光の量も制御せねばならない。光が入りすぎれば写真は明るすぎ、少なすぎれば暗すぎる。だからカメラは開口と光を入れる時間を慎重に制御する。カメラはレンズで光を集め、結ぶ像を記録して働く。いわば完璧な記憶を持つ機械の目だ。",
-        quiz: [
-          { q: "What is the job of the camera's lens?", options: ["To gather light and bend it to form a sharp image inside the camera", "To make a loud sound", "To store the pictures"], answer: 0 },
-          { q: "How do modern digital cameras record an image?", options: ["The lens focuses light onto an electronic sensor", "They paint it by hand", "They use special film only"], answer: 0 },
-          { q: "Why must a camera control how much light enters?", options: ["Too much light looks too bright and too little looks too dark", "Light has no effect on the picture", "To make the camera heavier"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1205-3",
-        title: "What Does the World Health Organization Do?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Diseases do not carry passports. A sickness that begins in one country can, if we are not careful, spread quickly across borders to affect people all over the world. Because health is a problem that crosses borders, the countries of the world decided they needed a way to work together to protect it. For this reason, they created the World Health Organization, often shortened to the WHO.\n\nThe WHO is a large international body whose goal is to help all people live healthier lives. Nearly every country in the world is a member. Rather than replacing each country's own doctors and hospitals, the WHO works alongside them, helping nations cooperate on health.\n\nThe WHO does many important jobs. One of the most vital is watching for and fighting the spread of disease. When a dangerous illness appears somewhere, the WHO helps to track it, warns other countries, and sends experts and supplies to help. It also runs huge programmes to protect people, for example by helping to vaccinate millions of children against serious diseases.\n\nThe WHO also gathers and shares reliable health information. It studies what makes people ill and advises countries on how to keep their people safe and well.\n\nOf course, with so many countries and such big challenges, the WHO's work is difficult, and it cannot solve every problem alone.\n\nSo the World Health Organization is, at heart, a way for the world to guard its health together, built on the simple truth that when it comes to disease, no country is truly alone.",
-        summaryJa: "世界保健機関（WHO）は何をするのかについて。病気はパスポートを持たない。ある国で始まった病は、気をつけないと、国境を越えて素早く広がり、世界中の人に影響しうる。健康は国境を越える問題なので、世界の国々はそれを守るために協力する方法が要ると決めた。このため、しばしばWHOと略される世界保健機関を作った。WHOは、すべての人がより健やかに暮らせるよう助けることを目標とする大きな国際組織だ。世界のほぼすべての国が加盟国だ。各国自身の医師や病院に取って代わるのでなく、WHOはそれらと並んで働き、国々が健康で協力するのを助ける。WHOは多くの重要な仕事をする。最も不可欠なものの一つは、病気の広がりを見張り、闘うことだ。危険な病がどこかに現れると、WHOはそれを追い、他の国に警告し、専門家や物資を送って助ける。人々を守る大規模な事業も運営し、例えば何百万もの子どもを重い病気から守る予防接種を助ける。WHOは信頼できる健康情報を集め分かち合いもする。何が人を病気にするか研究し、国々に人々を安全で健やかに保つ方法を助言する。もちろん、これほど多くの国と大きな課題があるので、WHOの仕事は難しく、独りですべての問題は解けない。WHOは要するに、世界が共に健康を守る方法で、病気に関しては真にひとりの国はないという単純な真実の上に築かれている。",
-        quiz: [
-          { q: "Why did countries create the World Health Organization?", options: ["Because health is a problem that crosses borders and needs cooperation", "To build hospitals on the Moon", "To stop all travel between countries"], answer: 0 },
-          { q: "What is one of the WHO's most vital jobs?", options: ["Watching for and fighting the spread of disease", "Selling medicine for profit", "Making films about doctors"], answer: 0 },
-          { q: "How does the WHO work with each country?", options: ["It works alongside them, helping nations cooperate on health", "It replaces all their doctors and hospitals", "It ignores them completely"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1205-4",
-        title: "Joya no Kane: The New Year's Eve Bells",
-        level: "★★☆",
-        genre: "日本",
-        text: "As the very last minutes of the year tick away on the thirty-first of December, a deep and beautiful sound drifts through the cold night air across Japan. From Buddhist temples everywhere, great bells begin to ring, slowly and solemnly, one deep note after another. This moving New Year's Eve custom is called joya no kane, \"the bell of the watch-night.\"\n\nWhat makes this custom special is the number of times the bell is rung. Each temple rings its great bell exactly 108 times. This particular number is deeply meaningful in Buddhist tradition. It is said that human beings have 108 worldly desires or troubles, such as anger, greed, and jealousy, that cause us suffering.\n\nWith each slow ring of the bell, one of these 108 troubles is said to be driven away. By the time the final note sounds, usually just as the new year begins, all of them have symbolically been cleared from the heart. In this way, people can enter the new year with a calm and purified mind, free from the troubles of the old year.\n\nThe bells are rung slowly, so that the 108 rings stretch across the final hour of the year and into the first moments of the new one. Many people visit a temple to listen, or even to take a turn at ringing the great bell themselves.\n\nSo joya no kane is a peaceful and thoughtful farewell to the year. Its deep, slow notes invite everyone to let go of their troubles and begin again.",
-        summaryJa: "除夜の鐘について。十二月三十一日、年のまさに最後の数分が刻々と過ぎるころ、深く美しい音が日本中の冷たい夜気に漂う。至る所の仏教寺院から、大きな鐘がゆっくり厳かに鳴り始め、深い一音また一音と続く。この心を動かす大晦日の習慣を除夜の鐘という。「夜を見守る鐘」の意だ。この習慣を特別にするのは、鐘を鳴らす回数だ。各寺はその大鐘をちょうど百八回鳴らす。この特別な数は仏教の伝統で深い意味を持つ。人間には、怒り・貪欲・嫉妬など、苦しみを起こす百八の煩悩があると言われる。鐘がゆっくり鳴るごとに、この百八の煩悩の一つが追い払われると言われる。最後の音が鳴るころ、たいてい新年が始まるちょうどその時、そのすべてが象徴的に心から払われている。こうして人々は、古い年の煩悩から自由に、穏やかで清められた心で新年に入れる。鐘はゆっくり鳴らされ、百八の音が年の最後の一時間から新しい年の最初の瞬間まで渡る。多くの人が寺を訪ね、聞いたり、自ら大鐘を鳴らす番に加わったりする。除夜の鐘は、年への平和で思慮深い別れだ。その深くゆっくりした音は、皆に煩悩を手放し、やり直すよう誘う。",
-        quiz: [
-          { q: "How many times is each temple bell rung for joya no kane?", options: ["Exactly 108 times", "Only once", "A thousand times"], answer: 0 },
-          { q: "What does the number 108 represent in this tradition?", options: ["The 108 worldly desires or troubles that cause people suffering", "The number of temples in Japan", "The hours in a day"], answer: 0 },
-          { q: "What is each ring of the bell said to do?", options: ["Drive away one of the 108 troubles from the heart", "Add a new wish", "Wake up the whole town"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1205-5",
-        title: "Why Is the Sky Blue?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "On a clear, sunny day, we look up and see a vast dome of beautiful blue stretching overhead. It is such a familiar sight that few people ask why. Why is the sky blue, and not green, or purple, or simply the black of space? The answer is a lovely piece of science hidden in ordinary sunlight.\n\nThe first surprising fact is that sunlight, which looks white or colourless, is actually made up of all the colours of the rainbow mixed together. We can see this when sunlight passes through a glass prism or forms a rainbow, splitting into red, orange, yellow, green, blue, and violet.\n\nThese different colours of light behave in slightly different ways. As sunlight travels down through the air, it bumps into the countless tiny molecules of gas that make up our atmosphere. Here is the key: the blue part of the light gets scattered, or bounced around, by these tiny molecules far more than the other colours do.\n\nSo as you look up at the daytime sky, blue light is being scattered in every direction all across the sky, and much of it is bounced down towards your eyes. This scattered blue light, coming from all over, is what you see as the colour of the sky.\n\nThis same effect explains sunsets. When the sun is low, its light travels through much more air, scattering away the blue and leaving the reds and oranges we love.\n\nSo the sky is blue simply because tiny molecules in the air scatter blue light best of all.",
-        summaryJa: "なぜ空は青いのかについて。よく晴れた日に、見上げると、頭上に広がる美しい青の巨大な天蓋が見える。あまりに見慣れた光景なので、なぜかと尋ねる人はほとんどいない。なぜ空は青く、緑や紫や、ただ宇宙の黒ではないのか。答えは、普通の日光に隠れた素敵な科学の一片だ。最初の意外な事実は、白く無色に見える日光が、実は虹のすべての色が混ざってできていることだ。日光がガラスのプリズムを通ったり虹を作ったりして、赤・橙・黄・緑・青・紫に分かれるとき、これが見える。これらの異なる色の光は、わずかに異なる振る舞いをする。日光が空気を通って降りてくるとき、大気を作る無数の小さな気体の分子にぶつかる。ここが鍵だ。光の青い部分は、この小さな分子に、他の色よりずっと多く散らされる、つまり跳ね回される。だから昼の空を見上げると、青い光が空一面であらゆる方向に散らされ、その多くがあなたの目に向かって跳ね下ろされる。この至る所から来る散らされた青い光が、空の色として見えるものだ。同じ効果が夕焼けを説明する。太陽が低いと、その光はずっと多くの空気を通り、青を散らし去り、私たちの好きな赤や橙を残す。空が青いのは、ただ空気中の小さな分子が青い光を最もよく散らすからだ。",
-        quiz: [
-          { q: "What is sunlight actually made of?", options: ["All the colours of the rainbow mixed together", "Only blue light", "Nothing but white paint"], answer: 0 },
-          { q: "Why does the sky look blue?", options: ["Tiny molecules in the air scatter blue light much more than other colours", "The sky is painted blue", "Space itself is blue"], answer: 0 },
-          { q: "Why do sunsets look red and orange?", options: ["The low sun's light travels through more air, scattering away the blue", "The sun changes colour at night", "Red light disappears at sunset"], answer: 0 }
         ]
       }
     ]
