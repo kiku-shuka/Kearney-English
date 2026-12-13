@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-13",
+    passages: [
+      {
+        id: "d1213-1",
+        title: "What Is a Meeting For?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "In almost every workplace, people spend part of their time in meetings, sitting together in a room or joining a call to talk about their work. Some people love meetings, while others find them a waste of time. But used well, a meeting is a powerful and important tool. So what is a meeting actually for?\n\nA meeting has a few main purposes. The first is to share information. Rather than sending many separate messages, a team can gather so that everyone hears the same news at the same time and can ask questions right away.\n\nThe second purpose is to make decisions together. When a choice affects several people, it is often best to discuss it as a group. By talking it through, the team can share ideas, weigh the options, and agree on the best way forward.\n\nThe third purpose is to solve problems. When something has gone wrong, bringing the right people together allows them to combine their knowledge and find a solution faster than any one person could alone.\n\nHowever, meetings are only useful if they are run well. A good meeting has a clear purpose, includes only the people who are needed, and does not last longer than necessary. A meeting with no clear goal can waste everyone's valuable time.\n\nThe best meetings end with everyone knowing what was decided and what they must do next.\n\nSo a meeting is a tool for sharing, deciding, and solving things together. When it has a clear purpose and is kept focused, it helps a team work as one.",
+        summaryJa: "会議は何のためにあるのかについて。ほぼどの職場でも、人は時間の一部を会議で過ごす。部屋に一緒に座ったり通話に加わったりして、仕事について話す。会議を愛する人もいれば、時間の無駄と思う人もいる。だがうまく使えば、会議は強力で重要な道具だ。では会議は実際何のためにあるのか。会議にはいくつかの主な目的がある。第一は情報の共有だ。多くの別々のメッセージを送る代わりに、チームが集まって、皆が同じ知らせを同時に聞き、すぐに質問できる。第二の目的は共に決定することだ。選択が数人に影響するとき、集団として論じるのが最善であることが多い。話し合うことで、チームは考えを分かち合い、選択肢を比べ、最善の進め方に合意できる。第三の目的は問題解決だ。何かがうまくいかなかったとき、適切な人を集めれば、知識を合わせ、一人よりも速く解決を見つけられる。だが会議は、うまく運営されてこそ役立つ。良い会議は目的が明確で、必要な人だけを含み、必要以上に長引かない。明確な目標のない会議は、皆の貴重な時間を無駄にしうる。最良の会議は、何が決まり、次に何をすべきかを皆が分かって終わる。会議は、共に共有し、決定し、解決する道具だ。明確な目的があり焦点が保たれると、チームが一つになって働く助けになる。",
+        quiz: [
+          { q: "What is one main purpose of a meeting?", options: ["To share information so everyone hears the same news at once", "To avoid doing any work", "To keep information secret"], answer: 0 },
+          { q: "Why is it often best to make certain decisions in a group?", options: ["The team can share ideas, weigh options, and agree on the best way forward", "One person should decide everything alone", "Decisions do not matter"], answer: 0 },
+          { q: "What does a good meeting have?", options: ["A clear purpose, only the needed people, and no wasted time", "No purpose and many extra people", "No ending at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1213-2",
+        title: "Why Do We Put Telescopes in Space?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "For hundreds of years, people have used telescopes on the ground to study the stars. But some of the most amazing pictures of distant galaxies come from a very different kind of telescope: one that floats high above the Earth, out in space. Building and launching a telescope into space is enormously difficult and expensive. So why do scientists go to all this trouble, instead of simply using telescopes on the ground?\n\nThe answer is our atmosphere, the blanket of air around our planet. While this air is essential for us to breathe, it is a serious problem for astronomers. As light from distant stars passes through the moving air, it gets bent and blurred. This is the same effect that makes stars appear to twinkle. Twinkling is pretty to look at, but it makes it very hard to see faint, distant objects clearly.\n\nA telescope in space is above all of this air. With no atmosphere to blur the view, it can see the universe with incredible sharpness and detail, capturing images that no telescope on the ground could ever match.\n\nThere is another benefit. Our atmosphere also blocks certain kinds of light, such as some of the light given off by very distant or very hot objects. A space telescope can detect this hidden light, revealing things that are completely invisible from the ground.\n\nSo we put telescopes in space to rise above the blurring, blocking air. From that clear, dark vantage point, they give us our sharpest and deepest views of the vast universe around us.",
+        summaryJa: "なぜ望遠鏡を宇宙に置くのかについて。何百年もの間、人々は地上の望遠鏡で星を研究してきた。だが遠い銀河の最も驚くべき写真のいくつかは、まったく異なる種類の望遠鏡から来る。地球のはるか上、宇宙に浮かぶものだ。望遠鏡を造り宇宙へ打ち上げるのは、途方もなく難しく費用がかかる。ではなぜ科学者は、単に地上の望遠鏡を使う代わりに、これほどの苦労をするのか。答えは私たちの大気、惑星を包む空気の毛布だ。この空気は私たちが呼吸するのに不可欠だが、天文学者には深刻な問題だ。遠い星からの光が動く空気を通ると、曲げられ、ぼやける。これは星が瞬いて見えるのと同じ効果だ。瞬きは見るには美しいが、かすかで遠い天体をはっきり見るのを非常に難しくする。宇宙の望遠鏡は、このすべての空気の上にある。視界をぼやかす大気がないので、信じがたい鋭さと詳細で宇宙を見られ、地上のどの望遠鏡も決して及ばない画像を捉える。もう一つの利点がある。私たちの大気は、ある種の光、例えば非常に遠い、または非常に熱い天体が放つ光の一部も遮る。宇宙望遠鏡はこの隠れた光を捉え、地上からまったく見えないものを明らかにできる。望遠鏡を宇宙に置くのは、ぼやかし遮る空気の上に出るためだ。その澄んだ暗い見晴らしから、周りの広大な宇宙の最も鋭く深い眺めを与えてくれる。",
+        quiz: [
+          { q: "Why is Earth's atmosphere a problem for telescopes?", options: ["Moving air bends and blurs the light from distant stars", "It makes stars too bright to see", "It has no effect at all"], answer: 0 },
+          { q: "What makes stars appear to twinkle?", options: ["Their light passing through the moving air", "The stars turning on and off", "Clouds covering them"], answer: 0 },
+          { q: "What is one benefit of a telescope being above the atmosphere?", options: ["It can see the universe with incredible sharpness and detect hidden light", "It is cheaper and easier to build", "It can breathe the air better"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1213-3",
+        title: "How Do People Around the World Celebrate the New Year?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "As one year ends and another begins, something wonderful happens across the whole planet. All around the world, in almost every country, people pause to mark the arrival of the new year. Yet while the moment is shared, the ways people celebrate it are wonderfully different from place to place.\n\nIn many Western countries, the new year is welcomed at midnight with noise and light. Huge crowds gather to count down the final seconds, and when the clock strikes twelve, the sky fills with bright fireworks, and people cheer, hug, and wish one another a happy new year.\n\nIn Japan, the mood is often quieter and more thoughtful. Families gather, special foods are eaten, and at midnight, temple bells ring slowly to clear away the troubles of the old year. Many people then visit a shrine to pray for good fortune.\n\nIn Spain and some other countries, there is a charming custom of eating twelve grapes, one at each stroke of midnight, for good luck in the twelve months ahead. In other places, people make loud noises to drive away bad spirits, or wear special colours believed to bring luck.\n\nDespite these many differences, something deep is shared. Almost everywhere, the new year is a time to say goodbye to the past, to gather with loved ones, and to hope for better things to come.\n\nSo the new year shows us both our wonderful variety and our common humanity. The customs differ from country to country, but the hope for a happy fresh start unites people everywhere.",
+        summaryJa: "世界の人々はどう新年を祝うのかについて。一つの年が終わり別の年が始まるとき、惑星全体で素晴らしいことが起こる。世界中、ほぼすべての国で、人々は立ち止まって新年の到来を記す。だがその瞬間は共有されても、祝い方は場所ごとに見事に異なる。多くの西洋の国では、新年は真夜中に音と光で迎えられる。巨大な人出が最後の数秒を数え、時計が十二時を打つと、空は明るい花火で満ち、人々は歓声を上げ、抱き合い、互いに新年を祝う。日本では、雰囲気はしばしばより静かで思慮深い。家族が集まり、特別な食べ物が食べられ、真夜中には寺の鐘がゆっくり鳴って古い年の煩悩を払う。多くの人はそれから神社を訪ね幸運を祈る。スペインや他のいくつかの国では、十二の葡萄を、真夜中の鐘の一打ごとに一粒食べ、来る十二か月の幸運を願う魅力的な習慣がある。他の場所では、人々は悪霊を追い払うため大きな音を立てたり、幸運をもたらすとされる特別な色を身につけたりする。この多くの違いにもかかわらず、深い何かが共有される。ほぼどこでも、新年は過去に別れを告げ、愛する人と集まり、来るより良いことを願う時だ。新年は、私たちの素晴らしい多様性と共通の人間性の両方を示す。習慣は国ごとに異なるが、幸せな新たな始まりへの希望は、どこの人々も結びつける。",
+        quiz: [
+          { q: "How is the new year often welcomed in many Western countries?", options: ["At midnight with a countdown, fireworks, and cheering", "By staying completely silent all day", "By sleeping through it"], answer: 0 },
+          { q: "What is the Spanish custom mentioned for good luck?", options: ["Eating twelve grapes, one at each stroke of midnight", "Eating twelve cakes at noon", "Planting twelve trees"], answer: 0 },
+          { q: "What deep thing is shared across all these different celebrations?", options: ["Saying goodbye to the past and hoping for better things to come", "Using exactly the same customs everywhere", "Refusing to celebrate at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1213-4",
+        title: "Daruma: The Doll of Perseverance",
+        level: "★★☆",
+        genre: "日本",
+        text: "In homes and shops across Japan, especially around the new year, you will often see a curious and charming object: a round, hollow doll, usually painted bright red, with a serious face, a fine moustache, and two large circles where its eyes should be. Strangely, these eye-circles are often left completely blank and white. This is a daruma, one of Japan's most beloved good-luck symbols.\n\nThe daruma is far more than a decoration. It is connected to the idea of working hard to achieve a goal. When a person has an important wish or goal, they buy a daruma and, with a brush, paint in just one of its two blank eyes. This single eye is a promise to themselves, a reminder of the goal they are working towards.\n\nThen the daruma is placed somewhere it can be seen every day. Each time the person looks at its one staring eye, they are reminded of their aim and encouraged to keep trying. Finally, when the goal is at last achieved, there is a happy reward: the person paints in the second eye, completing the daruma's face.\n\nThe daruma also carries a famous message about never giving up. Because it is round and weighted at the bottom, if you push it over, it always rolls back upright. This represents a well-known saying: \"fall down seven times, stand up eight.\"\n\nSo the daruma is a doll of determination. It watches over our goals with its single eye, quietly reminding us to keep going until our wish comes true.",
+        summaryJa: "だるま、不屈の人形について。日本中の家や店で、とりわけ新年のころ、不思議で魅力的な品をよく見る。丸くて中空の人形で、たいてい明るい赤に塗られ、真剣な顔、立派な口ひげ、そして目があるべき場所に二つの大きな円がある。奇妙なことに、この目の円はしばしばまったく白紙のまま残される。これがだるまで、日本で最も愛される幸運の象徴の一つだ。だるまは飾り以上のものだ。目標を達成するため懸命に働くという考えに結びつく。重要な願いや目標があるとき、人はだるまを買い、筆でその二つの白紙の目の片方だけを描き入れる。この片目は自分への約束、取り組む目標の思い出させだ。それからだるまは毎日見える所に置かれる。その見つめる片目を見るたび、人は目的を思い出し、努力を続けるよう励まされる。最後に、目標がついに達成されると、幸せな報酬がある。人は二つ目の目を描き入れ、だるまの顔を完成させる。だるまは決して諦めないという有名な教えも帯びる。丸く底が重いので、倒しても必ず起き上がる。これは「七転び八起き」という有名なことわざを表す。だるまは決意の人形だ。片目で私たちの目標を見守り、願いがかなうまで続けるよう静かに思い出させる。",
+        quiz: [
+          { q: "What does a person do when they first get a daruma with a goal?", options: ["Paint in just one of its two blank eyes as a promise to themselves", "Paint in both eyes at once", "Throw it away"], answer: 0 },
+          { q: "When is the second eye painted in?", options: ["When the goal is finally achieved", "On the first day of every month", "Never"], answer: 0 },
+          { q: "What saying does the daruma represent, since it always rolls back upright?", options: ["\"Fall down seven times, stand up eight\"", "\"Look before you leap\"", "\"Better late than never\""], answer: 0 }
+        ]
+      },
+      {
+        id: "d1213-5",
+        title: "How Does Our Sense of Taste Work?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Biting into a sweet, juicy peach or a slice of sour lemon creates an instant, powerful sensation on your tongue. This is your sense of taste at work, one of the ways your body explores the world and, importantly, checks the food you eat. But how does your tongue actually tell the difference between sweet, salty, and sour?\n\nThe secret lies in thousands of tiny structures on your tongue called taste buds. Although they are too small to see easily, your tongue is covered with them. Each taste bud contains special cells that can detect the chemicals in your food once it is mixed with your saliva.\n\nFor a long time, people believed there were four basic tastes: sweet, salty, sour, and bitter. Today, scientists recognise a fifth basic taste as well, called umami, which is a savoury, meaty taste found in foods like cheese and soup. When you eat, your taste buds detect which of these basic tastes are present and send signals to your brain, which combines them into the flavour you experience.\n\nHere is a surprising fact: much of what we call taste is actually smell. Your sense of taste and your sense of smell work closely together. This is why, when you have a bad cold and your nose is blocked, food can suddenly seem to have very little flavour.\n\nSo your sense of taste works through tiny taste buds that detect the basic tastes and report to the brain. Together with smell, it turns every meal into a rich experience.",
+        summaryJa: "味覚はどう働くのかについて。甘く汁気の多い桃や、酸っぱいレモンの一切れをかじると、舌に即座の強い感覚が生まれる。これが働いている味覚で、体が世界を探り、そして重要なことに、食べる食べ物を確かめる方法の一つだ。だが舌は実際どうやって、甘い・塩辛い・酸っぱいの違いを分かるのか。秘密は、舌にある味蕾と呼ばれる何千もの小さな構造にある。簡単には見えないほど小さいが、舌はそれで覆われている。各味蕾には、食べ物が唾液と混ざると、その中の化学物質を感知できる特別な細胞がある。長い間、人々は四つの基本の味があると信じていた。甘味・塩味・酸味・苦味だ。今日、科学者は五つ目の基本の味も認め、うま味と呼ばれる。チーズやスープのような食べ物にある、風味豊かでこくのある味だ。食べるとき、味蕾はこの基本の味のどれがあるか感知し、脳に信号を送り、脳がそれらを、あなたが感じる風味に組み合わせる。意外な事実がある。私たちが味と呼ぶものの多くは、実は匂いだ。味覚と嗅覚は密に協力して働く。だからひどい風邪で鼻が詰まると、食べ物が急にほとんど風味がないように思えることがある。味覚は、基本の味を感知し脳に報告する小さな味蕾を通じて働く。嗅覚とともに、あらゆる食事を豊かな経験に変える。",
+        quiz: [
+          { q: "What are the tiny structures on the tongue that detect taste called?", options: ["Taste buds", "Blood vessels", "Muscles"], answer: 0 },
+          { q: "What is the fifth basic taste that scientists now recognise?", options: ["Umami, a savoury taste found in foods like cheese and soup", "A spicy taste", "A cold taste"], answer: 0 },
+          { q: "Why does food seem to have little flavour when you have a blocked nose?", options: ["Taste and smell work closely together, and smell is blocked", "The tongue stops working in winter", "Food loses all its chemicals"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-12",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is a space probe?", options: ["An uncrewed spacecraft carrying cameras, sensors, and instruments instead of people", "A rocket full of astronauts", "A telescope on the ground"], answer: 0 },
           { q: "What is remarkable about a few of these probes?", options: ["They have traveled so far they are now in the space between the stars", "They never leave the Earth", "They can carry people to the Sun"], answer: 0 },
           { q: "Why can a signal from the most distant probes take many hours to reach us?", options: ["The distance is so vast, even at the speed of light", "The signals travel very slowly, like a car", "The probes forget to send them"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-06",
-    passages: [
-      {
-        id: "d1206-1",
-        title: "What Is Customer Service?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Imagine you buy a new pair of headphones, but when you get home, one side does not work. You contact the shop, and a friendly worker quickly apologises, sends you a new pair, and makes the whole problem disappear. The help you received is what we call customer service, and it is one of the most important parts of any successful business.\n\nCustomer service means all the help and support a company gives to its customers. This includes answering questions before a purchase, helping people choose the right product, and solving any problems that appear afterwards. It is the human face of a business, the part that customers actually talk to.\n\nWhy does it matter so much? The answer is simple: happy customers come back. A business can sell a wonderful product, but if its service is rude or unhelpful, customers will feel unwanted and may never return. On the other hand, a company that treats people with patience and kindness builds trust and loyalty. Customers who are treated well often tell their friends, which brings even more business.\n\nGood customer service usually shares a few qualities. The staff listen carefully, speak politely, and genuinely try to help. They treat a complaint not as an annoyance, but as a chance to make things right.\n\nIn a world where many companies sell similar products, excellent service can be what makes one business stand out from the rest.\n\nSo customer service is really about looking after people. By helping customers kindly and well, a company earns something priceless: their trust.",
-        summaryJa: "顧客サービス（カスタマーサービス）とは何かについて。新しいヘッドホンを買ったが、家に着くと片側が鳴らないと想像しよう。店に連絡すると、親切な店員がすぐ謝り、新しいものを送り、問題をすっかり消してくれる。あなたが受けたこの助けを顧客サービスといい、成功するどんな商いにも最も重要な部分の一つだ。顧客サービスとは、会社が客に与えるあらゆる助けと支援を意味する。購入前の質問に答えること、適切な商品を選ぶのを手伝うこと、後から現れる問題を解決することを含む。商いの人間的な顔、客が実際に話す相手だ。なぜそれほど大切なのか。答えは単純だ。満足した客は戻ってくる。会社は素晴らしい商品を売れても、サービスが無礼で役立たずなら、客は歓迎されないと感じ、二度と戻らないかもしれない。一方、人を辛抱強く親切に扱う会社は信頼と愛着を築く。よく扱われた客はよく友人に話し、それがさらに多くの商いをもたらす。よい顧客サービスはたいてい幾つかの資質を共有する。店員は注意深く聞き、礼儀正しく話し、心から助けようとする。苦情を迷惑でなく、正す機会として扱う。多くの会社が似た商品を売る世界で、優れたサービスは一つの商いを他から際立たせるものになりうる。顧客サービスは実は人を大切にすることだ。客に親切によく接することで、会社は値のつけられないもの、その信頼を得る。",
-        quiz: [
-          { q: "What does customer service mean?", options: ["All the help and support a company gives to its customers", "The price of a product", "A kind of factory"], answer: 0 },
-          { q: "Why does good customer service matter so much?", options: ["Happy customers come back and tell their friends", "It makes products heavier", "It has no effect on business"], answer: 0 },
-          { q: "How does good service treat a complaint?", options: ["As a chance to make things right, not as an annoyance", "As a reason to ignore the customer", "As a joke"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1206-2",
-        title: "How Does a Battery Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "From the remote control for your television to the phone in your pocket, countless devices run on batteries. A battery is a small, portable store of energy that we can carry anywhere and use whenever we need it. But what is actually happening inside that little case to make our devices come alive?\n\nThe secret of a battery is that it stores energy in the form of chemicals. Inside every battery are special materials, and these materials are able to react with one another in a way that produces electricity. However, the battery is cleverly designed so that this reaction cannot happen on its own while the battery just sits there. The chemicals are kept apart, waiting.\n\nThe reaction can only take place when the two ends of the battery are connected by a path, for example when you put the battery into a torch and switch it on. At that moment, the chemical reaction begins, and it pushes tiny particles called electrons to flow out of one end of the battery, through your device, and back into the other end. This flowing stream of electrons is the electric current that powers the device.\n\nAs the battery works, its special chemicals are slowly used up. Once they are gone, the reaction stops, and we say the battery is flat or dead. Some batteries can be recharged, which uses electricity to reverse the reaction and refill the store of energy.\n\nSo a battery is really a small chemical factory, quietly turning stored chemicals into the electricity that powers our modern lives.",
-        summaryJa: "電池はどう働くのかについて。テレビのリモコンからポケットの電話まで、数えきれぬ装置が電池で動く。電池は、どこへでも持ち運び、必要なときいつでも使える、小さく持ち運べるエネルギーの蓄えだ。だが装置を目覚めさせるため、その小さな容器の中では実際何が起きているのか。電池の秘密は、エネルギーを化学物質の形で蓄えることだ。どの電池の中にも特別な材料があり、これらの材料は、電気を生む仕方で互いに反応できる。だが電池は巧妙に設計され、ただ置いてある間はこの反応がひとりでに起こらないようになっている。化学物質は離して保たれ、待っている。反応は、電池の両端が道でつながれたときにのみ起こりうる。例えば電池を懐中電灯に入れて点けたときだ。その瞬間、化学反応が始まり、電子と呼ばれる小さな粒を電池の一端から押し出し、装置を通って他端へ戻るよう流す。この流れる電子の流れが、装置を動かす電流だ。電池が働くにつれ、その特別な化学物質はゆっくり使い尽くされる。なくなると反応は止まり、電池が切れた・あがったという。充電できる電池もあり、電気を使って反応を逆にし、エネルギーの蓄えを満たし直す。電池は実は小さな化学工場で、蓄えた化学物質を、現代の暮らしを動かす電気に静かに変えている。",
-        quiz: [
-          { q: "In what form does a battery store energy?", options: ["In the form of chemicals", "As light", "As sound"], answer: 0 },
-          { q: "When can the chemical reaction in a battery take place?", options: ["When the two ends are connected by a path, such as in a switched-on device", "Only when the battery is in its box", "Never"], answer: 0 },
-          { q: "What does it mean when a battery is 'flat' or 'dead'?", options: ["Its special chemicals have been used up and the reaction stops", "It has become very cold", "It has changed colour"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1206-3",
-        title: "What Are the Olympic Games?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Every few years, something remarkable happens. For a few weeks, the attention of almost the entire world turns to a single city, where thousands of athletes from nearly every country on Earth gather to compete. This is the Olympic Games, one of the largest and most famous events in the world, and far more than just a sporting competition.\n\nThe Olympic Games have very old roots, going back thousands of years to ancient Greece. The modern Games, which began in the late nineteenth century, were created with a beautiful idea in mind: to bring the nations of the world together in friendly, peaceful competition. Today, the Games are held every four years, with separate Summer and Winter versions, and a different city hosts them each time.\n\nAt the Games, athletes compete in a huge range of sports, from running and swimming to skiing and gymnastics. Winning a gold medal is the dream of a lifetime for many. But the Olympics are about more than winning. One of their central ideas is that taking part, trying your best, and respecting your rivals matter just as much as victory.\n\nPerhaps most importantly, the Games are a rare moment when people from countries that may disagree about many things can come together peacefully. Crowds cheer for athletes from all over the world, celebrating human effort and talent.\n\nSo the Olympic Games are much more than sport. They are a global celebration of friendship, fairness, and the idea that the whole world can gather together in peace.",
-        summaryJa: "オリンピックとは何かについて。数年ごとに、驚くべきことが起こる。数週間、ほぼ世界全体の注目が一つの都市に向き、そこに地球上のほぼすべての国から何千もの選手が競うために集まる。これがオリンピックで、世界で最も大きく有名な行事の一つであり、単なるスポーツの競技をはるかに超える。オリンピックはとても古い根を持ち、何千年も前の古代ギリシャにさかのぼる。十九世紀末に始まった近代のオリンピックは、美しい考えを念頭に作られた。世界の国々を友好的で平和な競争の中に集めることだ。今日、オリンピックは四年ごとに開かれ、夏と冬の別々の版があり、毎回異なる都市が主催する。オリンピックでは、選手が走ることや泳ぐことからスキーや体操まで、幅広い種目で競う。金メダルを取ることは多くの人にとって一生の夢だ。だがオリンピックは勝つこと以上のものだ。その中心の考えの一つは、参加すること、全力を尽くすこと、競争相手を敬うことが、勝利と同じくらい大切だということだ。おそらく最も重要なのは、オリンピックが、多くのことで対立するかもしれない国々の人が平和に集える稀な時だということだ。観衆は世界中の選手に声援を送り、人間の努力と才能を称える。オリンピックはスポーツ以上だ。友情・公平、そして世界全体が平和に集えるという考えの、世界的な祝典だ。",
-        quiz: [
-          { q: "What beautiful idea were the modern Olympic Games created with?", options: ["To bring the nations of the world together in friendly, peaceful competition", "To decide which country is strongest in war", "To sell sports equipment"], answer: 0 },
-          { q: "Besides winning, what is a central idea of the Olympics?", options: ["Taking part, trying your best, and respecting your rivals", "Only gold medals matter", "Beating rivals by any means"], answer: 0 },
-          { q: "Why are the Games described as special for the world?", options: ["People from countries that may disagree can come together peacefully", "Only one country is allowed to take part", "They happen every single day"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1206-4",
-        title: "Hatsumode: The First Shrine Visit of the New Year",
-        level: "★★☆",
-        genre: "日本",
-        text: "In the first few days of January, something wonderful happens all across Japan. Millions upon millions of people, dressed warmly against the winter cold, make their way to shrines and temples. They go to take part in a cherished tradition called hatsumode, the first shrine or temple visit of the new year.\n\nThe purpose of hatsumode is to start the year in the right spirit. People go to give thanks for the year that has passed and to pray for good things in the year ahead, such as health, happiness, success in study or work, and safety for their families. It is a peaceful and hopeful way to begin a brand-new year.\n\nThe atmosphere is special. Famous shrines and temples become wonderfully crowded, especially in the first three days of January. The air is often filled with the smell of food from the many stalls that appear, selling warm snacks and sweet drinks to the happy crowds.\n\nWhile they are there, many people take part in small customs. They may make an offering, ring a bell, and bow to pray. Some buy a paper fortune, called omikuji, to see what luck the new year might bring. Others buy a lucky charm to keep them safe through the year.\n\nAlthough it comes from religious tradition, for most people today hatsumode is simply a warm and happy custom shared with family and friends.\n\nSo hatsumode is a gentle, hopeful beginning. It is the Japanese way of stepping into the new year with gratitude and a wish for happiness.",
-        summaryJa: "初詣、新年最初の神社参りについて。一月の最初の数日、日本中で素晴らしいことが起こる。冬の寒さに備えて暖かく装った何百万もの人が、神社や寺へ向かう。初詣という大切にされた伝統、新年最初の神社・寺参りに加わるためだ。初詣の目的は、正しい心持ちで年を始めることだ。人々は過ぎた年に感謝し、来る年の良いこと、健康・幸せ・学業や仕事の成功・家族の安全などを祈りに行く。真新しい年を始める、平和で希望に満ちた方法だ。雰囲気は特別だ。有名な神社や寺は、特に一月の最初の三日間、素晴らしく混み合う。空気はしばしば、現れる多くの屋台の食べ物の匂いに満ちる。幸せな人出に温かい軽食や甘い飲み物を売る。そこにいる間、多くの人が小さな習慣に加わる。賽銭を供え、鈴を鳴らし、頭を下げて祈るかもしれない。おみくじという紙の運勢を買い、新年がどんな運をもたらすか見る人もいる。一年を安全に過ごすお守りを買う人もいる。宗教の伝統から来るものだが、今日の多くの人にとって初詣は、家族や友人と分かち合う、ただ温かく幸せな習慣だ。初詣は、やさしく希望に満ちた始まりだ。感謝と幸せへの願いとともに新年へ踏み出す、日本の流儀だ。",
-        quiz: [
-          { q: "What is hatsumode?", options: ["The first shrine or temple visit of the new year", "A summer swimming festival", "A kind of New Year cake"], answer: 0 },
-          { q: "What do people pray for during hatsumode?", options: ["Good things such as health, happiness, success, and family safety", "Bad weather", "More homework"], answer: 0 },
-          { q: "What is 'omikuji' that some people buy?", options: ["A paper fortune that tells what luck the new year might bring", "A warm winter coat", "A type of train ticket"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1206-5",
-        title: "How Do Plants Make Their Own Food?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Every living thing needs food to grow and stay alive. Animals, including humans, must eat other things, such as plants or meat, to get the energy they need. But plants are different. A tree or a flower cannot walk to a shop or hunt for a meal. So how do plants get their food? The amazing answer is that plants make their own food, using nothing more than sunlight, air, and water.\n\nThis remarkable process is called photosynthesis. To make food, a plant needs three simple ingredients. First, it needs sunlight, which it catches with its leaves. Second, it needs water, which it drinks up from the soil through its roots. Third, it needs a gas from the air called carbon dioxide, which it takes in through tiny holes in its leaves.\n\nInside the leaves, something clever happens. Using the energy of sunlight, the plant combines the water and the carbon dioxide to create a kind of sugar. This sugar is the plant's food, giving it the energy to grow tall, make flowers, and produce fruit.\n\nThere is a wonderful bonus to this process. As the plant makes its food, it releases a gas it does not need: oxygen. This is the very same oxygen that humans and animals must breathe to live.\n\nSo plants are like silent green factories, running on sunshine. By making their own food, they not only feed themselves but also fill the air with the oxygen that makes life on Earth possible.",
-        summaryJa: "植物はどうやって自分の食べ物を作るのかについて。生きるものはみな、育ち生き続けるために食べ物が要る。人を含む動物は、必要なエネルギーを得るため、植物や肉など他のものを食べねばならない。だが植物は違う。木や花は店へ歩いたり食事を狩ったりできない。では植物はどう食べ物を得るのか。驚くべき答えは、植物は日光・空気・水だけを使って、自分の食べ物を作るということだ。この驚くべき過程を光合成という。食べ物を作るのに、植物は三つの単純な材料が要る。第一に日光で、葉で捉える。第二に水で、根から土を通して吸い上げる。第三に空気中の二酸化炭素という気体で、葉の小さな穴から取り込む。葉の中で、巧妙なことが起こる。日光のエネルギーを使い、植物は水と二酸化炭素を結びつけて一種の糖を作る。この糖が植物の食べ物で、高く育ち、花を咲かせ、実をつけるエネルギーを与える。この過程には素晴らしいおまけがある。植物は食べ物を作るとき、要らない気体、酸素を放つ。これはまさに、人や動物が生きるために吸わねばならない酸素だ。植物は、日光で動く静かな緑の工場のようだ。自分の食べ物を作ることで、自らを養うだけでなく、地球の生命を可能にする酸素で空気を満たす。",
-        quiz: [
-          { q: "What three ingredients does a plant need to make its food?", options: ["Sunlight, water, and carbon dioxide from the air", "Meat, salt, and sugar", "Sand, plastic, and metal"], answer: 0 },
-          { q: "What is the process of a plant making its own food called?", options: ["Photosynthesis", "Digestion", "Evaporation"], answer: 0 },
-          { q: "What useful gas does a plant release as it makes food?", options: ["Oxygen, which humans and animals breathe", "Smoke", "Carbon dioxide only"], answer: 0 }
         ]
       }
     ]
