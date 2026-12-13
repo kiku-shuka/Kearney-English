@@ -271,7 +271,19 @@ KE_DATA.extraSentences = [
   { id: "w2649-s09", ja: "期限に間に合いそうにありません。", en: "I'm afraid we won't make the deadline.", note: "make the deadline = 期限に間に合う" },
   { id: "w2649-s10", ja: "代替案を用意しています。", en: "We have a backup plan ready.", note: "backup plan = 代替案・予備の計画" },
   { id: "w2649-s11", ja: "今年も大変お世話になりました。", en: "Thank you for all your help this year.", note: "年末の定番の挨拶" },
-  { id: "w2649-s12", ja: "来年もよろしくお願いいたします。", en: "I look forward to working with you again next year.", note: "look forward to ...ing = 〜を楽しみにする" }
+  { id: "w2649-s12", ja: "来年もよろしくお願いいたします。", en: "I look forward to working with you again next year.", note: "look forward to ...ing = 〜を楽しみにする" },
+  { id: "w2650-s01", ja: "ご提案ありがとうございます。", en: "Thank you for your proposal.", note: "proposal = 提案" },
+  { id: "w2650-s02", ja: "少し確認させてください。", en: "Let me double-check that.", note: "double-check = よく確認する" },
+  { id: "w2650-s03", ja: "結論を急ぎすぎないようにしましょう。", en: "Let's not rush to a conclusion.", note: "rush to = 急いで〜する" },
+  { id: "w2650-s04", ja: "この点について補足があります。", en: "I have something to add on this point.", note: "add = 補足する・付け加える" },
+  { id: "w2650-s05", ja: "予算内に収める必要があります。", en: "We need to stay within budget.", note: "stay within budget = 予算内に収める" },
+  { id: "w2650-s06", ja: "認識に相違があるようです。", en: "It seems we're not on the same page.", note: "on the same page = 認識が一致している" },
+  { id: "w2650-s07", ja: "折り返しご連絡します。", en: "I'll call you back shortly.", note: "call back = 折り返し電話する" },
+  { id: "w2650-s08", ja: "まず優先順位を決めましょう。", en: "Let's set our priorities first.", note: "set priorities = 優先順位を決める" },
+  { id: "w2650-s09", ja: "その条件は受け入れかねます。", en: "I'm afraid we can't accept those terms.", note: "terms = 条件" },
+  { id: "w2650-s10", ja: "引き続きよろしくお願いいたします。", en: "Thank you for your continued support.", note: "continued support = 引き続きのご支援" },
+  { id: "w2650-s11", ja: "なるべく早くお返事します。", en: "I'll reply as soon as I can.", note: "as soon as I can = できるだけ早く" },
+  { id: "w2650-s12", ja: "この件は私が責任を持ちます。", en: "I'll take responsibility for this.", note: "take responsibility for = 〜の責任を持つ" }
 ];
 
 /* 型・表現の追加（phrases.js の items と同スキーマ: {id, en, ja, tip}） */
@@ -363,7 +375,15 @@ KE_DATA.extraPhrases = [
   { id: "w2648-p05", en: "Let's break it down step by step.", ja: "一歩ずつ分解して考えましょう。", tip: "break down = 細かく分ける" },
   { id: "w2648-p06", en: "I'd appreciate your feedback.", ja: "ご意見をいただけると助かります。", tip: "feedback = 意見・感想" },
   { id: "w2648-p07", en: "Let's wrap up for today.", ja: "今日はこの辺りで締めましょう。", tip: "wrap up = 締めくくる" },
-  { id: "w2648-p08", en: "I'll get back to you on that.", ja: "その件は改めてご連絡します。", tip: "get back to you = 追って返答する" }
+  { id: "w2648-p08", en: "I'll get back to you on that.", ja: "その件は改めてご連絡します。", tip: "get back to you = 追って返答する" },
+  { id: "w2650-p01", en: "Let me make sure I've got this right.", ja: "認識が正しいか確認させてください。", tip: "確認を丁寧に切り出す型" },
+  { id: "w2650-p02", en: "Can we circle back to that later?", ja: "その件には後で戻ってもいいですか。", tip: "circle back = 後で改めて取り上げる" },
+  { id: "w2650-p03", en: "I see where you're coming from.", ja: "おっしゃることは分かります。", tip: "相手の立場に理解を示す定番" },
+  { id: "w2650-p04", en: "Let's touch base next week.", ja: "来週、状況を共有し合いましょう。", tip: "touch base = 近況を確認し合う" },
+  { id: "w2650-p05", en: "That's a fair point.", ja: "それはもっともな指摘です。", tip: "相手の意見を認める一言" },
+  { id: "w2650-p06", en: "Let me loop in my manager.", ja: "上司にも共有しておきます。", tip: "loop in = 関係者を話に加える" },
+  { id: "w2650-p07", en: "We're on the same page, then.", ja: "では、認識は一致していますね。", tip: "on the same page = 認識が一致している" },
+  { id: "w2650-p08", en: "Let's call it a day.", ja: "今日はこれで終わりにしましょう。", tip: "call it a day = 仕事を切り上げる" }
 ];
 
 /* シャドーイングの追加スクリプト（shadowing.js と同スキーマ） */
@@ -763,6 +783,24 @@ KE_DATA.extraShadowing = [
       { s: "A", en: "Perfect. Thank you again, and have a wonderful New Year.", ja: "完璧です。改めてありがとうございます。良いお年をお迎えください。" },
       { s: "B", en: "You too. I look forward to talking in the new year.", ja: "そちらも。新年にお話しできるのを楽しみにしています。" }
     ]
+  },
+  {
+    id: "w2650-sh1",
+    title: "新しい取引先との初顔合わせ",
+    level: "★★☆",
+    description: "初めて会う取引先と名刺を交換し、軽い挨拶から打ち合わせの本題へ入る場面。",
+    lines: [
+      { s: "A", en: "Good morning. You must be Mr. Sato. I'm Emma Clark.", ja: "おはようございます。佐藤さんですね。エマ・クラークです。" },
+      { s: "B", en: "Nice to meet you, Ms. Clark. Thank you for coming all this way.", ja: "はじめまして、クラークさん。わざわざお越しいただきありがとうございます。" },
+      { s: "A", en: "It's my pleasure. Here is my business card.", ja: "こちらこそ。こちらが私の名刺です。" },
+      { s: "B", en: "Thank you. And here is mine.", ja: "ありがとうございます。そしてこちらが私のです。" },
+      { s: "A", en: "Not at all. Your office was very easy to find.", ja: "いえいえ。御社のオフィスはとても分かりやすかったです。" },
+      { s: "B", en: "I'm glad to hear it. Shall we get started?", ja: "それは良かったです。では始めましょうか？" },
+      { s: "A", en: "Yes, let's. Thank you again for your time today.", ja: "はい、ぜひ。本日はお時間をありがとうございます。" },
+      { s: "B", en: "First, I'd like to hear a little about your company.", ja: "まず、御社について少しお聞かせいただけますか。" },
+      { s: "A", en: "Of course. We specialize in software for small businesses.", ja: "もちろんです。弊社は小規模企業向けのソフトウェアを専門にしています。" },
+      { s: "B", en: "That sounds very interesting. Please tell me more.", ja: "とても興味深いですね。もっと詳しく教えてください。" }
+    ]
   }
 ];
 
@@ -1031,6 +1069,18 @@ KE_DATA.extraPrep = [
   {
     id: "w2649-t03", ja: "仕事では、一つの分野の専門家になるのと、幅広い技能を持つ人になるのとでは、どちらが良いと思いますか？", en: "In your career, is it better to be a specialist in one field or a generalist with many skills?",
     sample: { point: "I think both have value, but for most people a mix, with one strong area, works best.", reason: "The main reason is that deep expertise makes you valuable for difficult tasks, while a range of skills helps you adapt when jobs and technology change.", example: "For example, an engineer who also understands design and communication can lead projects far more easily than someone who knows only one narrow task.", point2: "So building real depth in one field, while staying curious about others, is usually the wisest path." }
+  },
+  {
+    id: "w2650-t01", ja: "学校では、お金の管理など実生活に役立つ技能をもっと教えるべきだと思いますか？", en: "Should schools teach more practical life skills, such as managing money?",
+    sample: { point: "Yes, I think schools should teach more practical life skills, alongside traditional subjects.", reason: "The main reason is that skills like managing money, cooking, and basic health are useful to everyone in daily life, yet many young people leave school without them.", example: "For example, a student may know advanced mathematics but still not understand how to make a simple budget or avoid debt when they start working.", point2: "So adding practical lessons would help prepare students for real life, as long as it does not crowd out other important subjects." }
+  },
+  {
+    id: "w2650-t02", ja: "物は新品を買うより、修理して長く使い続ける方が良いと思いますか？", en: "Is it better to repair and reuse things than to buy new ones?",
+    sample: { point: "I think repairing and reusing is usually better, though buying new is sometimes the wiser choice.", reason: "The main reason is that repairing saves money and reduces waste, which is good for both our wallets and the environment, but some old items are unsafe or too costly to fix.", example: "For example, mending a torn coat or fixing a wobbly chair is cheap and green, while repairing a very old, broken appliance again and again may cost more than a new one.", point2: "So we should try to repair and reuse whenever it is practical, and buy new only when it truly makes sense." }
+  },
+  {
+    id: "w2650-t03", ja: "人は生涯にわたって新しいことを学び続けるべきだと思いますか？", en: "Should people keep learning new things throughout their lives?",
+    sample: { point: "Yes, I strongly believe that people should keep learning throughout their whole lives.", reason: "The main reason is that the world changes quickly, so new skills keep us useful and confident, and learning also keeps the mind active and life interesting.", example: "For example, an older person who learns to use a smartphone or takes up a new hobby often feels more connected, capable, and happy.", point2: "So lifelong learning is valuable at any age, both for practical reasons and for the simple joy of discovering something new." }
   }
 ];
 
