@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-14",
+    passages: [
+      {
+        id: "d1214-1",
+        title: "Why Is Saving Money Important?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "When people receive money, it can be very tempting to spend all of it straight away on things they want. Yet one of the wisest habits a person can build is to save some of their money regularly, instead of spending it all. But why is saving so important, and what makes it such a valuable habit?\n\nThe first and most important reason to save is to prepare for emergencies. Life is full of surprises, and not all of them are pleasant. A person might suddenly lose their job, face an unexpected medical bill, or need to repair a broken appliance. Someone who has saved money has a cushion to fall back on, and can handle such problems without panic or debt. Savings bring peace of mind.\n\nThe second reason is to reach future goals. Many of the things we want in life are expensive and cannot be bought with a single week's pay. By saving a little at a time, a person can slowly build up enough money for something big, such as a car, a holiday, an education, or one day a home.\n\nSaving also gives a person freedom and choice. With money set aside, you are not forced to accept any job or any situation out of desperation.\n\nThe secret to saving is to make it a regular habit, putting aside a small amount each time money comes in, before it can be spent.\n\nSo saving money is important because it protects us from life's surprises and brings our dreams within reach. A little saved regularly grows into real security.",
+        summaryJa: "なぜお金を貯めることが大切なのかについて。お金を受け取ると、欲しいものにすぐ全部使ってしまいたくなることがある。だが人が築ける最も賢い習慣の一つは、全部使う代わりに、定期的にいくらか貯めることだ。だがなぜ貯蓄はそれほど大切で、何がそれをそれほど価値ある習慣にするのか。貯める第一の最も重要な理由は、緊急事態に備えることだ。人生は驚きに満ち、すべてが心地よいわけではない。人は突然職を失い、予期せぬ医療費に直面し、壊れた電化製品を修理する必要があるかもしれない。お金を貯めた人は、頼れる備えがあり、慌てたり借金したりせずにそうした問題に対処できる。貯蓄は心の安らぎをもたらす。第二の理由は、将来の目標に達することだ。人生で欲しいものの多くは高価で、一週間の給料では買えない。少しずつ貯めることで、車・休暇・教育、いつかは家など、大きなもののための十分なお金をゆっくり築ける。貯蓄は人に自由と選択も与える。お金を取り分けていれば、追い詰められてどんな仕事やどんな状況も受け入れざるをえない、ということがない。貯蓄の秘訣は、それを定期的な習慣にすることだ。お金が入るたび、使われる前に少額を取り分ける。お金を貯めることが大切なのは、人生の驚きから守り、夢を手の届く所にもたらすからだ。定期的に少し貯めれば、本当の安心に育つ。",
+        quiz: [
+          { q: "What is the first and most important reason to save money?", options: ["To prepare for emergencies and unexpected costs", "To impress other people", "To make money disappear"], answer: 0 },
+          { q: "How can saving help a person reach a big, expensive goal?", options: ["By saving a little at a time until there is enough", "By buying it with a single week's pay", "By never wanting anything"], answer: 0 },
+          { q: "What is the secret to saving, according to the passage?", options: ["Make it a regular habit, putting a little aside each time money comes in", "Wait until the end of the year and save nothing before then", "Only save when all the money is already spent"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1214-2",
+        title: "How Does a Bicycle Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "A bicycle is one of the simplest and most brilliant machines ever invented. With no engine and no fuel, it lets a person travel far faster and more easily than they could on foot, using only the power of their own legs. But how does a bicycle turn a gentle push on the pedals into smooth, speedy movement?\n\nThe heart of a bicycle is the way it carries your effort to the wheels. When you push the pedals round, they turn a toothed wheel called a gear. Looped around this gear is a strong metal chain, which connects to a second, smaller gear attached to the back wheel. As the chain moves, it turns the back wheel, and the bicycle rolls forward. In this way, the strength of your legs is carried directly to the wheel.\n\nMost bicycles also have several gears of different sizes, and these are very clever. By changing gears, the rider can make pedaling easier or harder. A low gear makes it easy to climb a steep hill slowly, while a high gear lets the rider go very fast on flat ground. The rider chooses the best gear for the situation.\n\nThe round wheels are important too. Being round, they roll smoothly with very little effort, which is why a bicycle feels so much easier than walking.\n\nSo a bicycle works by using a chain and gears to carry the power of your legs to the wheels, turning simple pedaling into efficient, speedy travel. It is a masterpiece of simple engineering.",
+        summaryJa: "自転車はどう働くのかについて。自転車は、これまで発明された最も単純で見事な機械の一つだ。エンジンも燃料もなく、自分の脚の力だけで、人が徒歩よりずっと速く容易に移動できるようにする。だが自転車は、ペダルへのやさしい一押しを、どうやって滑らかで速い動きに変えるのか。自転車の心臓は、あなたの努力を車輪へ運ぶ仕方だ。ペダルを押して回すと、ギアと呼ばれる歯のついた輪を回す。このギアの周りには強い金属の鎖が巻かれ、後輪に取りつけられた二つ目の小さなギアにつながる。鎖が動くと後輪を回し、自転車は前へ転がる。こうして脚の力が直に車輪へ運ばれる。ほとんどの自転車は異なる大きさのいくつかのギアも持ち、これがとても巧妙だ。ギアを変えることで、乗り手はペダルを漕ぐのを楽にも大変にもできる。低いギアは急な坂をゆっくり楽に登れるようにし、高いギアは平らな地面で非常に速く進ませる。乗り手は状況に最適なギアを選ぶ。丸い車輪も重要だ。丸いのでほとんど力をかけず滑らかに転がり、だから自転車は歩くよりずっと楽に感じる。自転車は、鎖とギアを使って脚の力を車輪へ運び、単純なペダル漕ぎを効率的で速い移動に変えて働く。単純な工学の傑作だ。",
+        quiz: [
+          { q: "How is the power of your legs carried to the back wheel?", options: ["Through a chain looped around gears turned by the pedals", "By a hidden electric motor", "By the wind"], answer: 0 },
+          { q: "What is the advantage of having several gears?", options: ["The rider can make pedaling easier for hills or faster on flat ground", "The bicycle becomes much heavier", "The wheels stop turning"], answer: 0 },
+          { q: "Why do round wheels help?", options: ["Being round, they roll smoothly with very little effort", "They make the bike harder to move", "They stop the chain from working"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1214-3",
+        title: "Why Does the World Have So Many Languages?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "When travelling through different countries, one of the first things you notice is that people speak in many different ways. Across the world, there are not just a handful of languages, but thousands of them, each with its own words, sounds, and rules. Why does our single planet have such an astonishing variety of languages?\n\nThe main reason lies in history and distance. Long ago, before cars, planes, or the internet, groups of people lived far apart and had little contact with one another. Each group needed to communicate, so each developed its own way of speaking. Over many centuries, as these separate groups kept talking among themselves, their languages slowly grew and changed in different directions, until they became completely different tongues.\n\nThis is similar to how a single family, if its members move to different parts of the world, might slowly develop different habits over generations. Languages drift apart in the same way.\n\nEach language is far more than just a set of words. It carries the history, stories, jokes, and way of thinking of the people who speak it. When you learn a language, you also get a window into a whole culture.\n\nSadly, some languages are now in danger. As the world becomes more connected and a few large languages spread, many small languages, spoken by only a few people, are at risk of disappearing. Many people are working hard to protect them.\n\nSo the world has many languages because human groups grew apart over time, and each language is a precious treasure of human culture.",
+        summaryJa: "なぜ世界にはこれほど多くの言語があるのかについて。異なる国を旅すると、最初に気づくことの一つは、人々が多くの異なる話し方をすることだ。世界中で、言語はほんの一握りでなく何千もあり、それぞれ独自の言葉・音・規則を持つ。なぜ私たちの一つの惑星に、これほど驚くべき多様な言語があるのか。主な理由は歴史と距離にある。昔、車も飛行機もインターネットもない時代、人々の集団は遠く離れて暮らし、互いにほとんど接触がなかった。各集団は意思疎通が必要だったので、それぞれ独自の話し方を発達させた。幾世紀もかけ、この別々の集団が仲間内で話し続けるうち、言語はゆっくり育ち、異なる方向へ変わり、ついにまったく異なる言葉になった。これは、一つの家族の構成員が世界の異なる場所へ移れば、世代をかけてゆっくり異なる習慣を発達させうるのに似ている。言語も同じように離れていく。各言語は単なる言葉の集まりをはるかに超える。それを話す人々の歴史・物語・冗談・考え方を帯びる。言語を学ぶと、文化全体への窓も得る。悲しいことに、今危機にある言語もある。世界がよりつながり、いくつかの大きな言語が広がるにつれ、わずかな人しか話さない多くの小さな言語が消える危険にある。多くの人がそれを守ろうと懸命に働いている。世界に多くの言語があるのは、人間の集団が時とともに離れていったからで、各言語は人間の文化の貴重な宝だ。",
+        quiz: [
+          { q: "What is the main reason the world has so many languages?", options: ["Groups of people once lived far apart and each developed its own way of speaking", "One country invented all the languages", "Languages fell from the sky"], answer: 0 },
+          { q: "What does a language carry besides words?", options: ["The history, stories, and way of thinking of its people", "Only numbers", "Nothing at all"], answer: 0 },
+          { q: "Why are some small languages now in danger?", options: ["As the world connects and a few large languages spread, small ones risk disappearing", "Because they are too easy to learn", "Because no one ever spoke them"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1214-4",
+        title: "The Japanese Tea Ceremony",
+        level: "★★☆",
+        genre: "日本",
+        text: "In a quiet room, a host carefully prepares a bowl of green tea for a guest. Every movement is slow, graceful, and deliberate. This is the Japanese tea ceremony, a centuries-old tradition that turns the simple act of making tea into a beautiful and meaningful art.\n\nThe tea ceremony is built around the preparation and serving of matcha, a special powdered green tea. But it is about far more than just drinking tea. At its heart lie deep values: respect, calmness, and a careful attention to the present moment. The host spends a great deal of time and care preparing everything, from cleaning the room to choosing the bowls, all as a way of showing respect and hospitality to the guests.\n\nEvery part of the ceremony is done with purpose. The host follows a precise set of steps to prepare the tea, folding the cloth, warming the bowl, and whisking the matcha with graceful, practised movements. The guests, in turn, receive the tea politely, often turning the bowl in their hands and offering thanks before drinking.\n\nA famous idea connected to the tea ceremony is \"ichi-go ichi-e,\" which means \"one time, one meeting.\" It reminds everyone that this particular gathering, with these particular people, will never happen in exactly the same way again, and so it should be treasured.\n\nSo the Japanese tea ceremony is not just about tea. It is a quiet, graceful celebration of respect, mindfulness, and the simple beauty of sharing a moment with others.",
+        summaryJa: "日本の茶道について。静かな部屋で、主人が客のために一杯の緑茶を丁寧に点てる。あらゆる動きがゆっくり、優美で、意図的だ。これが日本の茶道で、茶を点てるという単純な行為を、美しく意味深い芸術に変える何世紀もの伝統だ。茶道は、抹茶という特別な粉末の緑茶を点て供することを中心に組み立てられる。だが単に茶を飲むことをはるかに超える。その中心には深い価値がある。敬意、静けさ、そして今この瞬間への入念な心配りだ。主人は、部屋を清めることから茶碗を選ぶことまで、すべてを多くの時間と心遣いで準備し、それらすべてが客への敬意ともてなしを示す方法だ。儀式のあらゆる部分が目的を持って行われる。主人は茶を点てる正確な一連の手順に従う。布をたたみ、茶碗を温め、優美で熟練した動きで抹茶を点てる。客は順に、礼儀正しく茶を受け取り、しばしば茶碗を手で回し、飲む前に感謝を示す。茶道に結びつく有名な考えが「一期一会」で、「一度、一つの出会い」を意味する。この特定の集まりが、この特定の人々と、二度とまったく同じようには起こらないと皆に思い出させ、だからこそ大切にすべきだと。日本の茶道は茶だけのことではない。敬意・心の集中・他者と一瞬を分かち合う単純な美しさの、静かで優美な祝いだ。",
+        quiz: [
+          { q: "What special kind of tea is the ceremony built around?", options: ["Matcha, a powdered green tea", "Black coffee", "Iced lemon tea"], answer: 0 },
+          { q: "What deep values lie at the heart of the tea ceremony?", options: ["Respect, calmness, and attention to the present moment", "Speed and competition", "Making as much money as possible"], answer: 0 },
+          { q: "What does the idea 'ichi-go ichi-e' remind people?", options: ["This gathering will never happen in exactly the same way again, so treasure it", "Tea should always be drunk quickly", "Every meeting is exactly the same"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1214-5",
+        title: "Why Do We Get Goosebumps?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Have you ever felt a cold wind and suddenly noticed tiny bumps rising all over your arms? Or felt your skin prickle during an exciting piece of music or a frightening moment in a film? These little bumps are called goosebumps, and although they seem strange, they have a fascinating explanation rooted deep in our history.\n\nGoosebumps appear when tiny muscles at the base of each of your body hairs tighten. When these little muscles pull, they make the hair stand up straight, and this pulls the skin into a small bump around each hair. You do not decide to do this; it happens automatically, usually when you are cold or feeling a strong emotion.\n\nBut why would our bodies do this? The answer comes from our distant ancestors, who were much hairier than we are today. For a furry animal, goosebumps are genuinely useful. When the animal is cold, its raised hairs trap a thick layer of warm air close to the skin, like a cozy blanket. And when the animal is frightened, its raised fur makes it look bigger and more threatening to an enemy. A frightened cat with its fur puffed up is a perfect example.\n\nHumans have lost most of that thick body hair, so for us goosebumps no longer do very much. They are a kind of leftover, a small echo of our animal past.\n\nSo goosebumps are caused by tiny muscles lifting our hairs, a once-useful reflex that remains with us as a curious reminder of where we came from.",
+        summaryJa: "なぜ鳥肌が立つのかについて。冷たい風を感じ、腕一面に小さな粒が突然現れるのに気づいたことはあるだろうか。わくわくする音楽や、映画の怖い場面で、肌がぞくぞくするのを感じたことは。この小さな粒を鳥肌といい、奇妙に見えるが、私たちの歴史の深くに根ざした興味深い説明がある。鳥肌は、体の各毛の付け根の小さな筋肉が縮むと現れる。この小さな筋肉が引くと、毛をまっすぐ立たせ、これが各毛の周りの皮膚を小さな粒に引き上げる。自分で決めてするのではない。自動的に起こり、たいてい寒いときや強い感情を感じているときだ。だがなぜ体はこれをするのか。答えは、今の私たちよりずっと毛深かった遠い祖先から来る。毛深い動物にとって、鳥肌は本当に役立つ。動物が寒いとき、立った毛が皮膚の近くに暖かい空気の厚い層を閉じ込め、心地よい毛布のようになる。そして動物が怖がっているとき、立った毛は敵に対し、より大きく脅威的に見せる。毛を膨らませた怖がる猫が完璧な例だ。人間はその厚い体毛の大半を失ったので、私たちにとって鳥肌はもうあまり役に立たない。一種の名残、私たちの動物の過去の小さなこだまだ。鳥肌は小さな筋肉が毛を持ち上げて起こる、かつて役立った反射で、どこから来たかの不思議な思い出として私たちに残っている。",
+        quiz: [
+          { q: "What happens in the skin to make goosebumps appear?", options: ["Tiny muscles at the base of each hair tighten and make the hair stand up", "The skin fills with water", "The bones move"], answer: 0 },
+          { q: "How were goosebumps useful for our hairier ancestors when cold?", options: ["Raised hairs trapped a layer of warm air close to the skin", "They made the animal invisible", "They cooled the animal down"], answer: 0 },
+          { q: "Why don't goosebumps do much for humans today?", options: ["We have lost most of our thick body hair, so it is a leftover reflex", "Our muscles are too strong", "We never feel cold"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-13",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is the heart's main job?", options: ["To act as a pump that pushes blood around the body", "To store food", "To make sounds for fun"], answer: 0 },
           { q: "What does the blood carry to every part of the body?", options: ["Vital supplies, especially oxygen and food", "Only water", "Light"], answer: 0 },
           { q: "Why does your heart beat faster when you exercise?", options: ["Your muscles need more oxygen, so it works harder to deliver it", "It is trying to rest", "Exercise has no effect on the heart"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-07",
-    passages: [
-      {
-        id: "d1207-1",
-        title: "Why Do Prices Change?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Have you ever noticed that the price of something can change from week to week? Strawberries might be cheap in summer but expensive in winter. A hotel room may cost far more during a holiday than on an ordinary weekday. Prices are always moving up and down. But what decides a price, and why does it change? The answer lies in two powerful forces: supply and demand.\n\nDemand means how much people want something and are willing to buy. Supply means how much of that thing is available to sell. The balance between these two forces is what shapes a price.\n\nThink about what happens when demand is high but supply is low. Imagine a popular toy at holiday time: everyone wants it, but the shops have only a few. Because so many buyers are chasing so few toys, sellers can charge a high price, and people will still pay. The price goes up.\n\nNow imagine the opposite. If a farmer grows a huge crop of tomatoes, the shops are suddenly full of them. There are far more tomatoes than people want to buy. To sell them all before they spoil, sellers must lower the price. The price goes down.\n\nThis is why strawberries are cheaper in summer: in season, the supply is large. In winter, they are rare, so they cost more.\n\nSo prices change because they are always balancing how much people want something against how much of it exists. It is a quiet dance between supply and demand.",
-        summaryJa: "なぜ値段は変わるのかについて。あるものの値段が週ごとに変わると気づいたことはないだろうか。苺は夏には安いが冬には高いかもしれない。ホテルの部屋は、普通の平日より休暇中にずっと高くつくかもしれない。値段は常に上下に動いている。だが何が値段を決め、なぜ変わるのか。答えは二つの強力な力、供給と需要にある。需要とは、人々がどれだけそれを欲しがり、買う気があるかを意味する。供給とは、そのものがどれだけ売りに出ているかを意味する。この二つの力の釣り合いが値段を形づくる。需要が高く供給が低いとき何が起こるか考えよう。休暇時の人気の玩具を想像しよう。皆が欲しがるが、店には少ししかない。とても多くの買い手がとても少ない玩具を追うので、売り手は高い値をつけられ、人々はそれでも払う。値段は上がる。では逆を想像しよう。農家がトマトを大量に育てると、店は急にそれでいっぱいになる。人々が買いたいよりずっと多くのトマトがある。腐る前に売り切るため、売り手は値を下げねばならない。値段は下がる。だから苺は夏に安い。旬には供給が多い。冬には稀なので高くつく。値段が変わるのは、人々がどれだけ欲しがるかと、どれだけ存在するかを、常に釣り合わせているからだ。供給と需要の静かな踊りだ。",
-        quiz: [
-          { q: "What two forces mainly decide a price?", options: ["Supply and demand", "Colour and size", "Day and night"], answer: 0 },
-          { q: "What happens to the price when demand is high but supply is low?", options: ["The price goes up", "The price goes down", "The price disappears"], answer: 0 },
-          { q: "Why are strawberries usually cheaper in summer?", options: ["In season, the supply is large", "People stop wanting them", "They are harder to grow in summer"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1207-2",
-        title: "How Does a Microphone Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "When you sing into a phone, speak on a video call, or hear a singer's voice fill a huge concert hall, a small but clever device is doing the work: the microphone. Its job is to capture a sound and turn it into an electrical signal that machines can record, send, or make louder. But how can a device catch something as invisible as sound?\n\nTo understand this, we first need to know what sound really is. When you speak, your voice makes the air vibrate, creating tiny, fast waves that travel through the air. These waves are sound. When they reach your ear, they make your eardrum vibrate, and that is how you hear.\n\nA microphone works in a surprisingly similar way to your ear. Inside the microphone is a very thin, light piece of material called a diaphragm, a little like an artificial eardrum. When sound waves hit the diaphragm, they make it vibrate back and forth, exactly copying the pattern of the sound.\n\nHere is the clever part. The microphone is built so that these tiny vibrations of the diaphragm are turned into a matching electrical signal. A strong, loud sound makes a strong signal; a soft sound makes a weak one. In this way, the shape of the sound is copied into electricity.\n\nThis electrical signal can then be recorded, sent down a wire, or made much louder through a speaker.\n\nSo a microphone is really an artificial ear. It listens to the vibrations of the air and translates them faithfully into the language of electricity.",
-        summaryJa: "マイクの仕組みについて。電話に歌い、ビデオ通話で話し、あるいは歌手の声が巨大な演奏会場を満たすのを聞くとき、小さいが巧妙な装置が働いている。マイクだ。その仕事は、音を捉え、機械が記録し、送り、大きくできる電気信号に変えることだ。だが音のように目に見えないものを、装置はどう捉えられるのか。これを理解するには、まず音とは本当は何かを知る必要がある。話すとき、声は空気を振動させ、空気を伝わる小さく速い波を作る。この波が音だ。耳に届くと鼓膜を振動させ、そうしてあなたは聞く。マイクは、驚くほど耳に似た仕方で働く。マイクの中には、振動板と呼ばれる、とても薄く軽い材料の片があり、人工の鼓膜のようなものだ。音の波が振動板に当たると、前後に振動させ、音の型をそのまま写し取る。ここが巧妙だ。マイクは、この振動板の小さな振動が、対応する電気信号に変わるよう作られている。強く大きな音は強い信号を、柔らかい音は弱い信号を作る。こうして音の形が電気に写される。この電気信号は、記録したり、線を通して送ったり、スピーカーを通してずっと大きくしたりできる。マイクは実は人工の耳だ。空気の振動を聞き、それを忠実に電気の言葉へ翻訳する。",
-        quiz: [
-          { q: "What is a microphone's job?", options: ["To capture a sound and turn it into an electrical signal", "To make light brighter", "To cool down a room"], answer: 0 },
-          { q: "What is sound, according to the passage?", options: ["Tiny, fast waves that make the air vibrate", "A kind of light", "A type of liquid"], answer: 0 },
-          { q: "What does the diaphragm inside a microphone do?", options: ["It vibrates when sound hits it, copying the pattern of the sound", "It stores electricity forever", "It produces its own music"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1207-3",
-        title: "What Is Foreign Aid?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Our world is a place of great differences. Some countries are wealthy, with good hospitals, schools, and roads, while others are much poorer and struggle to provide even the basics for their people. Sometimes, a country is suddenly hit by a disaster, such as an earthquake or a drought, that it cannot handle alone. In these situations, one country may choose to help another. This help is known as foreign aid.\n\nForeign aid is assistance given by one country, or by an international organisation, to another country that needs it. This help can take many forms. Sometimes it is emergency aid, sent quickly after a disaster: food, clean water, medicine, tents, and rescue teams to save lives. At other times it is long-term aid, meant to help a country grow stronger over many years, such as money and skills to build schools, improve farming, or fight disease.\n\nWhy do countries give aid? There are several reasons. Many people and governments feel a simple human duty to help others who are suffering. But aid can also build friendship and trust between nations, and a more stable, healthy world is safer and better for everyone.\n\nForeign aid is not always simple. People sometimes debate how to give it wisely, so that it truly helps and does not create new problems. The best aid helps people stand on their own feet, rather than depend on help forever.\n\nSo foreign aid is, at its heart, one country reaching out a hand to another, in the belief that we share one world.",
-        summaryJa: "対外援助（外国援助）とは何かについて。私たちの世界は大きな違いのある場所だ。良い病院・学校・道路を持つ豊かな国もあれば、ずっと貧しく、人々に基本的なものさえ与えるのに苦労する国もある。時に、国は地震や干ばつなど、独りでは対処できない災害に突然襲われる。こうした状況で、ある国が別の国を助けることを選ぶかもしれない。この助けを対外援助という。対外援助とは、ある国、あるいは国際組織が、それを必要とする別の国に与える支援だ。この助けは多くの形をとりうる。災害の後に素早く送られる緊急援助のこともある。命を救う食料・清潔な水・薬・テント・救助隊だ。長期の援助のこともあり、国が長年かけてより強くなるのを助けることを意図する。学校を建て、農業を改善し、病気と闘う資金や技能などだ。なぜ国は援助するのか。幾つかの理由がある。多くの人や政府は、苦しむ他者を助ける単純な人としての務めを感じる。だが援助は国々の間の友好と信頼も築き、より安定し健やかな世界は皆にとってより安全でより良い。対外援助は常に単純ではない。真に役立ち新たな問題を生まないよう、賢く与える方法を人々は時に論じる。最良の援助は、永遠に助けに頼らせるのでなく、人々が自分の足で立つのを助ける。対外援助は要するに、一つの世界を分かち合うという信念のもと、ある国が別の国へ手を差し伸べることだ。",
-        quiz: [
-          { q: "What is foreign aid?", options: ["Assistance given by one country or organisation to another that needs it", "A kind of foreign money that is worthless", "A tax paid by travellers"], answer: 0 },
-          { q: "What is 'emergency aid' usually sent after?", options: ["A disaster, such as an earthquake or a drought", "A sports match", "A national holiday"], answer: 0 },
-          { q: "According to the passage, what does the best aid do?", options: ["Helps people stand on their own feet rather than depend on help forever", "Keeps a country weak", "Replaces a country's government"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1207-4",
-        title: "Otoshidama: New Year Money Gifts for Children",
-        level: "★★☆",
-        genre: "日本",
-        text: "For children in Japan, the new year brings one especially exciting tradition. On New Year's Day, when families gather together, the children receive a special gift from the adults: small, beautifully decorated envelopes containing money. This cheerful custom is called otoshidama, and for many children it is one of the happiest parts of the whole year.\n\nThe gift is given in a special little envelope called a pochibukuro. These envelopes are often decorated with cute pictures or lucky designs, which makes receiving them even more fun. Inside is a sum of money, usually larger for older children and smaller for little ones.\n\nOtoshidama is given by parents, grandparents, aunts, uncles, and other relatives. For a child with a large family, the new year can therefore be a surprisingly profitable time! Children often save the money they receive, or spend it on something special they have been wanting for a long time.\n\nThe custom teaches children a few gentle lessons too. They learn to receive a gift politely, with thanks and a proper bow, and many learn their first lessons about saving and managing money.\n\nAlthough the amounts are usually small, the real meaning goes beyond the money. Otoshidama is a warm way for adults to show their love and good wishes for the children, hoping they will grow healthy and happy in the year to come.\n\nSo otoshidama is a joyful New Year tradition. It fills children with excitement and reminds the whole family of the warmth of giving.",
-        summaryJa: "お年玉、子どもへの新年のお金の贈り物について。日本の子どもにとって、新年は特にわくわくする伝統を一つもたらす。元日、家族が集まると、子どもは大人から特別な贈り物を受け取る。お金の入った、小さく美しく飾られた封筒だ。この明るい習慣をお年玉といい、多くの子どもにとって一年で最も幸せな部分の一つだ。贈り物はぽち袋という特別な小さな封筒で渡される。この封筒はよくかわいい絵や縁起の良い意匠で飾られ、受け取るのをいっそう楽しくする。中にはお金が入っており、たいてい年上の子には多く、小さな子には少ない。お年玉は親・祖父母・おば・おじ、その他の親族から渡される。だから大家族の子にとって、新年は意外にも実入りの良い時になりうる。子どもはよく受け取ったお金を貯めたり、長く欲しかった特別なものに使ったりする。この習慣は子どもにいくつかのやさしい教訓も教える。感謝ときちんとしたお辞儀とともに礼儀正しく贈り物を受け取ることを学び、多くは貯蓄とお金の管理についての最初の学びを得る。金額はたいてい少ないが、本当の意味はお金を超える。お年玉は、子どもが来る年に健やかで幸せに育つことを願い、大人が愛と祝福を示す温かい方法だ。お年玉は喜びに満ちた新年の伝統だ。子どもをわくわくで満たし、家族全体に与えることの温かさを思い出させる。",
-        quiz: [
-          { q: "What is otoshidama?", options: ["Money given to children in decorated envelopes at New Year", "A special New Year soup", "A game played at school"], answer: 0 },
-          { q: "What is the special little envelope called?", options: ["A pochibukuro", "A kimono", "A furoshiki"], answer: 0 },
-          { q: "What gentle lessons does the custom teach children?", options: ["To receive a gift politely and to begin saving and managing money", "To spend all their money at once", "To refuse all gifts"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1207-5",
-        title: "Robots in Space: Exploring Distant Worlds",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "When we think of exploring space, we often imagine brave astronauts in rockets. But in truth, most of our exploration of the solar system and beyond has been done not by people, but by robots. These robotic explorers, called space probes, travel to places far too distant and dangerous for humans to go, and send their discoveries back to us on Earth.\n\nA space probe is an uncrewed spacecraft, packed with cameras, sensors, and scientific instruments instead of people. Once launched, it may travel for many years to reach its target. Some probes have flown past distant planets, taking the first close-up photographs of them. Others have landed on the surface of a planet or a moon to study the ground beneath them.\n\nOne of the most amazing facts about these probes is how far they can travel. A few have journeyed so far from Earth, past all the planets, that they are now in the space between the stars. They are the most distant human-made objects in existence.\n\nAt such huge distances, even communication becomes strange. A probe sends its information back to Earth using radio signals, which travel at the speed of light. Yet the distance is so vast that a signal from the most distant probes can take many hours, or even a full day, to reach us.\n\nSo although they are quiet machines, these robotic explorers are among humanity's greatest adventurers. Travelling alone across unimaginable distances, they are our eyes and ears in the far reaches of space.",
-        summaryJa: "宇宙のロボット、遠い世界を探ることについて。宇宙を探ると考えるとき、私たちはよくロケットに乗った勇敢な宇宙飛行士を思い描く。だが実は、太陽系とその先の探査の多くは、人でなくロボットによって行われてきた。宇宙探査機と呼ばれるこのロボットの探検家は、人が行くには遠すぎ危険すぎる場所へ旅し、発見を地球の私たちに送り返す。宇宙探査機は、人の代わりにカメラ・センサー・科学機器を詰めた、乗員のいない宇宙船だ。打ち上げられると、目標に達するまで何年も旅することがある。遠い惑星のそばを飛び、初めての接写を撮った探査機もある。惑星や衛星の表面に着陸し、足元の地面を調べたものもある。この探査機の最も驚くべき事実の一つは、どれほど遠くへ旅できるかだ。いくつかは、すべての惑星を越え、地球からあまりに遠く旅し、今や星と星の間の宇宙にいる。存在する中で最も遠い人工物だ。そんな巨大な距離では、通信さえ奇妙になる。探査機は光の速さで進む電波を使って情報を地球に送り返す。だが距離があまりに広大なので、最も遠い探査機からの信号が私たちに届くのに何時間も、丸一日さえかかりうる。静かな機械だが、このロボットの探検家は人類の最も偉大な冒険者の一つだ。想像を絶する距離を独りで旅し、遠い宇宙における私たちの目であり耳だ。",
-        quiz: [
-          { q: "What is a space probe?", options: ["An uncrewed spacecraft carrying cameras, sensors, and instruments instead of people", "A rocket full of astronauts", "A telescope on the ground"], answer: 0 },
-          { q: "What is remarkable about a few of these probes?", options: ["They have traveled so far they are now in the space between the stars", "They never leave the Earth", "They can carry people to the Sun"], answer: 0 },
-          { q: "Why can a signal from the most distant probes take many hours to reach us?", options: ["The distance is so vast, even at the speed of light", "The signals travel very slowly, like a car", "The probes forget to send them"], answer: 0 }
         ]
       }
     ]
