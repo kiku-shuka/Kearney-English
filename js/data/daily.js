@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-15",
+    passages: [
+      {
+        id: "d1215-1",
+        title: "What Is a Contract?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "When two people or companies agree to do business together, how can each side be sure that the other will keep its word? A spoken promise is easily forgotten or denied. This is why, for anything important, people use a contract. A contract is one of the most important tools in all of business and law.\n\nA contract is a formal agreement between two or more parties that the law can enforce. In simple terms, it is a clear, usually written, record of what each side promises to do. For example, when you start a new job, you often sign a contract. It states what work you will do, how much you will be paid, and what hours you will work. Both you and your employer agree to it and sign it.\n\nWhy are contracts so useful? First, they make everything clear. Because the promises are written down, there can be no confusion later about who agreed to what. Second, they offer protection. If one side breaks its promise, the other side can point to the contract, and the law will usually support them.\n\nContracts are everywhere in business. They are used for buying and selling goods, renting a building, hiring workers, and providing services. Before signing, it is always wise to read a contract carefully and make sure you understand and agree with every part.\n\nSo a contract turns a simple promise into a serious, protected agreement. By writing down what each side will do, it builds the trust that allows business to work smoothly.",
+        summaryJa: "契約とは何かについて。二人の人や二つの会社が一緒に商いをすると合意するとき、各側はどうやって相手が約束を守ると確信できるのか。口頭の約束は簡単に忘れられたり否定されたりする。だから重要なことには、人々は契約を使う。契約は、商いと法のすべてで最も重要な道具の一つだ。契約とは、二つ以上の当事者の間の、法が強制できる正式な合意だ。簡単に言えば、各側が何をすると約束するかの、明確な、たいてい書面の記録だ。例えば、新しい仕事を始めるとき、しばしば契約に署名する。どんな仕事をするか、いくら払われるか、何時間働くかが書かれている。あなたと雇い主の双方が合意し署名する。なぜ契約はそれほど役立つのか。第一に、すべてを明確にする。約束が書き留められるので、誰が何に合意したか、後で混乱が起こりえない。第二に、保護を与える。一方が約束を破れば、他方は契約を指し示せ、法はたいていそれを支持する。契約は商いの至る所にある。品の売買、建物の賃借、労働者の雇用、サービスの提供に使われる。署名の前に、契約を注意深く読み、あらゆる部分を理解し同意していることを確かめるのが常に賢明だ。契約は単純な約束を、真剣で保護された合意に変える。各側が何をするか書き留めることで、商いが滑らかに働けるようにする信頼を築く。",
+        quiz: [
+          { q: "What is a contract?", options: ["A formal agreement between parties that the law can enforce", "A friendly spoken joke", "A kind of money"], answer: 0 },
+          { q: "What does a job contract usually state?", options: ["What work you will do, your pay, and your hours", "Your favourite colour", "The weather for the year"], answer: 0 },
+          { q: "What is one benefit of a contract if one side breaks its promise?", options: ["The other side can point to the contract and the law will usually support them", "Nothing can be done at all", "Both sides must start a new job"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1215-2",
+        title: "How Does a Loudspeaker Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "From the tiny speaker in your phone to the huge ones at a concert, loudspeakers fill our world with sound: music, voices, and every other noise our devices make. A speaker takes an invisible electrical signal and turns it into sound that we can hear. But how does it perform this clever trick?\n\nTo understand a speaker, we must first remember what sound really is. Sound is a vibration travelling through the air. When something vibrates quickly back and forth, it pushes the air around it, creating waves that travel to our ears, and we hear them as sound. So, to make sound, a speaker must make the air vibrate.\n\nInside a speaker is a part called the cone, usually a stiff paper or plastic circle. The job of the speaker is to make this cone move rapidly in and out. To do this, it uses two things that work closely together: an electromagnet and a permanent magnet.\n\nThe electrical signal from your device flows into a coil of wire behind the cone, turning it into a magnet. Because the signal is constantly changing, this magnet constantly pushes and pulls against a fixed magnet behind it. This makes the coil, and the cone attached to it, vibrate rapidly back and forth, exactly matching the signal.\n\nAs the cone vibrates, it pushes the air, creating the sound waves that we hear.\n\nSo a loudspeaker works by using electricity and magnets to make a cone vibrate, turning an electrical signal back into sound. It is, in a way, the exact opposite of a microphone.",
+        summaryJa: "スピーカーはどう働くのかについて。電話の小さなスピーカーから演奏会の巨大なものまで、スピーカーは私たちの世界を音で満たす。音楽・声・装置が出すあらゆる音だ。スピーカーは目に見えない電気信号を取り、私たちが聞ける音に変える。だがどうやってこの巧妙な技をするのか。スピーカーを理解するには、まず音とは本当は何かを思い出さねばならない。音は空気を伝わる振動だ。何かが速く前後に振動すると、周りの空気を押し、耳に届く波を作り、私たちはそれを音として聞く。だから音を作るには、スピーカーは空気を振動させねばならない。スピーカーの中にはコーンと呼ばれる部分があり、たいてい硬い紙か樹脂の円だ。スピーカーの仕事は、このコーンを速く出入りさせることだ。そのために、密に協力して働く二つのもの、電磁石と永久磁石を使う。装置からの電気信号がコーンの後ろの線のコイルに流れ込み、それを磁石に変える。信号は絶えず変わるので、この磁石は後ろの固定された磁石に対し絶えず押し引きする。これがコイルと、それに取りつけられたコーンを、信号にぴたりと合わせて速く前後に振動させる。コーンが振動すると空気を押し、私たちが聞く音の波を作る。スピーカーは電気と磁石を使ってコーンを振動させ、電気信号を音に戻して働く。いわばマイクのちょうど逆だ。",
+        quiz: [
+          { q: "What must a speaker do in order to make sound?", options: ["Make the air vibrate", "Make the air completely still", "Change the air's colour"], answer: 0 },
+          { q: "What is the 'cone' in a speaker?", options: ["A stiff paper or plastic circle that moves rapidly to push the air", "A small battery", "A kind of light"], answer: 0 },
+          { q: "A loudspeaker is described as the opposite of what device?", options: ["A microphone", "A refrigerator", "A clock"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1215-3",
+        title: "What Do Charities Do?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "In every country, and all across the world, there are people who are struggling: those who do not have enough food, who are sick without care, who have lost their homes in a disaster, or who face other serious hardships. Helping all of these people is a huge task. Alongside governments, a special kind of organisation works to meet these needs. These are called charities.\n\nA charity is an organisation set up to help others, rather than to make a profit. This is the key difference between a charity and an ordinary business. A business exists to earn money for its owners, but a charity exists only to do good, and any money it raises goes towards its cause.\n\nCharities help in a great many ways. Some provide food and shelter to the poor. Others fund medical research, care for sick people, protect animals, or rush aid to areas hit by earthquakes and floods. Many large charities work across borders, helping people in countries far from their own.\n\nWhere does a charity get the money to do all this? Charities rely mainly on the generosity of others. People give donations, large and small, and many kind people also give their time for free, working as volunteers.\n\nCharities play a vital role in the world. They reach people and problems that others may overlook, powered by human kindness and the simple wish to help.\n\nSo charities are organisations built not for profit, but for good, turning the generosity of many people into real help for those who need it most.",
+        summaryJa: "慈善団体は何をするのかについて。どの国にも、そして世界中に、苦しんでいる人々がいる。十分な食べ物がない人、手当てを受けられず病気の人、災害で家を失った人、その他の深刻な困難に直面する人だ。このすべての人を助けるのは巨大な務めだ。政府と並んで、特別な種類の組織がこの必要に応えようと働く。これを慈善団体という。慈善団体とは、利益を上げるためでなく、他者を助けるために設けられた組織だ。これが慈善団体と普通の商いの鍵となる違いだ。商いは持ち主のためにお金を稼ぐために存在するが、慈善団体は善をなすためだけに存在し、集めるお金はその大義のために使われる。慈善団体は実に多くの仕方で助ける。貧しい人に食べ物と住まいを与えるものもある。医学研究に資金を出し、病人を世話し、動物を守り、地震や洪水に襲われた地域に援助を急送するものもある。多くの大きな慈善団体は国境を越えて働き、自国から遠い国の人々を助ける。慈善団体はこのすべてをする資金をどこから得るのか。慈善団体は主に他者の寛大さに頼る。人々は大小の寄付をし、多くの親切な人は無償で時間も与え、ボランティアとして働く。慈善団体は世界で不可欠な役割を果たす。他が見落とすかもしれない人々や問題に届き、人間の親切と助けたいという単純な願いに動かされる。慈善団体は利益のためでなく善のために築かれた組織で、多くの人の寛大さを、最も必要とする人への本当の助けに変える。",
+        quiz: [
+          { q: "What is the key difference between a charity and an ordinary business?", options: ["A charity exists to do good, not to make a profit for owners", "A charity is always much bigger", "A charity sells more products"], answer: 0 },
+          { q: "What is one way charities help people?", options: ["Providing food and shelter, funding medical care, or sending disaster aid", "Charging the poor extra money", "Closing hospitals"], answer: 0 },
+          { q: "Where do charities mainly get their money?", options: ["From donations and the help of volunteers", "From selling weapons", "From a secret bank only they can use"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1215-4",
+        title: "Maneki-neko: The Beckoning Cat",
+        level: "★★☆",
+        genre: "日本",
+        text: "If you have ever visited a Japanese shop, restaurant, or home, you may have noticed a cheerful little figure sitting near the entrance: a small cat statue with one paw raised up high, as if waving. This charming figure is the maneki-neko, which means \"beckoning cat.\" It is one of Japan's most famous and best-loved good-luck symbols.\n\nThe raised paw is the key to its meaning. In Japan, people traditionally beckon, or call someone over, with the palm facing down and the fingers waving. The maneki-neko is making this very gesture. It is not waving goodbye; it is inviting good things to come closer. That is why it is so often placed in shops and restaurants, where it is believed to beckon in customers and good fortune.\n\nThere are small details that are said to change its meaning. A cat raising its left paw is thought to invite more customers and people, while one raising its right paw is believed to invite money and good luck. Some have a paw that moves back and forth, endlessly beckoning.\n\nThe cats come in different colours too. The classic calico, with its patches of white, black, and orange, is considered especially lucky, while other colours are linked to health, love, or safety.\n\nToday, the beckoning cat is loved around the world and has become a well-known symbol of Japan.\n\nSo the maneki-neko is a small statue with a big, warm wish. With its raised paw, it quietly invites happiness, good fortune, and friendly faces to come closer.",
+        summaryJa: "招き猫について。日本の店、飲食店、家を訪ねたことがあれば、入口近くに座る陽気な小さな像に気づいたかもしれない。片方の前足を高く上げ、まるで手を振るような小さな猫の置物だ。この魅力的な像が招き猫で、「招く猫」を意味する。日本の最も有名で愛される幸運の象徴の一つだ。上げた前足がその意味の鍵だ。日本では、人を伝統的に手招きする、つまり呼び寄せるとき、手のひらを下に向け指を振る。招き猫はまさにこの仕草をしている。さよならを振っているのでなく、良いものがより近く来るよう招いている。だから店や飲食店によく置かれ、客と幸運を招き入れると信じられる。意味を変えると言われる小さな細部がある。左の前足を上げる猫はより多くの客や人を招くと考えられ、右の前足を上げるものはお金と幸運を招くと信じられる。前後に動き、絶えず招き続ける前足を持つものもある。猫は異なる色もある。白・黒・橙のまだらの古典的な三毛は特に縁起が良いとされ、他の色は健康・愛・安全に結びつく。今日、招き猫は世界中で愛され、日本のよく知られた象徴になった。招き猫は大きく温かい願いを持つ小さな像だ。上げた前足で、幸せ・幸運・親しげな顔がより近く来るよう静かに招く。",
+        quiz: [
+          { q: "What does 'maneki-neko' mean?", options: ["Beckoning cat", "Sleeping dog", "Jumping fish"], answer: 0 },
+          { q: "What is the raised paw doing?", options: ["Beckoning — inviting good things and people to come closer", "Waving goodbye", "Pointing at the door"], answer: 0 },
+          { q: "What is a cat raising its right paw believed to invite?", options: ["Money and good luck", "Rain and storms", "More homework"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1215-5",
+        title: "How Do Tornadoes Form?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "A tornado is one of nature's most violent and dramatic events: a spinning column of air that reaches down from a storm cloud to the ground, strong enough to lift cars and tear roofs from houses. These powerful whirlwinds seem almost alive as they twist across the land. But how does the calm air around us turn into such a furious, spinning funnel?\n\nTornadoes are born inside very large, powerful thunderstorms. The key ingredient is a meeting of very different kinds of air. When warm, wet air near the ground meets cold, dry air higher up, the conditions become unstable. The warm air is lighter, so it rises quickly and powerfully through the cold air, creating a tall, strong storm.\n\nFor a tornado to form, the winds must also be blowing at different speeds and directions at different heights. This difference in the winds can start the air rolling and spinning, at first like an invisible tube lying on its side. The powerful rising air inside the storm can then tip this spinning tube upright and stretch it.\n\nAs the spinning column is stretched, it spins faster and faster, in the same way that a spinning skater spins faster when they pull their arms in. If this fast-spinning column reaches down and touches the ground, a tornado is born.\n\nTornadoes are still difficult for scientists to predict, and they can be very dangerous.\n\nSo a tornado forms when a powerful storm, the right mix of warm and cold air, and changing winds work together to create a fast, spinning funnel of air.",
+        summaryJa: "竜巻はどうできるのかについて。竜巻は自然の最も激しく劇的な出来事の一つだ。嵐の雲から地面まで伸びる回転する空気の柱で、車を持ち上げ家から屋根を引きはがすほど強い。この強力なつむじ風は、土地をねじれて横切るとき、ほとんど生きているように見える。だが周りの穏やかな空気は、どうやってそんな猛烈な回転する漏斗になるのか。竜巻はとても大きく強力な雷雨の中で生まれる。鍵となる要素は、まったく異なる種類の空気の出会いだ。地面近くの暖かく湿った空気が、より高い所の冷たく乾いた空気と出会うと、状態が不安定になる。暖かい空気は軽いので、冷たい空気の中を素早く力強く上り、高く強い嵐を作る。竜巻ができるには、風も異なる高さで異なる速さと向きに吹いていなければならない。この風の違いが、空気を転がし回転させ始める。初めは横たわった目に見えない管のように。それから嵐の中の強力な上昇する空気が、この回転する管を立てて引き伸ばせる。回転する柱が引き伸ばされると、ますます速く回る。回転するスケート選手が腕を引き寄せると速く回るのと同じだ。この速く回る柱が下に伸びて地面に触れると、竜巻が生まれる。竜巻は今も科学者には予測が難しく、とても危険でありうる。竜巻は、強力な嵐、暖かい空気と冷たい空気の適切な混合、そして変わる風が共に働いて、速く回転する空気の漏斗を作るときにできる。",
+        quiz: [
+          { q: "Where are tornadoes born?", options: ["Inside very large, powerful thunderstorms", "In clear blue skies", "Deep under the sea"], answer: 0 },
+          { q: "What meeting of air helps create the storm?", options: ["Warm, wet air near the ground meeting cold, dry air higher up", "Two streams of equally warm air", "Air that never moves"], answer: 0 },
+          { q: "Why does the spinning column spin faster as it is stretched?", options: ["Like a skater spinning faster when they pull their arms in", "Because it gets heavier", "Because the wind stops"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-14",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What do bees collect from flowers to make honey?", options: ["A sweet liquid called nectar", "Small stones", "Leaves"], answer: 0 },
           { q: "Why do the bees beat their wings over the honeycomb?", options: ["To fan it with air and dry out the extra water", "To cool themselves down only", "To scare away other animals"], answer: 0 },
           { q: "Why can people collect some honey?", options: ["Bees make far more honey than they need", "Bees cannot eat honey", "Honey is useless to bees"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-08",
-    passages: [
-      {
-        id: "d1208-1",
-        title: "Why Do Companies Have Logos?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Think of your favourite drink, phone, or pair of trainers. The moment you picture it, a small symbol or special way of writing the name probably appears in your mind too. That little mark is called a logo, and almost every company in the world has one. But why do businesses spend so much time and money designing these simple pictures?\n\nA logo is a small, memorable design that stands for a company. It might be a simple picture, a clever shape, or the company's name written in a special style. Its most basic job is to help people instantly recognise the company. In a busy shop full of hundreds of products, a familiar logo lets a customer spot their favourite brand in a second.\n\nBut a good logo does much more than help with recognition. Over time, a logo comes to carry the whole reputation of a company. When customers have good experiences, they begin to connect those warm feelings, such as trust and quality, with the logo itself. Then, just seeing the mark reminds them of those feelings.\n\nA logo also helps a company look professional and consistent. The same mark appears on its products, its shops, its website, and its advertisements, tying everything together into one clear identity.\n\nBecause a logo must do so much, companies design them carefully. A good logo is usually simple, easy to remember, and works well in any size.\n\nSo a logo is far more than a pretty picture. It is the face of a company, and a powerful shortcut to everything the company stands for.",
-        summaryJa: "なぜ会社はロゴを持つのかについて。好きな飲み物、電話、運動靴を思い浮かべよう。思い描いた瞬間、小さな記号や名前の特別な書き方も、おそらく心に浮かぶ。その小さな印をロゴといい、世界のほぼすべての会社が持つ。だがなぜ企業は、この単純な絵を設計するのにそれほど時間とお金をかけるのか。ロゴは、会社を表す小さく覚えやすい意匠だ。単純な絵、巧妙な形、あるいは特別な様式で書かれた会社名かもしれない。その最も基本的な仕事は、人々が会社を即座に見分ける助けになることだ。何百もの商品であふれる忙しい店で、見慣れたロゴは客に好きな商標を一瞬で見つけさせる。だがよいロゴは、見分けを助ける以上のことをする。時とともに、ロゴは会社の評判全体を帯びるようになる。客がよい経験をすると、信頼や品質といった温かい気持ちをロゴそのものと結びつけ始める。すると印を見るだけで、その気持ちを思い出す。ロゴは会社が専門的で一貫して見える助けにもなる。同じ印が商品・店・ウェブサイト・広告に現れ、すべてを一つの明快な独自性に結びつける。ロゴはこれほど多くをせねばならないので、会社は慎重に設計する。よいロゴはたいてい単純で、覚えやすく、どんな大きさでもうまく働く。ロゴはきれいな絵をはるかに超える。会社の顔であり、会社が表すすべてへの強力な近道だ。",
-        quiz: [
-          { q: "What is a logo's most basic job?", options: ["To help people instantly recognise the company", "To make products heavier", "To replace money"], answer: 0 },
-          { q: "What does a logo come to carry over time?", options: ["The whole reputation of the company", "The weight of the product", "The price list"], answer: 0 },
-          { q: "What is a good logo usually like?", options: ["Simple, easy to remember, and works well in any size", "Very complicated and hard to recall", "Different on every product"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1208-2",
-        title: "How Does the Internet Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Every day, we send messages, watch videos, and look things up online in an instant. We call this vast system the internet, but what actually is it, and how does a photo or a message travel from one side of the world to the other in seconds?\n\nAt its heart, the internet is simply a gigantic network of computers, all connected together. Think of it like an enormous web of roads linking millions of computers across the entire planet. Thanks to these connections, any computer can, in principle, share information with any other.\n\nBut how does the information travel? Here is the clever part. When you send something, such as a picture, it is not sent as one single lump. Instead, the computer breaks it into many tiny pieces, called packets. Each little packet is labelled with its destination, a bit like writing an address on an envelope. The packets then travel separately across the network, often by different routes, until they all arrive at the other computer. There, they are put back together in the right order to rebuild the original picture.\n\nThis system is clever because if one route is busy or broken, the packets can simply take another path. The information still gets through.\n\nSpecial computers called servers store websites and information, waiting for others to ask for them. When you visit a website, your device is really asking a server to send its pages to you.\n\nSo the internet is a giant, connected network, passing our information around the world in tiny, well-organised pieces.",
-        summaryJa: "インターネットはどう働くのかについて。毎日、私たちは即座にメッセージを送り、動画を見、オンラインで物事を調べる。この広大な仕組みをインターネットと呼ぶが、実際それは何で、写真やメッセージはどうやって世界の一方から他方へ数秒で伝わるのか。根本では、インターネットは単に、すべてつながった巨大な計算機の網だ。惑星全体の何百万もの計算機を結ぶ、巨大な道路の網のようなものと考えよう。このつながりのおかげで、どの計算機も原理的に、他のどの計算機とも情報を分かち合える。だが情報はどう伝わるのか。ここが巧妙だ。写真など何かを送るとき、それは一つの塊としては送られない。代わりに計算機は、それをパケットと呼ばれる多くの小さな断片に分ける。各小さなパケットには宛先が記され、封筒に住所を書くのに少し似ている。パケットはそれから網を別々に、しばしば異なる経路で伝わり、すべて相手の計算機に着く。そこで正しい順に組み直され、元の写真が再構築される。この仕組みが巧妙なのは、一つの経路が混んでいたり壊れていたりしても、パケットは別の道を取ればよいからだ。情報はそれでも届く。サーバーと呼ばれる特別な計算機がウェブサイトや情報を蓄え、他から求められるのを待つ。ウェブサイトを訪ねるとき、あなたの装置は実は、サーバーにそのページを送るよう頼んでいる。インターネットは巨大なつながった網で、私たちの情報を小さくよく整理された断片にして世界中へ渡す。",
-        quiz: [
-          { q: "What is the internet, at its heart?", options: ["A gigantic network of computers all connected together", "A single very large computer", "A kind of television channel"], answer: 0 },
-          { q: "How is a picture sent across the internet?", options: ["It is broken into many tiny labelled pieces called packets", "It is sent as one single lump", "It is read aloud"], answer: 0 },
-          { q: "Why is the packet system clever?", options: ["If one route is busy or broken, packets can take another path", "It makes information travel slower", "It deletes the information"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1208-3",
-        title: "How Do Countries Choose Their Leaders?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Every country needs leaders to make important decisions, such as how to spend the nation's money or what laws to create. But how are these powerful leaders chosen? Around the world, there are different answers, but in a great many countries, the leaders are chosen by the people themselves, through a process called an election.\n\nThe basic idea of an election is beautifully simple. Instead of one person or family simply taking power, the citizens of the country are given the right to vote. People who want to lead explain their ideas and plans, and then, on election day, ordinary citizens go to vote for the person or group they think is best. The candidate who receives the most support wins and is given the job of leading, usually for a fixed number of years.\n\nThis system has a powerful advantage. Because leaders must win the people's votes, they have to listen to what ordinary citizens want and need. And because elections are held again after a few years, if people are unhappy, they can peacefully choose someone new, without any fighting.\n\nFair elections depend on a few important things: that every adult may vote, that votes are counted honestly, and that people are free to discuss their choices openly.\n\nNot every country chooses its leaders this way, and no system is perfect. But for many nations, voting is a treasured right.\n\nSo an election is how the people of a country, together, choose who will lead them, giving ordinary citizens a real voice in their own future.",
-        summaryJa: "国々はどうやって指導者を選ぶのかについて。どの国も、国のお金をどう使うか、どんな法律を作るかなど、重要な決定をする指導者が要る。だがこの強力な指導者はどう選ばれるのか。世界には異なる答えがあるが、とても多くの国で、指導者は人々自身によって、選挙と呼ばれる過程を通じて選ばれる。選挙の基本の考えは美しく単純だ。一人の人や一家がただ権力を取るのでなく、国の市民が投票する権利を与えられる。導きたい人は自分の考えや計画を説明し、それから投票日に、普通の市民が最善と思う人や集団に投票しに行く。最も多くの支持を得た候補者が勝ち、たいてい決まった年数、導く仕事を与えられる。この仕組みには強力な利点がある。指導者は人々の票を勝ち取らねばならないので、普通の市民が何を望み必要とするか聞かねばならない。そして選挙は数年後にまた開かれるので、人々が不満なら、争いなく平和に新しい人を選べる。公正な選挙はいくつかの大切なことに頼る。すべての大人が投票できること、票が正直に数えられること、人々が自分の選択を公然と論じられることだ。どの国もこうやって指導者を選ぶわけではなく、完全な仕組みはない。だが多くの国にとって、投票は大切にされる権利だ。選挙は、国の人々が共に、誰が導くかを選ぶ方法で、普通の市民に自らの未来への本当の声を与える。",
-        quiz: [
-          { q: "In an election, who chooses the leaders?", options: ["The citizens of the country, by voting", "Only one family", "The leaders themselves alone"], answer: 0 },
-          { q: "What is one powerful advantage of elections?", options: ["Leaders must listen to what ordinary citizens want and need", "Leaders can ignore everyone", "No one ever has to vote"], answer: 0 },
-          { q: "What do fair elections depend on?", options: ["Every adult voting, honest counting, and free discussion of choices", "Keeping the votes secret from the counters", "Letting only leaders vote"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1208-4",
-        title: "Onsen: The Japanese Hot Spring",
-        level: "★★☆",
-        genre: "日本",
-        text: "Japan is a land of mountains and volcanoes. Deep underground, heat from the Earth warms water until, in many places, it rises naturally to the surface as a hot spring. For hundreds of years, the Japanese people have turned these natural hot springs into one of their most beloved pleasures: the onsen.\n\nAn onsen is a bath filled with natural hot-spring water. Because the water is heated by the Earth itself, it is often rich in minerals, which many people believe are good for the skin and health. Soaking in an onsen, especially outdoors with a beautiful view of mountains or snow, is deeply relaxing, and it is a favourite way to escape the cold of winter.\n\nVisiting an onsen comes with some simple but important customs. The most important rule is that you must wash your body thoroughly before entering the bath. The onsen water is for soaking and relaxing in, so everyone enters already clean. People bathe without clothes, and the baths are usually separated for men and women.\n\nOnsen are found all over Japan, from simple local baths to famous resort towns where people travel to stay in a traditional inn and enjoy the waters. For many Japanese people, a trip to an onsen with family or friends is a cherished treat.\n\nSo an onsen is much more than a hot bath. It is a gift from the volcanic earth, a place to relax the body, calm the mind, and enjoy the quiet beauty of nature.",
-        summaryJa: "温泉、日本の湯について。日本は山と火山の国だ。地下深く、地球の熱が水を温め、多くの場所でそれが自然に地表へ湧き出し温泉となる。何百年もの間、日本の人々はこの自然の温泉を、最も愛する楽しみの一つ、温泉にしてきた。温泉とは、自然の湧き水で満たされた湯だ。水は地球自体に温められるので、しばしば鉱物に富み、多くの人が肌や健康に良いと信じる。温泉に浸かること、とりわけ山や雪の美しい眺めのある屋外で浸かることは深くくつろげ、冬の寒さから逃れる好まれる方法だ。温泉を訪ねるには、単純だが大切な作法がある。最も大切な決まりは、湯に入る前に体をよく洗わねばならないことだ。温泉の湯は浸かってくつろぐためのものなので、皆すでに清潔になって入る。人は衣服を着けずに入浴し、湯はたいてい男女で分けられる。温泉は日本中にあり、素朴な地元の湯から、人々が伝統的な宿に泊まり湯を楽しみに旅する有名な温泉地まで様々だ。多くの日本人にとって、家族や友人との温泉への旅は大切にされるごほうびだ。温泉は熱い湯をはるかに超える。火山の大地からの贈り物であり、体をくつろげ、心を静め、自然の静かな美しさを楽しむ場だ。",
-        quiz: [
-          { q: "What is an onsen?", options: ["A bath filled with natural hot-spring water heated by the Earth", "A cold swimming pool", "A kind of restaurant"], answer: 0 },
-          { q: "What is the most important custom before entering an onsen?", options: ["You must wash your body thoroughly first", "You must wear many clothes", "You must eat a big meal"], answer: 0 },
-          { q: "Why do many people believe onsen water is good for them?", options: ["It is often rich in minerals from the Earth", "It is full of sugar", "It is always very cold"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1208-5",
-        title: "How Does the Heart Work?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Place your hand on the left side of your chest, and you will feel it: a steady, rhythmic beat that never stops, day or night. That is your heart, one of the hardest-working parts of your entire body. About the size of your fist, the heart beats around 100,000 times every single day. But what exactly is it doing, and why does it never rest?\n\nThe heart is a powerful muscle, and its job is to act as a pump. The body is filled with blood, which travels everywhere through a vast network of tubes called blood vessels. This blood carries vital supplies, especially oxygen and food, to every single part of the body. To keep this blood moving, something must push it along, and that is the heart's task.\n\nWith each beat, the heart squeezes tightly, pushing blood out and sending it rushing through the vessels to the whole body. Then it relaxes for a moment, filling up with blood again, ready for the next push. This squeeze and relax, over and over, is what we feel as a heartbeat.\n\nThe blood follows a clever path. It carries fresh oxygen from the lungs out to the body, and then returns, now carrying waste, to be cleaned and refilled with oxygen before starting again.\n\nWhen you run or exercise, your muscles need more oxygen, so your heart beats faster to deliver it.\n\nSo your heart is a tireless pump, quietly pushing life-giving blood around your body every second of your life.",
-        summaryJa: "心臓はどう働くのかについて。胸の左側に手を当てると、感じるだろう。昼も夜も決して止まらない、一定でリズミカルな鼓動を。それがあなたの心臓で、体全体で最もよく働く部分の一つだ。握りこぶしほどの大きさで、心臓は毎日およそ十万回打つ。だが正確には何をしていて、なぜ決して休まないのか。心臓は強力な筋肉で、その仕事はポンプとして働くことだ。体は血液で満たされ、血液は血管と呼ばれる広大な管の網を通じてどこへでも巡る。この血液は、とりわけ酸素と栄養という不可欠な供給物を、体のあらゆる部分へ運ぶ。この血液を動かし続けるには、何かがそれを押し進めねばならず、それが心臓の務めだ。一拍ごとに、心臓はぎゅっと縮み、血液を押し出し、血管を通して体全体へ勢いよく送る。それから一瞬ゆるみ、再び血液で満ち、次の押し出しに備える。この縮みとゆるみの繰り返しが、鼓動として感じるものだ。血液は巧妙な道をたどる。肺から新鮮な酸素を体へ運び、それから今度は老廃物を運んで戻り、清められ酸素を満たし直してまた始める。走ったり運動したりすると、筋肉はより多くの酸素を要るので、心臓はそれを届けようと速く打つ。心臓は疲れ知らずのポンプで、命の源の血液を、人生の毎秒、静かに体中へ押し送っている。",
-        quiz: [
-          { q: "What is the heart's main job?", options: ["To act as a pump that pushes blood around the body", "To store food", "To make sounds for fun"], answer: 0 },
-          { q: "What does the blood carry to every part of the body?", options: ["Vital supplies, especially oxygen and food", "Only water", "Light"], answer: 0 },
-          { q: "Why does your heart beat faster when you exercise?", options: ["Your muscles need more oxygen, so it works harder to deliver it", "It is trying to rest", "Exercise has no effect on the heart"], answer: 0 }
         ]
       }
     ]
