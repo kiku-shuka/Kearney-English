@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-16",
+    passages: [
+      {
+        id: "d1216-1",
+        title: "What Is Marketing?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Many people think that marketing simply means advertising, the posters and videos that try to sell us things. But advertising is only one small part of a much bigger and more interesting idea. Marketing is everything a company does to understand its customers and bring them the right products in the right way.\n\nAt the heart of good marketing is a simple question: what do people actually want and need? Before a company even makes a product, smart marketers study their customers carefully. They try to understand people's problems, wishes, and habits. A company that truly understands its customers can create products that people really want, instead of guessing and hoping.\n\nMarketing involves several important decisions, often working together. First, there is the product itself: what to make, and how to make it useful and appealing. Second, there is the price: setting it at a level that is fair to customers yet allows the company to survive. Third, there is the place: making sure the product is available where customers can easily buy it. And finally, there is promotion, which includes advertising, telling people the product exists and why they might like it.\n\nGood marketing benefits customers too, not just companies. When a business listens carefully to what people need, it creates better products and makes them easier to find.\n\nSo marketing is far more than just advertisements. It is the whole art of understanding customers and connecting them with products that genuinely improve their lives. At its best, it is really about listening to people.",
+        summaryJa: "マーケティングとは何かについて。多くの人は、マーケティングとは単に広告、私たちに物を売ろうとするポスターや動画のことだと思っている。だが広告は、はるかに大きくより面白い考えの小さな一部にすぎない。マーケティングとは、会社が客を理解し、適切な商品を適切な仕方で届けるために行うすべてだ。良いマーケティングの中心には単純な問いがある。人々は実際、何を望み必要とするのか。会社が商品を作る前にさえ、賢いマーケターは客を注意深く研究する。人々の問題・願い・習慣を理解しようとする。客を真に理解する会社は、当て推量で望むのでなく、人々が本当に欲しがる商品を作れる。マーケティングは、しばしば協働するいくつかの重要な決定を含む。第一に商品そのもの。何を作り、どう役立ち魅力的にするか。第二に価格。客に公平でありながら会社が生き延びられる水準に設定する。第三に場所。客が容易に買える所で商品が手に入るようにする。そして最後に販促で、広告を含み、商品が存在すること、なぜ気に入るかもしれないかを人々に伝える。良いマーケティングは会社だけでなく客にも利益になる。会社が人々の必要を注意深く聞けば、より良い商品を作り、見つけやすくする。マーケティングは広告をはるかに超える。客を理解し、彼らの暮らしを真に良くする商品と結びつける技全体だ。最良のとき、それは実は人々に耳を傾けることだ。",
+        quiz: [
+          { q: "According to the passage, what is marketing?", options: ["Everything a company does to understand customers and bring them the right products", "Only the posters and videos that sell things", "A way to avoid customers"], answer: 0 },
+          { q: "What question is at the heart of good marketing?", options: ["What do people actually want and need?", "How can we ignore our customers?", "How can we make the ugliest product?"], answer: 0 },
+          { q: "Besides the product, what are other marketing decisions mentioned?", options: ["Price, place, and promotion", "Only the colour of the logo", "The names of the staff"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1216-2",
+        title: "How Does a Ballpoint Pen Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "The ballpoint pen is one of the most common objects in the world. We use them every day to write notes, sign our names, and jot down ideas, almost without thinking. Yet inside this simple, cheap tool is a clever piece of design that solved a problem which had troubled writers for centuries.\n\nBefore the ballpoint, people often wrote with fountain pens, which used thin, wet ink. This ink could smudge easily, leak, and take time to dry. The ballpoint pen was invented to fix these problems, and the secret to how it works is hidden right in its name: a tiny ball.\n\nAt the very tip of the pen is a very small metal ball, usually made of hard metal, that fits perfectly into a socket but can still roll freely. Inside the pen is a narrow tube filled with thick, oily ink. The bottom of this ink supply rests against the top of the little ball.\n\nHere is the clever part. As you move the pen across the paper, the ball rolls. As it rolls, its top side is coated with ink from the tube above, and then, as the ball turns, it carries that ink down and lays it onto the paper. The rolling ball acts both as a tip that spreads the ink smoothly and as a plug that stops the rest of the ink from leaking out.\n\nSo a ballpoint pen works thanks to a tiny rolling ball that picks up thick ink and smoothly deposits it onto the page, a small, brilliant invention we use every day.",
+        summaryJa: "ボールペンはどう働くのかについて。ボールペンは世界で最も一般的な品の一つだ。毎日、ほとんど考えずに、メモを書き、名前を署名し、思いつきを書き留めるのに使う。だがこの単純で安い道具の中には、何世紀も書く人を悩ませた問題を解決した、巧妙な設計の一片がある。ボールペンの前、人々はしばしば万年筆で書き、薄く濡れたインクを使った。このインクは簡単ににじみ、漏れ、乾くのに時間がかかった。ボールペンはこの問題を直すために発明され、その働きの秘密はまさにその名に隠れている。小さなボールだ。ペンのまさに先端に、たいてい硬い金属でできたとても小さな金属のボールがあり、受け口にぴたりとはまるが、なお自由に転がれる。ペンの中には、濃く油っぽいインクで満たされた細い管がある。このインクの供給の底が、小さなボールの上部に当たっている。ここが巧妙だ。ペンを紙の上で動かすと、ボールが転がる。転がると、その上側が上の管からインクで覆われ、それからボールが回ると、そのインクを下へ運び紙に乗せる。転がるボールは、インクを滑らかに広げる先端としても、残りのインクが漏れ出るのを止める栓としても働く。ボールペンは、濃いインクを拾い紙に滑らかに置く小さな転がるボールのおかげで働く。毎日使う、小さく見事な発明だ。",
+        quiz: [
+          { q: "What is at the very tip of a ballpoint pen?", options: ["A tiny metal ball that can roll freely", "A small brush", "A drop of water"], answer: 0 },
+          { q: "What kind of ink does a ballpoint pen use?", options: ["Thick, oily ink", "Thin, wet ink like a fountain pen", "No ink at all"], answer: 0 },
+          { q: "What two jobs does the rolling ball do?", options: ["Spreads the ink smoothly and plugs the tube so ink does not leak", "Cuts the paper and makes noise", "Heats the ink and dries the page"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1216-3",
+        title: "How Do Countries Work Together in Space?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Space is vast, mysterious, and incredibly difficult and expensive to reach. Exploring it is one of the greatest challenges humans have ever taken on. Because it is so hard, space has become a surprising and inspiring example of countries from all over the world working together, rather than apart.\n\nOne of the most famous examples is a large space station that orbits high above the Earth. This remarkable laboratory was not built by a single country. Instead, several nations, which do not always agree on other matters, joined together to build and run it. Astronauts from many different countries live and work on it side by side, carrying out scientific experiments that benefit everyone.\n\nCountries have also agreed on important rules for space. Long ago, the nations of the world agreed that space does not belong to any single country. No nation can claim the Moon or a planet as its own. Space, they agreed, should be explored peacefully, for the good of all humankind.\n\nThis cooperation makes great sense. Sharing the enormous costs and risks allows countries to achieve things in space that would be too difficult for any one of them alone. By combining their best scientists, money, and ideas, nations can reach further than they ever could by themselves.\n\nOf course, countries also compete in space, and not everything is shared. But the spirit of cooperation remains strong.\n\nSo in the challenge of space, we see humanity at some of its best, different nations looking up at the same stars and choosing to reach them together.",
+        summaryJa: "国々は宇宙でどう協力するのかについて。宇宙は広大で、神秘的で、到達するのが信じがたく難しく費用がかかる。それを探ることは、人間が引き受けた最大の挑戦の一つだ。あまりに難しいので、宇宙は、世界中の国々が離れてでなく共に働く、意外で心を鼓舞する例になった。最も有名な例の一つは、地球のはるか上を回る大きな宇宙ステーションだ。この注目すべき実験室は、一国で造られたのではない。代わりに、他の事柄では常に一致するわけではないいくつもの国が、力を合わせて造り運営した。多くの異なる国からの宇宙飛行士が、並んでそこで暮らし働き、皆の利益になる科学実験を行う。国々は宇宙の重要な規則にも合意した。昔、世界の国々は、宇宙はどの一国にも属さないと合意した。どの国も月や惑星を自国のものと主張できない。宇宙は、全人類の善のために、平和に探られるべきだと合意した。この協力は大いに理にかなう。莫大な費用と危険を分かち合うことで、国々はどの一国だけでは難しすぎることを宇宙で達成できる。最良の科学者・お金・考えを合わせることで、国々は単独でなれるよりはるかに遠くへ届ける。もちろん、国々は宇宙で競いもし、すべてが共有されるわけではない。だが協力の精神は強いままだ。宇宙の挑戦に、私たちは人類の最良の姿の一端を見る。異なる国々が同じ星々を見上げ、共にそこへ届こうと選ぶ姿だ。",
+        quiz: [
+          { q: "Why has space become an example of countries working together?", options: ["It is so hard and expensive that sharing costs and risks makes sense", "It is very cheap and easy", "One country owns all of space"], answer: 0 },
+          { q: "What did nations long ago agree about space?", options: ["Space does not belong to any single country and should be explored peacefully", "The first country there owns the Moon", "No one may ever go to space"], answer: 0 },
+          { q: "What is one benefit of combining scientists, money, and ideas?", options: ["Nations can reach further than any one of them could alone", "It makes space travel impossible", "It keeps all the knowledge secret"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1216-4",
+        title: "Shodo: The Art of Japanese Calligraphy",
+        level: "★★☆",
+        genre: "日本",
+        text: "In most of the world, handwriting is simply a practical way to record words. But in Japan, writing can also be a respected and beautiful art form. This art of writing is called shodo, which means \"the way of writing,\" and it turns simple characters into works of graceful, living beauty.\n\nTo practise shodo, an artist uses a few traditional tools: a soft brush, a stick of black ink, a stone to grind the ink with water, and special paper. The writer dips the brush in ink and then, in one flowing motion, paints the characters onto the paper. Unlike typing or ordinary writing, each stroke must be made with care, confidence, and the right amount of ink and pressure.\n\nWhat makes shodo an art is that a single character can be written in countless different ways. The thickness of the lines, the speed of the brush, the balance of the shapes, all of these express the feeling and spirit of the writer at that moment. A master can make a character look powerful, gentle, or full of energy. Importantly, a stroke cannot be fixed or painted over, so each work captures a single, unrepeatable moment.\n\nShodo is still widely taught and practised in Japan. Many children learn it at school, and it is a popular tradition to write one's hopes for the new year in beautiful calligraphy.\n\nSo shodo is far more than neat handwriting. It is a quiet, disciplined art in which a brush, ink, and a calm mind turn simple words into something beautiful.",
+        summaryJa: "書道、日本の書の芸術について。世界の多くで、手書きは単に言葉を記録する実用的な方法だ。だが日本では、書くことは敬われる美しい芸術の形にもなりうる。この書く芸術を書道といい、「書く道」を意味し、単純な文字を優美で生き生きとした美の作品に変える。書道を行うには、芸術家はいくつかの伝統的な道具を使う。柔らかい筆、黒い墨の棒、水で墨をする硯、そして特別な紙だ。書き手は筆を墨に浸し、それから一つの流れる動きで、文字を紙に描く。打つことや普通の書くことと違い、各画は、心遣い・自信・適切な量の墨と筆圧で行われねばならない。書道を芸術にするのは、一つの文字が数えきれぬ異なる仕方で書けることだ。線の太さ、筆の速さ、形の均衡、これらすべてが、その瞬間の書き手の気持ちと精神を表す。達人は文字を、力強く、やさしく、あるいは活力に満ちて見せられる。重要なことに、画は直したり塗り重ねたりできないので、各作品は一つの、繰り返せない瞬間を捉える。書道は日本で今も広く教えられ行われる。多くの子どもが学校で学び、新年の願いを美しい書で書くのは人気の伝統だ。書道はきれいな手書きをはるかに超える。筆・墨・静かな心が単純な言葉を美しい何かに変える、静かで鍛錬された芸術だ。",
+        quiz: [
+          { q: "What does the word 'shodo' mean?", options: ["The way of writing", "The art of cooking", "The sound of music"], answer: 0 },
+          { q: "What makes shodo an art?", options: ["A single character can be written in countless ways that express the writer's spirit", "Every character must look exactly the same", "It uses a computer to print letters"], answer: 0 },
+          { q: "Why does each work capture a single, unrepeatable moment?", options: ["A stroke cannot be fixed or painted over", "The paper disappears at once", "The ink never dries"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1216-5",
+        title: "Why Do Cats Purr?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Anyone who has stroked a happy, relaxed cat knows the gentle, rumbling sound it makes: the purr. It is one of the most soothing sounds in the animal world, and we usually think of it as a clear sign that a cat is content. But how does a cat actually make this sound, and does purring really only mean happiness?\n\nFirst, how is a purr made? For a long time this was a mystery, but scientists now believe the sound comes from the cat's voice box, in the throat. Special muscles there vibrate very quickly, opening and closing the space through which the cat breathes. As air passes in and out over these fast-moving muscles, it creates the familiar rumbling sound, both as the cat breathes in and as it breathes out. That is why a purr can seem almost continuous.\n\nFor a long time, people assumed cats purr only when they are happy, and this is often true. A cat purring on your lap is usually a contented cat. But the full story is more surprising. Cats also sometimes purr when they are frightened, unwell, or in pain.\n\nWhy would they do this? Scientists think that purring may also be a way for a cat to calm and comfort itself during stressful times. Some even believe the gentle vibrations might help the cat's body to heal.\n\nSo a cat's purr is more complex than it seems. It is usually a sound of happiness, but it can also be a cat's own quiet way of soothing and healing itself.",
+        summaryJa: "なぜ猫はのどを鳴らすのかについて。幸せでくつろいだ猫をなでたことのある人なら、その出すやさしくゴロゴロ鳴る音を知っている。のどを鳴らす音だ。動物の世界で最も心を和ませる音の一つで、たいてい猫が満ち足りている明らかなしるしと考える。だが猫は実際どうやってこの音を出すのか、そしてのどを鳴らすのは本当に幸せだけを意味するのか。まず、のどの音はどう作られるのか。長い間これは謎だったが、科学者は今、音は猫の喉の声帯から来ると考える。そこの特別な筋肉が非常に速く振動し、猫が呼吸する空間を開いたり閉じたりする。この速く動く筋肉の上を空気が出入りすると、あの聞き慣れたゴロゴロ音を作る。猫が息を吸うときも吐くときもだ。だからのどの音はほとんど途切れないように思える。長い間、人々は猫は幸せなときだけのどを鳴らすと思い込み、これはしばしば本当だ。膝の上でのどを鳴らす猫はたいてい満ち足りた猫だ。だが全体の話はもっと意外だ。猫は怖がっているとき、具合が悪いとき、痛いときにも、時にのどを鳴らす。なぜそうするのか。科学者は、のどを鳴らすことは、つらい時に猫が自分を落ち着かせ慰める方法でもあるかもしれないと考える。やさしい振動が猫の体を癒す助けになるかもしれないと信じる人さえいる。猫ののどの音は見かけより複雑だ。たいてい幸せの音だが、猫自身が静かに自分を和らげ癒す方法でもありうる。",
+        quiz: [
+          { q: "Where do scientists believe the purring sound comes from?", options: ["Fast-vibrating muscles in the cat's voice box", "The cat's tail", "The cat's stomach only"], answer: 0 },
+          { q: "Why can a purr seem almost continuous?", options: ["It is made both as the cat breathes in and as it breathes out", "The cat never stops to breathe", "It is a recording"], answer: 0 },
+          { q: "Besides happiness, when else might a cat purr?", options: ["When it is frightened, unwell, or in pain, possibly to comfort itself", "Only when it is asleep", "Never for any other reason"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-15",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Where does the salt in the sea originally come from?", options: ["Minerals and salts that rain dissolves from rocks and soil on land", "Salt factories under the sea", "Fish that make salt"], answer: 0 },
           { q: "How does the salt reach the sea?", options: ["Rivers carry the dissolved minerals down to the sea", "It falls directly from clouds as salt", "People pour it in"], answer: 0 },
           { q: "Why does the salt stay in the sea when water evaporates?", options: ["When water evaporates, it leaves its salt behind", "The salt evaporates first", "The salt turns into water"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-09",
-    passages: [
-      {
-        id: "d1209-1",
-        title: "What Is a Budget?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Imagine you receive some money at the start of the month. You have many things you would like to do with it: pay for food and travel, buy a gift, save a little, and perhaps enjoy a treat. How do you make sure the money lasts and is used wisely? The answer is to make a budget, one of the most useful tools in both business and everyday life.\n\nA budget is simply a plan for your money. It looks at two things: how much money is coming in, called income, and how much is going out, called expenses. By writing these down and comparing them, a budget helps you decide in advance how your money will be used.\n\nMaking a budget is helpful for several reasons. First, it stops you from spending more than you have, which can lead to debt and worry. Second, it helps you plan for the future, by setting aside money for big goals, such as a holiday or a new computer. Third, it shows you clearly where your money is actually going, which can be surprising.\n\nCompanies use budgets too, but on a much larger scale. A business must plan carefully how much it will spend on wages, materials, and rent, and make sure its income will cover these costs.\n\nA good budget is not about never spending; it is about spending with a plan.\n\nSo a budget is a simple but powerful map for your money. By planning where it goes, you stay in control, avoid trouble, and move steadily towards the things you truly want.",
-        summaryJa: "予算とは何かについて。月の初めにいくらかお金を受け取ると想像しよう。それでやりたいことは多い。食費や交通費を払い、贈り物を買い、少し貯め、おそらくごほうびも楽しむ。どうやってお金を長持ちさせ、賢く使えるようにするか。答えは予算を立てることで、商いと日常の両方で最も役立つ道具の一つだ。予算とは単に、お金の計画だ。二つのことを見る。入ってくるお金、収入と、出ていくお金、支出だ。これらを書き出して比べることで、予算はお金をどう使うか前もって決める助けになる。予算を立てるのはいくつかの理由で役立つ。第一に、持っている以上に使うのを止め、借金や心配につながるのを防ぐ。第二に、休暇や新しい計算機など大きな目標のためにお金を取り分け、将来に備える助けになる。第三に、お金が実際どこへ行っているかをはっきり示し、それは驚きでありうる。会社も予算を使うが、ずっと大きな規模で。商いは賃金・材料・家賃にいくら使うか慎重に計画し、収入がこの費用を賄うようにせねばならない。よい予算は決して使わないことではなく、計画を持って使うことだ。予算はお金の単純だが強力な地図だ。どこへ行くか計画することで、主導権を保ち、困難を避け、本当に望むものへ着実に進める。",
-        quiz: [
-          { q: "What is a budget?", options: ["A plan for your money, comparing income and expenses", "A kind of bank building", "A tax on shopping"], answer: 0 },
-          { q: "What are the two things a budget looks at?", options: ["Income (money coming in) and expenses (money going out)", "The weather and the time", "Colours and shapes"], answer: 0 },
-          { q: "According to the passage, what is a good budget about?", options: ["Spending with a plan, not never spending", "Never spending any money at all", "Spending everything at once"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1209-2",
-        title: "How Does a Lightbulb Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "With the simple flick of a switch, a dark room fills with light. We do it so often that we never stop to think about it. But how does a small glass bulb turn invisible electricity into bright, useful light? The answer depends on the kind of bulb, and the story begins with the older, traditional type.\n\nAn old-fashioned lightbulb works using heat. Inside the glass bulb is a very thin coil of metal wire, called a filament. When you switch on the light, electricity is forced to flow through this thin filament. Because the wire is so thin, the electricity struggles to pass through it, and this struggle makes the filament extremely hot, so hot that it glows brightly, giving off light. It is the same reason that metal glows red when it is heated in a fire.\n\nThere is one problem: making light this way also makes a great deal of heat, which wastes energy. For this reason, these bulbs have largely been replaced by a much better modern invention: the LED.\n\nAn LED, which stands for light-emitting diode, is very different. Instead of heating a wire, it is a special material that produces light directly from electricity, with very little heat. This makes LEDs far more efficient. They use only a small amount of electricity and can last for many years.\n\nSo a lightbulb turns electricity into light, either by heating a wire until it glows, or, in modern bulbs, by cleverly making light directly, saving energy as it brightens our homes.",
-        summaryJa: "電球はどう働くのかについて。スイッチをさっと入れるだけで、暗い部屋が光で満ちる。あまりによくするので、考えて立ち止まることがない。だが小さなガラスの球は、どうやって目に見えない電気を明るく役立つ光に変えるのか。答えは電球の種類による。物語は古い伝統的な型から始まる。昔ながらの電球は熱を使って働く。ガラスの球の中には、フィラメントと呼ばれるとても細い金属線のコイルがある。明かりを点けると、電気がこの細いフィラメントを流れるよう強いられる。線がとても細いので、電気は通り抜けるのに苦労し、この苦労がフィラメントを非常に熱くする。明るく光るほど熱く、光を放つ。金属が火で熱せられると赤く光るのと同じ理由だ。一つ問題がある。この方法で光を作ると大量の熱も作り、エネルギーを無駄にする。このため、この電球はずっと優れた現代の発明、LEDにほぼ置き換えられた。LED、発光ダイオードの略は、まったく違う。線を熱する代わりに、電気からほとんど熱なしに直接光を生む特別な材料だ。これはLEDをはるかに効率的にする。わずかな電気しか使わず、何年も持つ。電球は電気を光に変える。線を光るまで熱するか、現代の電球では巧妙に直接光を作り、家を明るくしながらエネルギーを省く。",
-        quiz: [
-          { q: "How does an old-fashioned lightbulb make light?", options: ["Electricity heats a thin filament until it glows", "It burns oil quietly", "It uses moonlight"], answer: 0 },
-          { q: "Why does the thin filament get so hot?", options: ["The electricity struggles to pass through the thin wire", "It is near a fire", "It is filled with hot water"], answer: 0 },
-          { q: "Why are LEDs better than old bulbs?", options: ["They make light with very little heat, so they use less energy", "They are much hotter", "They never give any light"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1209-3",
-        title: "Why Does Each Country Have Its Own Money?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "If you travel from one country to another, you quickly notice something interesting: the money changes. In Japan, people pay with yen; in the United States, with dollars; across much of Europe, with euros. There are many different kinds of money, called currencies, around the world. But why doesn't everyone just use the same money, and what happens when currencies meet?\n\nEach country usually has its own currency because money is closely tied to a nation's government and economy. A country controls its own currency, which lets it manage its economy in its own way. This independence is important to most nations, which is why separate currencies have remained common.\n\nBut this creates a question: if an American company wants to buy goods from Japan, the Japanese seller wants yen, not dollars. So the money must be exchanged. This is done at a price called the exchange rate, which tells you how much of one currency you get for another.\n\nHere is the interesting part: exchange rates are always changing. Depending on how well a country's economy is doing and how much people want its currency, its value rises and falls against others. One day a dollar might buy a certain number of yen; a month later, a little more or less.\n\nThese rates matter hugely for trade and travel. They affect the price of everything bought and sold between countries.\n\nSo different currencies exist because each nation keeps control of its own money, and exchange rates are the ever-shifting bridges that connect them.",
-        summaryJa: "なぜ各国は独自のお金を持つのかについて。ある国から別の国へ旅すると、すぐ面白いことに気づく。お金が変わる。日本では円で払い、アメリカではドルで、ヨーロッパの多くではユーロで払う。世界には通貨と呼ばれる、多くの異なる種類のお金がある。だがなぜ皆が同じお金を使わないのか、通貨が出会うと何が起こるのか。各国がたいてい独自の通貨を持つのは、お金が国の政府や経済と密に結びつくからだ。国は自国の通貨を管理し、それにより自国のやり方で経済を運営できる。この独立は多くの国に重要で、だから別々の通貨が一般的であり続けてきた。だがこれは問いを生む。アメリカの会社が日本から品を買いたいなら、日本の売り手はドルでなく円を望む。だからお金は交換されねばならない。これは為替相場と呼ばれる価格で行われ、一つの通貨で他の通貨がどれだけ得られるかを示す。ここが面白い。為替相場は常に変わっている。国の経済がどれだけ好調か、人々がその通貨をどれだけ望むかによって、その価値は他に対して上下する。ある日は一ドルで一定の円が買え、一か月後には少し多く、または少なく買える。この相場は貿易と旅行にとって非常に重要だ。国々の間で売買されるすべての値段に影響する。異なる通貨があるのは、各国が自国のお金の管理を保つからで、為替相場はそれらをつなぐ、絶えず変わる橋だ。",
-        quiz: [
-          { q: "Why does each country usually have its own currency?", options: ["Money is closely tied to a nation's government and economy, which it wants to control", "Because other money is illegal everywhere", "To make travel impossible"], answer: 0 },
-          { q: "What is the 'exchange rate'?", options: ["The price telling you how much of one currency you get for another", "A kind of tax on food", "The speed of a train"], answer: 0 },
-          { q: "What is true about exchange rates?", options: ["They are always changing as economies and demand change", "They never change", "They are the same for every country"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1209-4",
-        title: "Furoshiki: The Japanese Wrapping Cloth",
-        level: "★★☆",
-        genre: "日本",
-        text: "In Japan, there is a simple object that is clever, beautiful, and kind to the environment, all at the same time. It is just a square piece of cloth, often decorated with lovely patterns, called a furoshiki. For hundreds of years, people have used the furoshiki to wrap and carry all sorts of things, and today it is admired as a wonderfully useful idea.\n\nSo what can you do with a simple square of cloth? The answer is: a surprising amount. By folding and tying it in different ways, a furoshiki can be turned into a wrapping for a gift, a bag to carry books or shopping, a cover for a lunch box, or a way to carry a bottle. The same cloth can be used again and again, in countless different shapes.\n\nThe furoshiki has a long history. Its name comes from its early use around the bath, but over time it became an everyday tool for carrying belongings, long before modern bags and paper wrapping existed.\n\nToday, the furoshiki is enjoying new popularity, and it is easy to see why. In a world worried about waste, a furoshiki is a perfect answer. Instead of using paper and plastic that are thrown away, a person can wrap a gift in a beautiful cloth that becomes part of the present, or carry their shopping in a cloth they use for years.\n\nSo the furoshiki is a beautiful example of simple, clever design. One plain square of cloth, folded with a little skill, becomes endlessly useful.",
-        summaryJa: "風呂敷、日本の包み布について。日本には、巧妙で、美しく、環境にやさしい、それをすべて同時に備えた単純な品がある。ただの四角い布で、しばしば美しい模様で飾られ、風呂敷と呼ばれる。何百年もの間、人々は風呂敷であらゆる物を包み運んできた。今日それは、素晴らしく役立つ考えとして称賛される。では単純な四角い布で何ができるのか。答えは、驚くほど多く、だ。異なる仕方で折り結ぶことで、風呂敷は贈り物の包み、本や買い物を運ぶ袋、弁当箱の覆い、瓶を運ぶ方法になる。同じ布が、数えきれぬ異なる形で、何度も使える。風呂敷は長い歴史を持つ。その名は風呂の周りでの初期の使い方から来るが、時とともに、現代の袋や紙の包装がずっと前に存在する前から、持ち物を運ぶ日常の道具になった。今日、風呂敷は新たな人気を楽しんでおり、理由は分かりやすい。無駄を心配する世界で、風呂敷は完璧な答えだ。捨てられる紙やプラスチックを使う代わりに、贈り物の一部になる美しい布で包んだり、何年も使う布で買い物を運んだりできる。風呂敷は単純で巧妙な意匠の美しい例だ。一枚の無地の四角い布が、少しの技で折られ、限りなく役立つものになる。",
-        quiz: [
-          { q: "What is a furoshiki?", options: ["A square piece of cloth used to wrap and carry things", "A type of Japanese food", "A musical instrument"], answer: 0 },
-          { q: "What can a furoshiki be turned into?", options: ["A gift wrapping, a bag, a lunch-box cover, or a bottle carrier", "A pair of shoes", "A window"], answer: 0 },
-          { q: "Why is the furoshiki popular again today?", options: ["It can be reused, unlike paper and plastic that are thrown away", "It can only be used once", "It is made of metal"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1209-5",
-        title: "How Do Bees Make Honey?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Honey is one of nature's sweetest gifts, a golden, sticky treat that we love to eat. But have you ever wondered where it really comes from, and how tiny honeybees manage to make it? The process is a remarkable example of teamwork and natural chemistry.\n\nIt all begins with flowers. Honeybees fly from flower to flower, collecting a sweet liquid called nectar, which the flowers produce. A bee sucks up the nectar and stores it in a special pouch inside its body, a kind of honey stomach. When the bee is full, it flies back to the hive.\n\nBack at the hive, the magic continues. The bee passes the nectar to other worker bees. As they pass it along and work on it, the nectar slowly changes, becoming thicker and richer. The bees then place this liquid into the little six-sided wax cells of the honeycomb.\n\nBut the nectar is still too watery to be honey. So the bees do something clever: they beat their wings fast, fanning the honeycomb with air to dry out the extra water. Slowly, the thin nectar becomes thick, sweet honey. Finally, the bees seal each full cell with a cap of wax, saving the honey as food for the whole colony, especially for winter.\n\nBees make far more honey than they need, which is why people can carefully collect some to enjoy.\n\nSo honey is really flower nectar, gathered and transformed by thousands of busy bees working together. Every spoonful is the product of countless tiny journeys between the flowers and the hive.",
-        summaryJa: "ミツバチはどうやって蜂蜜を作るのかについて。蜂蜜は自然の最も甘い贈り物の一つ、私たちが食べるのを好む黄金色の粘つくごちそうだ。だがそれが本当はどこから来て、小さなミツバチがどうやって作るのか、不思議に思ったことはあるだろうか。この過程は、連携と自然の化学の見事な例だ。すべては花から始まる。ミツバチは花から花へ飛び、花が作る蜜という甘い液体を集める。ハチは蜜を吸い上げ、体の中の特別な袋、一種の蜜胃に蓄える。いっぱいになると、ハチは巣へ飛んで戻る。巣に戻ると、魔法が続く。ハチは蜜を他の働きバチに渡す。渡し合い手を加えるうち、蜜はゆっくり変わり、より濃く豊かになる。ハチはそれからこの液体を、蜂の巣の小さな六角形の蝋の房に入れる。だが蜜はまだ蜂蜜になるには水っぽすぎる。そこでハチは巧妙なことをする。翼を速く動かし、蜂の巣に空気を送って余分な水を乾かす。ゆっくり、薄い蜜は濃く甘い蜂蜜になる。最後にハチは満ちた房を一つずつ蝋の蓋で封じ、群れ全体の、とりわけ冬の食料として蜂蜜を蓄える。ハチは必要よりずっと多くの蜂蜜を作り、だから人は一部を注意深く集めて楽しめる。蜂蜜は実は花の蜜で、何千もの忙しいハチが共に働いて集め変えたものだ。ひとさじひとさじが、花と巣の間の数えきれぬ小さな旅の産物だ。",
-        quiz: [
-          { q: "What do bees collect from flowers to make honey?", options: ["A sweet liquid called nectar", "Small stones", "Leaves"], answer: 0 },
-          { q: "Why do the bees beat their wings over the honeycomb?", options: ["To fan it with air and dry out the extra water", "To cool themselves down only", "To scare away other animals"], answer: 0 },
-          { q: "Why can people collect some honey?", options: ["Bees make far more honey than they need", "Bees cannot eat honey", "Honey is useless to bees"], answer: 0 }
         ]
       }
     ]
