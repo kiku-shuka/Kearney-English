@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-17",
+    passages: [
+      {
+        id: "d1217-1",
+        title: "What Is Investing?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Most people know that it is wise to save money, to keep it safe for the future. But money that simply sits in a box does not grow; in fact, over many years, rising prices can slowly make it worth less. This is where another powerful idea comes in: investing. Investing is a way of making your money work for you, so that it can grow over time.\n\nWhen you invest, you use your money to buy something that you hope will become more valuable, or that will earn you more money, in the future. For example, a person might invest by buying a small share of a company. If the company does well and grows, the value of their share grows too, and they can later sell it for more than they paid.\n\nPeople invest in many different things, such as parts of companies, property, or even their own education and skills, which can help them earn more.\n\nHowever, investing is different from saving in one important way: it involves risk. While savings in a bank are usually very safe, an investment can go down in value as well as up. The company you invested in might do badly. This is the trade-off: investing offers the chance of greater growth, but with more risk.\n\nBecause of this, wise investors are careful. They learn before they invest, and they often spread their money across several different things, so that one failure does not cost them everything.\n\nSo investing is putting your money to work, accepting some risk in the hope of greater reward over time.",
+        summaryJa: "投資とは何かについて。ほとんどの人は、お金を貯めるのが賢いと知っている。将来のために安全に保つためだ。だが単に箱に入っているお金は増えない。実際、長い年月をかけ、物価の上昇がゆっくりその価値を下げうる。ここで別の強力な考えが登場する。投資だ。投資は、お金に自分のために働いてもらい、時とともに増やせるようにする方法だ。投資するとき、将来より価値が高くなる、あるいはより多くのお金を稼いでくれると期待するものを、お金を使って買う。例えば、会社の小さな持ち分を買って投資するかもしれない。会社がうまくいって成長すれば、持ち分の価値も増え、後で払ったより高く売れる。人々は、会社の一部、不動産、さらには自分の教育や技能など、多くの異なるものに投資する。技能は、より多く稼ぐ助けになりうる。だが投資は一つの重要な点で貯蓄と違う。危険を伴う。銀行の貯蓄はたいていとても安全だが、投資は価値が上がるだけでなく下がりもしうる。投資した会社がうまくいかないかもしれない。これが引き換えだ。投資はより大きな成長の機会を与えるが、より多くの危険を伴う。このため、賢い投資家は慎重だ。投資の前に学び、しばしばお金をいくつかの異なるものに分け、一つの失敗ですべてを失わないようにする。投資は、お金を働かせ、時とともにより大きな報酬を望んでいくらかの危険を受け入れることだ。",
+        quiz: [
+          { q: "What is investing?", options: ["Using your money to buy something you hope will grow in value over time", "Hiding money in a box forever", "Giving all your money away"], answer: 0 },
+          { q: "How is investing different from saving?", options: ["Investing involves risk; its value can go down as well as up", "Investing is always completely safe", "Saving can never keep money safe"], answer: 0 },
+          { q: "Why do wise investors often spread their money across several things?", options: ["So that one failure does not cost them everything", "To make investing more dangerous", "Because it is required by law"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1217-2",
+        title: "How Does GPS Know Where You Are?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "When you open a map on your phone, a little blue dot appears, showing almost exactly where you are standing on the Earth. Your phone can guide you through a strange city, turn by turn, without ever getting lost. This seemingly magical ability comes from a system called GPS. But how can a small phone know its position so precisely, anywhere in the world?\n\nThe answer lies far above your head. High up in space, a group of special satellites is constantly circling the Earth. Each of these satellites does one simple thing: it continuously sends out a radio signal, like a tiny voice announcing the exact time and its own position in space.\n\nYour phone listens for these signals. Because the satellites are so far away, the signals take a tiny amount of time to travel down to your phone. By measuring exactly how long each signal took to arrive, your phone can work out how far away each satellite is.\n\nHere is the clever part. Knowing the distance to just one satellite is not enough, but if your phone can hear signals from several satellites at once, it can combine all this information. By working out its distance from four or more satellites, your phone can calculate its one exact position on the Earth where all those distances agree.\n\nAll of this happens in an instant, again and again, which is how the blue dot can follow you as you move.\n\nSo GPS works by timing signals from satellites in space, letting your phone pinpoint exactly where you are.",
+        summaryJa: "GPSはどうやって現在地を知るのかについて。電話で地図を開くと、小さな青い点が現れ、地球上で自分が立っているほぼ正確な場所を示す。電話は、決して迷わず、見知らぬ街を曲がり角ごとに案内できる。この一見魔法のような能力は、GPSという仕組みから来る。だが小さな電話は、世界のどこでも、どうやってそれほど正確に位置を知れるのか。答えは頭上はるかにある。宇宙の高い所で、特別な衛星の一群が絶えず地球を回っている。この各衛星は一つの単純なことをする。絶えず電波の信号を送り出す。正確な時刻と宇宙での自らの位置を告げる小さな声のように。あなたの電話はこの信号を聴く。衛星はとても遠いので、信号が電話まで降りてくるのにわずかな時間がかかる。各信号が届くのにちょうどどれだけかかったか測ることで、電話は各衛星がどれだけ遠いか割り出せる。ここが巧妙だ。一つの衛星までの距離を知るだけでは足りないが、電話が一度に複数の衛星からの信号を聴ければ、このすべての情報を合わせられる。四つ以上の衛星からの距離を割り出すことで、電話は、そのすべての距離が一致する地球上の一つの正確な位置を計算できる。これらすべてが一瞬で、何度も起こり、だから青い点は動くあなたを追える。GPSは宇宙の衛星からの信号の時間を測って働き、電話に現在地を正確に突き止めさせる。",
+        quiz: [
+          { q: "What does each GPS satellite continuously do?", options: ["Send out a radio signal with the exact time and its position", "Take photographs of people", "Make phone calls"], answer: 0 },
+          { q: "How does your phone work out how far away a satellite is?", options: ["By measuring how long the signal took to arrive", "By guessing randomly", "By weighing the satellite"], answer: 0 },
+          { q: "Why does your phone need signals from several satellites?", options: ["To combine the distances and calculate its one exact position", "One satellite is too heavy", "To make the map colourful"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1217-3",
+        title: "Why Does Every Country Have a Flag?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "At sporting events, outside government buildings, and at great international meetings, you will always see them: flags. Every country in the world has its own flag, a piece of coloured cloth with a unique design. These simple objects are taken very seriously by nations. But why does every country feel the need to have one, and why do flags matter so much?\n\nA flag is, above all, a symbol. In a single, simple design, it is meant to stand for an entire nation: its people, its history, and the values it holds dear. The colours and shapes on a flag are rarely chosen by accident. They often represent important things, such as the land, the sea, peace, courage, or events from the country's past. In this way, a whole nation's story can be captured in one piece of cloth.\n\nFlags are also powerful because they are instantly recognisable. A flag allows a country to represent itself clearly to the rest of the world without any words, which is useful in a world of many languages. This is why, at the United Nations or the Olympic Games, each country is shown by its flag.\n\nPerhaps most importantly, a flag creates a feeling of belonging and unity. When people see their flag, it can remind them that they are part of something larger than themselves, sharing a home with millions of others.\n\nSo a flag is far more than coloured cloth. It is a nation's face to the world, and a powerful symbol of the shared identity of its people.",
+        summaryJa: "なぜどの国にも国旗があるのかについて。スポーツの催し、政府の建物の外、大きな国際会議で、必ずそれを目にする。旗だ。世界のどの国も、独自の意匠を持つ色のついた布、自国の旗を持つ。この単純な品は国々にとても真剣に扱われる。だがなぜどの国も一つ持つ必要を感じ、なぜ旗はそれほど大切なのか。旗は何より象徴だ。一つの単純な意匠で、国全体、つまりその人々・歴史・大切にする価値を表すことを意図する。旗の色や形は偶然に選ばれることはめったにない。しばしば重要なもの、例えば大地・海・平和・勇気・国の過去の出来事などを表す。こうして国全体の物語が一枚の布に捉えられる。旗は即座に見分けられるので強力でもある。旗は、言葉なしに、国が世界の他に自らをはっきり表せるようにし、多くの言語のある世界で役立つ。だから国際連合やオリンピックで、各国は旗で示される。おそらく最も重要なのは、旗が帰属と結束の感覚を作ることだ。人々は自分の旗を見ると、自分より大きな何かの一部であり、何百万もの他の人と故郷を分かち合っていると思い出せる。旗は色のついた布をはるかに超える。世界への国の顔であり、その人々の共有する独自性の強力な象徴だ。",
+        quiz: [
+          { q: "What is a flag, above all?", options: ["A symbol that stands for an entire nation, its people, history, and values", "A piece of clothing to wear", "A kind of map"], answer: 0 },
+          { q: "Why are the colours and shapes on a flag important?", options: ["They often represent things like the land, sea, peace, or the country's past", "They are always chosen by accident", "They mean nothing at all"], answer: 0 },
+          { q: "Why are flags useful at the United Nations or the Olympics?", options: ["Each country can represent itself clearly without words, in a world of many languages", "They keep the buildings warm", "They replace all the athletes"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1217-4",
+        title: "Bonsai: The Art of Miniature Trees",
+        level: "★★☆",
+        genre: "日本",
+        text: "Imagine a tree, perhaps a pine or a maple, perfectly formed with a thick trunk, spreading branches, and a graceful shape, yet small enough to sit on a table in a shallow pot. This is a bonsai, a living tree kept in miniature. It is one of Japan's most admired and patient art forms.\n\nThe word bonsai means, roughly, \"planted in a pot.\" The goal of bonsai is not to create a sickly, stunted plant, but a healthy, tiny tree that looks like a beautiful, full-grown tree in nature, only in miniature. A good bonsai can make you feel as if you are looking at a majestic old tree on a distant mountain, shrunk down to the size of your hands.\n\nCreating a bonsai takes great skill and, above all, patience. The artist carefully controls the tree's growth over many years. They trim the branches and leaves, and they may gently bend the trunk into a pleasing shape, all to guide the little tree as it grows. A single bonsai can be cared for over many decades.\n\nIn fact, some famous bonsai trees are hundreds of years old. They are passed down carefully from one generation to the next, like treasured family heirlooms, each keeper adding to a story far longer than their own life.\n\nSo a bonsai is a beautiful meeting of nature and human care. It teaches patience and a deep respect for living things, capturing the grandeur of a mighty tree in a small, peaceful form.",
+        summaryJa: "盆栽、小さな木の芸術について。木、おそらく松か楓を思い浮かべよう。太い幹、広がる枝、優美な形で完璧に整いながら、浅い鉢で卓に乗るほど小さい。これが盆栽、小さく保たれた生きた木だ。日本の最も称賛される忍耐強い芸術の形の一つだ。盆栽という語は、おおよそ「鉢に植えられた」を意味する。盆栽の目的は、病弱で発育の悪い植物を作ることでなく、自然の美しく成長しきった木のように見える、ただ小さいだけの、健康で小さな木を作ることだ。良い盆栽は、遠い山の雄大な老木を、手のひらの大きさに縮めて見ているように感じさせられる。盆栽を作るには大きな技と、何より忍耐が要る。芸術家は何年もかけて木の成長を注意深く制御する。枝や葉を刈り込み、幹をやさしく好ましい形に曲げるかもしれない。すべて、小さな木が育つのを導くためだ。一つの盆栽は何十年もかけて世話されうる。実際、有名な盆栽の木には数百年のものもある。大切な家宝のように、一世代から次へ注意深く受け継がれ、各世話人が自分の人生よりはるかに長い物語に加えていく。盆栽は自然と人間の心遣いの美しい出会いだ。忍耐と生き物への深い敬意を教え、力強い木の雄大さを小さく穏やかな形に捉える。",
+        quiz: [
+          { q: "What is a bonsai?", options: ["A healthy, living tree kept in miniature in a shallow pot", "A painting of a tree", "A sickly, dying plant"], answer: 0 },
+          { q: "What does creating a bonsai require, above all?", options: ["Great skill and patience over many years", "A single afternoon", "A very large garden"], answer: 0 },
+          { q: "What is said about some famous bonsai trees?", options: ["They are hundreds of years old and passed down through generations", "They are thrown away after a week", "They are made of plastic"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1217-5",
+        title: "How Do Spiders Make Their Webs?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "On a cool morning, you might spot a spider's web covered in dew, glittering like a tiny net of jewels. These delicate, beautiful structures are not just lovely to look at; they are clever traps, built by spiders to catch their food. But how does a small spider create such a complex and perfect web?\n\nThe secret is a remarkable material called silk, which the spider makes inside its own body. At the back of its body are special organs that produce liquid silk. As the spider pulls this liquid out through tiny openings, it hardens into a fine, solid thread. Spider silk is astonishing: for its weight, it is incredibly strong, stronger even than steel of the same thickness, and yet it can also stretch.\n\nTo build a typical round web, the spider works in careful stages. First, it makes a strong outer frame and lays down lines that reach into the centre like the spokes of a wheel. These first threads are dry and strong, acting as the web's skeleton.\n\nThen comes the clever final step. The spider adds a spiral of a different kind of silk, this one covered in tiny drops of glue. This sticky spiral is the actual trap. When an insect flies into the web, it gets caught on the sticky threads. The spider, which can walk carefully on its own dry threads, then rushes out to catch its meal.\n\nSo a spider makes its web from its own amazing silk, building a strong, sticky trap with great skill, one of nature's finest tiny engineers.",
+        summaryJa: "クモはどうやって巣を作るのかについて。涼しい朝、露に覆われ、小さな宝石の網のようにきらめくクモの巣を見つけるかもしれない。この繊細で美しい構造は、見て美しいだけでなく、クモが食べ物を捕るために作る巧妙なわなだ。だが小さなクモは、どうやってそんな複雑で完璧な巣を作るのか。秘密は、クモが自分の体の中で作る、絹という驚くべき材料だ。体の後ろに、液体の絹を作る特別な器官がある。クモがこの液体を小さな開口から引き出すと、細く固い糸に硬化する。クモの絹は驚異的だ。その重さに対し、信じがたく強く、同じ太さの鋼よりさえ強く、しかも伸びもする。典型的な丸い巣を作るため、クモは慎重な段階で働く。まず、強い外枠を作り、車輪の輻のように中心へ届く線を張る。この最初の糸は乾いて強く、巣の骨組みとして働く。それから巧妙な最後の段階が来る。クモは別の種類の絹の螺旋を加え、これは小さな糊の滴で覆われている。この粘つく螺旋が実際のわなだ。昆虫が巣に飛び込むと、粘つく糸に捕らえられる。自分の乾いた糸の上を注意深く歩けるクモは、それから急いで出て食事を捕らえる。クモは自分の驚くべき絹から巣を作り、大きな技で強く粘つくわなを築く。自然の最も優れた小さな技師の一つだ。",
+        quiz: [
+          { q: "What material does a spider use to make its web?", options: ["Silk, which it makes inside its own body", "Thin plastic from the ground", "Threads of metal"], answer: 0 },
+          { q: "What is surprising about spider silk?", options: ["For its weight it is incredibly strong, yet it can also stretch", "It is extremely heavy and weak", "It melts in the morning dew"], answer: 0 },
+          { q: "Which part of the web actually traps insects?", options: ["The spiral of silk covered in tiny drops of glue", "The dry outer frame only", "The dew on the web"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-16",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is the main reason birds migrate?", options: ["To follow their food and the warm weather", "To avoid other birds", "Because they dislike flying"], answer: 0 },
           { q: "What problem do summer birds face when winter comes?", options: ["Food such as insects disappears in the cold", "There is too much food", "The days become too long"], answer: 0 },
           { q: "How do scientists think birds find their way?", options: ["Using clues like the sun, stars, and Earth's magnetic field", "By following road signs", "They never know where they are going"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-10",
-    passages: [
-      {
-        id: "d1210-1",
-        title: "What Makes a Good Leader?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "In every team, club, or company, there is usually someone whose job is to lead: to guide the group and help it reach its goals. But we all know that some leaders are far better than others. Under a good leader, people feel happy and work well; under a poor one, they may feel stressed and lose heart. So what is it that actually makes a good leader?\n\nFirst, a good leader gives clear direction. The team needs to know where they are going and what is expected of them. A good leader explains the goal clearly, so that everyone understands their part and can work together towards the same aim.\n\nSecond, a good leader listens. Rather than simply giving orders, they pay attention to the ideas, worries, and suggestions of their team. People work much harder when they feel that their voice is heard and valued.\n\nThird, a good leader sets a good example. If a leader asks the team to work hard and stay positive, but does the opposite themselves, the team will not respect them. The best leaders show, through their own behaviour, the standards they hope to see.\n\nFinally, a good leader supports and encourages people. They praise good work, help when someone is struggling, and stay calm when problems appear. This builds trust and confidence across the whole team.\n\nBeing a leader is not about being the loudest or the most powerful person. So a good leader is really someone who guides, listens, and supports, helping an entire team become better than it could be alone.",
-        summaryJa: "良い指導者とは何かについて。どのチーム、クラブ、会社にも、たいてい導く役目の人がいる。集団を導き、目標に達するのを助ける人だ。だが、ある指導者が他よりはるかに優れていることは皆知っている。良い指導者の下で人は幸せに感じよく働き、劣った指導者の下では緊張し気力を失うかもしれない。では実際、何が良い指導者を作るのか。第一に、良い指導者は明確な方向を与える。チームは、どこへ向かい、何を期待されているか知る必要がある。良い指導者は目標をはっきり説明し、皆が自分の役割を理解し、同じ目的へ共に働けるようにする。第二に、良い指導者は聞く。ただ命令を与えるのでなく、チームの考え・心配・提案に注意を払う。人は自分の声が聞かれ大切にされていると感じると、ずっと懸命に働く。第三に、良い指導者は良い手本を示す。指導者がチームに懸命に働き前向きでいるよう求めながら、自分は逆をすれば、チームは敬わない。最良の指導者は、自らの振る舞いで、見たいと願う基準を示す。最後に、良い指導者は人を支え励ます。良い仕事を称え、誰かが苦労すれば助け、問題が現れても落ち着いている。これはチーム全体に信頼と自信を築く。指導者であることは、最も声が大きい、最も力のある人であることではない。良い指導者は実は、導き、聞き、支える人で、チーム全体が独りでなれる以上に良くなるのを助ける。",
-        quiz: [
-          { q: "What is one thing a good leader does?", options: ["Gives the team clear direction so everyone understands the goal", "Keeps the goal a secret", "Does all the work alone"], answer: 0 },
-          { q: "Why does listening make a leader better?", options: ["People work harder when they feel their voice is heard and valued", "It wastes everyone's time", "It makes the team weaker"], answer: 0 },
-          { q: "What does 'setting a good example' mean for a leader?", options: ["Showing the standards they hope to see through their own behaviour", "Telling others to work while they relax", "Being the loudest person"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1210-2",
-        title: "How Does a Vacuum Cleaner Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Cleaning a dusty floor by hand would be slow and tiring. Luckily, we have a machine that does the hard work for us: the vacuum cleaner. With a gentle hum, it sucks up dust, crumbs, and dirt as if by magic. But how does it actually pull dirt off the floor and trap it inside?\n\nThe secret of a vacuum cleaner is moving air. Inside the machine is a powerful electric fan, called a motor. When you switch the vacuum on, this fan spins very fast, pushing air out of the back of the machine. This creates a space inside with less air than normal, a kind of partial emptiness, or low pressure.\n\nNature does not like this difference. The ordinary air outside, which is at higher pressure, rushes in through the opening at the bottom of the vacuum to fill the space. This creates a strong, fast stream of air flowing into the machine, and it is this rushing air that does the cleaning. As the air streams in, it grabs dust and small bits of dirt and carries them up into the vacuum along with it.\n\nBut the machine must keep the dirt while letting the air escape. So the dusty air is passed through a bag or a special filter. The filter has tiny holes that let air pass through but trap the dust behind, collecting it so it can be thrown away later.\n\nSo a vacuum cleaner works by creating a rush of air that carries dirt along with it, then filtering the dirt out, a clever use of simple moving air.",
-        summaryJa: "掃除機の仕組みについて。ほこりっぽい床を手で掃除するのは遅く疲れる。幸い、大変な仕事を代わりにする機械がある。掃除機だ。やさしくうなりながら、まるで魔法のようにほこり・くず・汚れを吸い上げる。だが実際どうやって床から汚れを引き離し、中に閉じ込めるのか。掃除機の秘密は動く空気だ。機械の中には、モーターと呼ばれる強力な電動の扇がある。掃除機を点けると、この扇が非常に速く回り、機械の後ろから空気を押し出す。これが中に、普通より空気の少ない空間、一種の部分的な空っぽ、つまり低い圧力を作る。自然はこの差を好まない。外の普通の空気は、より高い圧力なので、空間を満たそうと掃除機の底の開口から勢いよく入る。これが機械へ流れ込む強く速い空気の流れを作り、この勢いよく流れる空気が掃除をする。空気が流れ込むと、ほこりや小さな汚れの粒をつかみ、一緒に掃除機の中へ運び上げる。だが機械は、空気を逃がしつつ汚れを保たねばならない。そこでほこりっぽい空気は袋か特別なフィルターを通される。フィルターには、空気は通すがほこりは後ろに閉じ込める小さな穴があり、後で捨てられるよう集める。掃除機は、汚れを運ぶ空気の勢いを作り、それから汚れをこし取って働く。単純な動く空気の巧妙な利用だ。",
-        quiz: [
-          { q: "What is the secret of how a vacuum cleaner works?", options: ["Moving air created by a fast-spinning fan", "A hidden broom inside", "Magnets that pull dirt"], answer: 0 },
-          { q: "Why does outside air rush into the vacuum?", options: ["The fan lowers the pressure inside, so higher-pressure air rushes in", "The machine blows air outward at the bottom", "The dirt pushes it in"], answer: 0 },
-          { q: "How does the vacuum keep the dirt but let the air escape?", options: ["The air passes through a bag or filter that traps the dust", "It keeps everything, including the air", "It lets the dirt back out"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1210-3",
-        title: "What Is a Passport?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "If you want to travel to another country, there is one small book you almost always need to carry: a passport. This official document, usually small enough to fit in your hand, is one of the most important items a traveller can own. But what exactly is a passport, and why do countries require one?\n\nA passport is an official document, given by your own country's government, that proves two important things: who you are, and which country you belong to, that is, your citizenship. Inside, it contains your name, your photograph, your date of birth, and a special number, all confirming your identity.\n\nWhy is this needed? Every country has the right to control who enters and leaves it. When you arrive at the border of a foreign country, the officials there need to know that you are a real, identified person, and that your own country recognises you as its citizen. Your passport provides this proof, which is why it is checked carefully when you cross borders.\n\nA passport is also a kind of request for help. By carrying it, your home country is, in a sense, asking other nations to let you pass safely, and promising to take responsibility for you as its citizen.\n\nSometimes, to enter a country, a passport is not enough, and a traveller also needs special permission called a visa.\n\nSo a passport is far more than a little booklet. It is your trusted key to the world, a document recognised across the globe that proves who you are and allows you to travel between nations.",
-        summaryJa: "パスポート（旅券）とは何かについて。別の国へ旅したいなら、ほぼ必ず持ち歩く必要のある小さな冊子が一つある。パスポートだ。この公式の文書は、たいてい手に収まるほど小さく、旅行者が持てる最も重要な品の一つだ。だがパスポートとは正確には何で、なぜ国はそれを求めるのか。パスポートは、自国の政府が与える公式の文書で、二つの重要なことを証明する。あなたが誰か、そしてどの国に属するか、つまり国籍だ。中には、名前・写真・生年月日・特別な番号が含まれ、すべてがあなたの身元を確かめる。なぜこれが要るのか。どの国も、誰が入り出るかを管理する権利を持つ。外国の国境に着くと、そこの職員は、あなたが本当の、身元の確かな人であり、自国があなたを市民と認めていることを知る必要がある。パスポートはこの証明を与え、だから国境を越えるとき慎重に確認される。パスポートは一種の助けの要請でもある。それを持つことで、母国はある意味、他の国々にあなたを安全に通すよう頼み、市民として責任を負うと約束している。時に、国に入るにはパスポートだけでは足りず、旅行者はビザという特別な許可も要る。パスポートは小さな冊子をはるかに超える。世界中で認められ、あなたが誰かを証明し、国々の間を旅せる、世界への信頼された鍵だ。",
-        quiz: [
-          { q: "What two things does a passport prove?", options: ["Who you are and which country you belong to (your citizenship)", "How rich you are and where you work", "Your favourite food and colour"], answer: 0 },
-          { q: "Why do border officials check passports carefully?", options: ["Every country has the right to control who enters and leaves it", "To collect interesting photographs", "To practise reading numbers"], answer: 0 },
-          { q: "What extra permission might a traveller also need to enter some countries?", options: ["A visa", "A new name", "A different photograph"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1210-4",
-        title: "Shinkansen: Japan's Bullet Train",
-        level: "★★☆",
-        genre: "日本",
-        text: "Imagine a train so fast and smooth that it glides across the country at the speed of a small aeroplane, yet arrives so exactly on time that you can set your watch by it. In Japan, such trains are real, and they are famous all over the world. They are called the Shinkansen, often known in English as the bullet train.\n\nThe Shinkansen is a network of high-speed railway lines that connects the major cities of Japan. The first line opened in 1964, and at the time it amazed the world with its speed. Today, these sleek, long-nosed trains race across the country at around 300 kilometres per hour, carrying huge numbers of passengers quickly and comfortably.\n\nWhat makes the Shinkansen so admired? The first reason is speed. A journey that would take many hours by car can be completed in a fraction of the time. The second reason is its incredible reliability. The trains are famous for being almost never late; their average delay is measured in seconds, not minutes.\n\nThe Shinkansen is also remarkably safe and smooth. Thanks to careful design and special tracks, passengers can relax, work, or even enjoy a meal as the scenery flies past the window.\n\nFor many people, the bullet train is a proud symbol of modern Japan, showing how careful engineering can serve people every single day.\n\nSo the Shinkansen is far more than just a fast train. It is a model of speed, safety, and reliability that has inspired high-speed railways all around the world.",
-        summaryJa: "新幹線、日本の弾丸列車について。小型飛行機の速さで国を横切って滑りながら、あまりに正確に時間通り着くので時計を合わせられるほどの、速く滑らかな列車を想像しよう。日本では、そんな列車が本物で、世界中で有名だ。新幹線と呼ばれ、英語ではしばしばbullet train（弾丸列車）として知られる。新幹線は、日本の主要都市を結ぶ高速鉄道の路線網だ。最初の路線は1964年に開通し、当時その速さで世界を驚かせた。今日、この滑らかで長い鼻の列車は、時速約300キロで国を駆け、膨大な数の乗客を速く快適に運ぶ。なぜ新幹線はそれほど称賛されるのか。第一の理由は速さだ。車で何時間もかかる旅が、わずかな時間で終えられる。第二の理由は、その信じがたい信頼性だ。列車はほとんど遅れないことで有名で、平均の遅れは分でなく秒で測られる。新幹線は著しく安全で滑らかでもある。入念な設計と特別な線路のおかげで、乗客は景色が窓の外を飛び去る間、くつろぎ、働き、食事さえ楽しめる。多くの人にとって、弾丸列車は現代日本の誇らしい象徴で、入念な工学が毎日人々に役立てることを示す。新幹線はただ速い列車をはるかに超える。速さ・安全・信頼の手本で、世界中の高速鉄道に影響を与えてきた。",
-        quiz: [
-          { q: "What is the Shinkansen?", options: ["A network of high-speed railway lines connecting Japan's major cities", "A kind of aeroplane", "A type of boat"], answer: 0 },
-          { q: "What is the Shinkansen famous for, besides speed?", options: ["Its incredible reliability — it is almost never late", "Being very slow", "Breaking down often"], answer: 0 },
-          { q: "How is the average delay of the trains measured?", options: ["In seconds, not minutes", "In hours", "In whole days"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1210-5",
-        title: "Why Is the Sea Salty?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "If you have ever swum in the sea and accidentally swallowed a mouthful of water, you will know at once that the sea is salty. Yet the rain that falls and the rivers that flow into the sea are fresh, not salty at all. So where does all the salt in the ocean come from, and why has it been collecting there for so long?\n\nThe surprising answer begins on land, with rain. When rain falls on rocks and soil, it is not completely pure. As the water flows over and through the ground, it slowly dissolves tiny amounts of minerals and salts from the rocks. You cannot taste these tiny amounts, but they are there.\n\nThis slightly salty water then flows into streams and rivers, which carry it, along with its dissolved minerals, all the way down to the sea. Every river in the world is constantly delivering a small amount of salt to the ocean.\n\nHere is the key. When water in the sea is warmed by the sun, some of it evaporates, rising into the air to form clouds. But when water evaporates, it leaves its salt behind. The water goes, but the salt stays in the sea.\n\nSo, over millions and millions of years, rivers have kept adding salt, while evaporation has kept removing fresh water and leaving the salt behind. Little by little, the salt has built up.\n\nSo the sea is salty because of a slow, endless cycle: rivers bring in salt, the sun takes out fresh water, and the salt is left behind to gather over vast ages.",
-        summaryJa: "なぜ海は塩辛いのかについて。海で泳いでうっかり一口水を飲んだことがあれば、海が塩辛いとすぐ分かる。だが降る雨や海へ流れ込む川は真水で、まったく塩辛くない。では海のすべての塩はどこから来て、なぜそれほど長くそこに集まってきたのか。意外な答えは陸で、雨から始まる。雨が岩や土に降るとき、それは完全に純粋ではない。水が地面の上を、また中を流れるうち、岩から少量の鉱物と塩をゆっくり溶かす。この少量は味わえないが、そこにある。このわずかに塩辛い水は、それから小川や川に流れ込み、溶けた鉱物とともに、はるばる海まで運ぶ。世界のどの川も、絶えず少量の塩を海へ届けている。ここが鍵だ。海の水が太陽に温められると、一部が蒸発し、空へ上って雲を作る。だが水が蒸発するとき、塩を後に残す。水は去るが、塩は海に残る。だから何百万年もの間、川は塩を加え続け、蒸発は真水を取り除き塩を残し続けた。少しずつ、塩が積み上がった。海が塩辛いのは、ゆっくりした終わりのない循環のためだ。川が塩を運び入れ、太陽が真水を取り出し、塩が後に残され、果てしない年月をかけて集まる。",
-        quiz: [
-          { q: "Where does the salt in the sea originally come from?", options: ["Minerals and salts that rain dissolves from rocks and soil on land", "Salt factories under the sea", "Fish that make salt"], answer: 0 },
-          { q: "How does the salt reach the sea?", options: ["Rivers carry the dissolved minerals down to the sea", "It falls directly from clouds as salt", "People pour it in"], answer: 0 },
-          { q: "Why does the salt stay in the sea when water evaporates?", options: ["When water evaporates, it leaves its salt behind", "The salt evaporates first", "The salt turns into water"], answer: 0 }
         ]
       }
     ]
