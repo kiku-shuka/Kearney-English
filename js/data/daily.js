@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-18",
+    passages: [
+      {
+        id: "d1218-1",
+        title: "What Is a Bank?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Almost everyone uses a bank, but few people stop to think about what a bank actually is and how it works. A bank is a business, but a very special one. Its main job is to look after people's money and to help money move safely around the economy.\n\nThe most familiar role of a bank is to keep our money safe. Instead of hiding cash at home, where it could be lost or stolen, people deposit their money in a bank. The bank keeps it secure, and the money can be taken out again whenever it is needed. Banks also make paying easy, through cards and electronic transfers, so we do not have to carry large amounts of cash.\n\nBut here is the clever part of how banks work. The bank does not simply lock all the deposited money away in a safe. Instead, it lends much of it out to other people and businesses who need it, for example, to buy a house or to start a company. These borrowers pay the money back over time, along with an extra charge called interest.\n\nThis lending is very useful for the whole economy, because it allows people and businesses to do things they could not afford all at once. The bank earns money from the interest on these loans, which is part of how it makes a profit.\n\nSo a bank is much more than a safe box for money. It keeps our money secure, makes payments easy, and, by carefully lending money to others, it helps the whole economy to grow.",
+        summaryJa: "銀行とは何かについて。ほぼ誰もが銀行を使うが、銀行が実際何で、どう働くか、立ち止まって考える人は少ない。銀行は商いだが、とても特別なものだ。その主な仕事は、人々のお金を世話し、お金が経済の中を安全に動くのを助けることだ。銀行の最もなじみのある役割は、私たちのお金を安全に保つことだ。失くしたり盗まれたりしうる家に現金を隠す代わりに、人々はお金を銀行に預ける。銀行はそれを安全に保ち、必要なときいつでもまた引き出せる。銀行はカードや電子送金で支払いも容易にし、大金を持ち歩かずに済む。だがここが銀行の働きの巧妙な部分だ。銀行は預けられたお金をすべて金庫にただしまい込むのではない。代わりに、その多くを、それを必要とする他の人や会社に貸し出す。例えば家を買ったり会社を始めたりするために。この借り手は、利子と呼ばれる追加の料金とともに、時をかけてお金を返す。この貸し出しは経済全体にとても役立つ。人や会社が一度には払えないことをできるようにするからだ。銀行はこの融資の利子からお金を稼ぎ、それが利益を上げる仕方の一部だ。銀行はお金の金庫をはるかに超える。私たちのお金を安全に保ち、支払いを容易にし、他者に注意深くお金を貸すことで、経済全体の成長を助ける。",
+        quiz: [
+          { q: "What is the most familiar role of a bank?", options: ["To keep people's money safe", "To sell food", "To build roads"], answer: 0 },
+          { q: "What does a bank do with much of the money people deposit?", options: ["It lends much of it to other people and businesses who need it", "It locks all of it away forever", "It burns it"], answer: 0 },
+          { q: "What is 'interest' in the passage?", options: ["An extra charge borrowers pay back along with the money they borrowed", "A kind of free gift", "The name of a bank"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1218-2",
+        title: "How Does a Mirror Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Every morning, millions of people look into a mirror to check their appearance. A mirror shows us a clear, detailed picture of ourselves and the world around us. It seems completely ordinary, yet a mirror is doing something quite clever with light. So how does a simple piece of glass show us such a perfect reflection?\n\nTo understand a mirror, we first need to know that we see things because of light. Light from the sun or a lamp bounces off the objects around us and travels into our eyes, and that is how we see them. Most everyday surfaces are slightly rough, so they scatter this light in all directions. That is why you cannot see your reflection in a normal wall or a piece of wood.\n\nA mirror is different because it is extremely smooth and shiny. A typical mirror is made of a sheet of very flat glass with a thin layer of shiny metal coated onto the back. When light hits this smooth surface, it does not scatter. Instead, it bounces back in a neat, organised way, keeping the same pattern it had when it arrived.\n\nBecause the light bounces back without being jumbled up, the pattern of light that entered your eyes forms a clear image. So when you look in a mirror, the light that left your face travels to the mirror and bounces straight back to your eyes, showing you a picture of yourself.\n\nSo a mirror works simply by being smooth enough to reflect light in an orderly way, turning bouncing light into a perfect image.",
+        summaryJa: "鏡はどう働くのかについて。毎朝、何百万もの人が身なりを確かめるため鏡をのぞく。鏡は、自分と周りの世界の、はっきりした詳細な絵を見せる。まったく普通に思えるが、鏡は光でかなり巧妙なことをしている。では単純なガラスの一片は、どうやってそんな完璧な反射を見せるのか。鏡を理解するには、まず、私たちが物を見るのは光のおかげだと知る必要がある。太陽やランプの光が周りの物に跳ね返り、目に入ってくる。そうして私たちはそれを見る。ほとんどの日常の表面はわずかに粗いので、この光をあらゆる方向に散らす。だから普通の壁や木の片には自分の姿が映らない。鏡は違う。非常に滑らかで光っているからだ。典型的な鏡は、とても平らなガラスの板の裏に、薄い光る金属の層が塗られてできている。光がこの滑らかな表面に当たると、散らない。代わりに、きちんと整った仕方で跳ね返り、届いたときと同じ型を保つ。光が乱されずに跳ね返るので、目に入った光の型がはっきりした像を結ぶ。だから鏡を見ると、顔を離れた光が鏡へ進み、まっすぐ目に跳ね返り、自分の絵を見せる。鏡は、光を整然と反射するほど滑らかであることで働き、跳ね返る光を完璧な像に変える。",
+        quiz: [
+          { q: "Why can't you see your reflection in a normal wall?", options: ["Its slightly rough surface scatters light in all directions", "Walls absorb all light", "Walls are too shiny"], answer: 0 },
+          { q: "What is a typical mirror made of?", options: ["Very flat glass with a thin layer of shiny metal on the back", "Solid wood", "Thick cloth"], answer: 0 },
+          { q: "What does a smooth mirror do to light that hits it?", options: ["It bounces the light back in a neat, organised way, keeping its pattern", "It jumbles the light up completely", "It makes the light disappear"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1218-3",
+        title: "Why Does the World Have Different Time Zones?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Imagine calling a friend in a faraway country, only to wake them in the middle of the night, because while it is afternoon for you, it is 3 a.m. for them. This happens because of time zones: different parts of the world keep different times. But why can the whole world not simply share one single time?\n\nThe reason lies in the turning of the Earth. Our planet is a giant ball that spins around once a day. Because of this, the sun can only shine on one half of the Earth at a time. When it is bright daytime where you live, it is dark night on the opposite side of the planet. It would make no sense for a clock to say 12 noon in a place where the sun is shining and also in a place where it is the middle of the night.\n\nSo, long ago, the world was divided into a series of time zones, like great stripes running from the North Pole to the South Pole. As you travel across them, the clock changes by about an hour in each zone. This clever system means that, almost everywhere, the clock roughly matches the sun: morning when the sun rises, noon when it is high, and night when it is dark.\n\nFor this to work, the countries of the world had to agree on the system together, deciding where the zones begin and end.\n\nSo the world has different time zones because the Earth is round and spinning, and keeping our clocks in step with the sun requires us all to share a clever, agreed plan.",
+        summaryJa: "なぜ世界には異なる時間帯があるのかについて。遠い国の友人に電話して、真夜中に起こしてしまうと想像しよう。あなたには午後でも、相手には午前3時だからだ。これは時間帯のために起こる。世界の異なる場所が異なる時刻を保つのだ。だがなぜ世界全体が単に一つの時刻を共有できないのか。理由は地球の回転にある。私たちの惑星は、一日に一度回る巨大な球だ。このため、太陽は一度に地球の半分しか照らせない。あなたの住む所が明るい昼のとき、惑星の反対側は暗い夜だ。太陽が照る場所と、真夜中の場所の両方で、時計が正午を指すのは筋が通らない。だから昔、世界は一連の時間帯に分けられた。北極から南極まで走る大きな縞のように。それらを越えて旅すると、時計は各帯で約一時間変わる。この巧妙な仕組みは、ほぼどこでも時計がおおよそ太陽と合うことを意味する。太陽が昇れば朝、高ければ正午、暗ければ夜だ。これが働くため、世界の国々は仕組みに共に合意し、帯がどこで始まり終わるか決めねばならなかった。世界に異なる時間帯があるのは、地球が丸く回っているからで、時計を太陽と歩調を合わせ続けるには、私たち皆が巧妙な、合意された計画を分かち合う必要がある。",
+        quiz: [
+          { q: "Why can't the whole world share one single time?", options: ["The spinning Earth means it is day on one side and night on the other", "Clocks are too expensive", "Everyone wants a different time"], answer: 0 },
+          { q: "What are time zones compared to in the passage?", options: ["Great stripes running from the North Pole to the South Pole", "Small circles around cities", "Lines under the sea"], answer: 0 },
+          { q: "What does the time-zone system achieve?", options: ["Almost everywhere, the clock roughly matches the sun", "It makes every place dark at once", "It stops the Earth from spinning"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1218-4",
+        title: "Ikebana: The Japanese Art of Flower Arranging",
+        level: "★★☆",
+        genre: "日本",
+        text: "In many parts of the world, arranging flowers means gathering a big, colourful bunch and placing them in a vase. In Japan, however, flower arranging has been raised to a thoughtful and disciplined art form, known as ikebana. The word can be translated as \"making flowers come alive,\" and that is exactly what this art tries to do.\n\nIkebana is very different from a simple bouquet. Rather than packing in as many flowers as possible, an ikebana arrangement often uses only a few carefully chosen stems, leaves, and branches. The aim is not to fill space, but to create a beautiful sense of balance, shape, and harmony.\n\nA key idea in ikebana is the importance of empty space. The spaces between the flowers and branches are considered just as important as the flowers themselves. This empty space gives the arrangement a feeling of calm and lets each part be truly seen. Lines, angles, and the natural shapes of the plants all play a vital role.\n\nCreating ikebana is a quiet, almost meditative activity. The arranger works slowly and with great care, paying close attention to each stem and to the arrangement as a whole. In this way, ikebana is not only about making something beautiful, but also about calming and focusing the mind.\n\nIkebana has been practised in Japan for centuries and is still loved and studied today.\n\nSo ikebana is far more than putting flowers in a vase. It is a peaceful art of balance and simplicity, finding deep beauty in just a few stems and the quiet space around them.",
+        summaryJa: "生け花、日本の花を生ける芸術について。世界の多くの地域で、花を生けるとは、大きく色とりどりの束を集めて花瓶に入れることを意味する。だが日本では、花を生けることは、生け花として知られる思慮深く鍛錬された芸術の形に高められてきた。この語は「花を生き生きとさせる」と訳せ、まさにこの芸術が試みることだ。生け花は単純な花束とはまるで違う。できるだけ多くの花を詰め込むのでなく、生け花の作品はしばしば、注意深く選ばれた数本の茎・葉・枝だけを使う。目的は空間を満たすことでなく、美しい均衡・形・調和の感覚を作ることだ。生け花の鍵となる考えは、空いた空間の重要性だ。花と枝の間の空間は、花そのものと同じくらい重要と考えられる。この空いた空間が作品に静けさの感覚を与え、各部分が真に見られるようにする。線、角度、植物の自然な形、すべてが不可欠な役割を果たす。生け花を作ることは、静かで、ほとんど瞑想的な活動だ。生ける人はゆっくり大きな心遣いで働き、各茎と作品全体に細やかに注意を払う。こうして生け花は、美しい何かを作るだけでなく、心を静め集中させることでもある。生け花は日本で何世紀も行われ、今も愛され学ばれている。生け花は花瓶に花を入れることをはるかに超える。均衡と簡素の平和な芸術で、ほんの数本の茎とその周りの静かな空間に深い美を見出す。",
+        quiz: [
+          { q: "How is ikebana different from a simple bouquet?", options: ["It often uses only a few carefully chosen stems to create balance and harmony", "It uses as many flowers as possible", "It uses no plants at all"], answer: 0 },
+          { q: "What is considered just as important as the flowers in ikebana?", options: ["The empty space between the flowers and branches", "The size of the room", "The price of the vase"], answer: 0 },
+          { q: "Besides making something beautiful, what else is ikebana about?", options: ["Calming and focusing the mind", "Working as fast as possible", "Making a loud display"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1218-5",
+        title: "How Clever Are Crows?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "When we think of clever animals, we often picture dolphins or chimpanzees. But some of the most intelligent creatures on Earth are birds, in particular the crow and its close relative, the raven. These common black birds, often ignored as they hop around our streets, have surprised scientists again and again with just how clever they can be.\n\nOne of the most amazing things about crows is their ability to use tools. In the wild, some crows bend twigs or pieces of wire into little hooks, which they use to pull insects out of narrow holes. Making and using a tool to solve a problem is a skill once thought to belong only to humans and a few apes.\n\nCrows also have excellent memories. Studies have shown that crows can remember the faces of individual humans for years, recognising a particular person who once treated them badly, or well. They can also remember places and events in great detail.\n\nOn top of this, crows are clever problem-solvers. In experiments, they have worked out how to complete puzzles with several steps to reach a reward, showing a kind of planning and reasoning that is rare in the animal world.\n\nCrows are also very social, living in groups and even seeming to share information with one another.\n\nSo the next time you see a crow watching you from a wall, remember that behind those dark eyes is one of nature's cleverest minds, a problem-solver, a tool-user, and a bird that may well remember your face.",
+        summaryJa: "カラスはどれほど賢いのかについて。賢い動物と考えるとき、私たちはよくイルカやチンパンジーを思い描く。だが地球で最も知能の高い生き物のいくつかは鳥、とりわけカラスとその近縁のワタリガラスだ。街を跳ね回るのをよく無視される、このありふれた黒い鳥は、どれほど賢くなれるかで、科学者を何度も驚かせてきた。カラスの最も驚くべきことの一つは、道具を使う能力だ。野生で、一部のカラスは小枝や針金を小さな鉤に曲げ、それで狭い穴から昆虫を引き出す。問題を解くため道具を作り使うことは、かつて人間と少数の類人猿だけのものと思われた技だ。カラスは優れた記憶力も持つ。研究は、カラスが個々の人間の顔を何年も覚え、かつて悪く、あるいはよく接した特定の人を見分けられると示した。場所や出来事も細部まで覚えられる。その上、カラスは賢い問題解決者だ。実験で、報酬に達するのに数段階ある難問を解く方法を見つけ出し、動物の世界で稀な、一種の計画と推論を示した。カラスはとても社会的でもあり、群れで暮らし、互いに情報を分かち合うようにさえ見える。次に塀からあなたを見ているカラスを見たら、あの暗い目の奥に、自然の最も賢い心の一つ、問題解決者、道具使い、そしてあなたの顔を覚えているかもしれない鳥がいると思い出そう。",
+        quiz: [
+          { q: "What amazing ability do some crows show in the wild?", options: ["Using tools, such as bending twigs into hooks to reach insects", "Flying to the Moon", "Speaking human languages"], answer: 0 },
+          { q: "What have studies shown about crows' memories?", options: ["They can remember individual human faces for years", "They forget everything in a day", "They cannot see faces at all"], answer: 0 },
+          { q: "What did crows show in problem-solving experiments?", options: ["A kind of planning and reasoning, completing puzzles with several steps", "That they cannot solve any problems", "That they only act by luck"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-17",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What do most substances do when they turn from liquid to solid?", options: ["They get denser and the solid form sinks", "They always float", "They disappear"], answer: 0 },
           { q: "Why does ice float on water?", options: ["Frozen water takes up more space, so ice is less dense than water", "Ice is heavier than water", "Ice is pushed up by fish"], answer: 0 },
           { q: "Why is floating ice important for life?", options: ["It acts like a blanket, keeping the water below from freezing solid", "It makes the whole pond freeze faster", "It has no effect on living things"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-11",
-    passages: [
-      {
-        id: "d1211-1",
-        title: "What Is Teamwork?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Think about a football team winning a match, or a group of builders raising a house. In both cases, something is achieved that no single person could manage alone. This is the power of teamwork, and it lies at the heart of almost every successful business.\n\nTeamwork means a group of people working together towards a shared goal. Instead of each person working alone on their own small task, the members of a team combine their efforts, their skills, and their ideas to achieve something bigger. In a company, a project is often far too large or complex for one person, so people must work as a team.\n\nWhy is teamwork so powerful? One reason is that people have different strengths. In a good team, one person may be creative, another may be excellent with numbers, and a third may be a careful organiser. By combining these different skills, the team can do what no individual could.\n\nTeamwork also lightens the load. When a big job is shared among several people, it can be finished faster and more easily. And when one person is tired or stuck, a teammate can step in to help.\n\nBut good teamwork does not happen by magic. It requires clear communication, so that everyone knows what the others are doing, and it requires respect, so that every member feels valued and listened to.\n\nSo teamwork is the art of working well together. By combining their different talents and supporting one another, a team can achieve far more than the same people working alone.",
-        summaryJa: "チームワーク（協働）とは何かについて。試合に勝つサッカーチーム、家を建てる職人の集団を考えよう。どちらの場合も、一人では成し遂げられないことが達成される。これがチームワークの力で、ほぼすべての成功する商いの中心にある。チームワークとは、人々の集団が共有の目標へ向かって共に働くことだ。各人が自分の小さな仕事を独りでするのでなく、チームの一員が努力・技能・考えを合わせ、より大きな何かを達成する。会社では、仕事はしばしば一人には大きすぎ複雑すぎるので、人々はチームとして働かねばならない。なぜチームワークはそれほど強力なのか。一つの理由は、人には異なる強みがあることだ。良いチームでは、ある人は創造的、別の人は数字に優れ、三人目は入念な整理役かもしれない。この異なる技能を合わせることで、チームは個人にできないことができる。チームワークは負担も軽くする。大きな仕事が数人で分けられると、より速くより容易に終えられる。そして一人が疲れたり行き詰まったりすると、仲間が助けに入れる。だが良いチームワークは魔法では起こらない。皆が他の人が何をしているか分かるよう、明確な意思疎通が要り、各人が大切にされ聞かれていると感じるよう、敬意が要る。チームワークは共にうまく働く技だ。異なる才能を合わせ互いを支えることで、チームは同じ人々が独りで働くよりはるかに多くを達成できる。",
-        quiz: [
-          { q: "What does teamwork mean?", options: ["A group of people working together towards a shared goal", "One person doing everything alone", "People competing against each other"], answer: 0 },
-          { q: "Why is teamwork so powerful?", options: ["People have different strengths that combine to do more", "Everyone has exactly the same skills", "It makes work slower"], answer: 0 },
-          { q: "What does good teamwork require?", options: ["Clear communication and respect among the members", "Keeping secrets from teammates", "Ignoring everyone else"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1211-2",
-        title: "How Does a Washing Machine Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Before washing machines existed, cleaning clothes was hard, tiring work, done by hand in tubs of water. Today, we simply put our dirty clothes into a machine, press a button, and walk away. A short time later, the clothes come out clean. But what is happening inside that spinning drum to get our clothes clean?\n\nA washing machine does its job in a few clear stages. First, it fills with water and adds the soap, or detergent, that you have put in. Detergent is special because it helps to loosen dirt and grease from the cloth and lets them float away in the water.\n\nNext comes the washing itself. The clothes sit inside a large drum, which turns round and round. As the drum turns, the clothes are lifted up and then tumble back down into the water, over and over. This constant movement, together with the detergent, loosens the dirt and washes it out of the fabric.\n\nAfter washing, the dirty, soapy water is drained away, and fresh, clean water is added to rinse the clothes, removing the last of the soap and dirt.\n\nFinally comes the clever spinning stage. The drum spins extremely fast, and this flings most of the water out of the clothes through tiny holes in the drum, leaving them only slightly damp and ready to dry.\n\nSo a washing machine cleans clothes by combining water, detergent, and movement, then spins them nearly dry, doing in minutes what once took hours of hard work by hand.",
-        summaryJa: "洗濯機の仕組みについて。洗濯機が存在する前、衣服を洗うのは大変で疲れる仕事で、水の桶で手で行われた。今日、私たちは汚れた衣服を機械に入れ、ボタンを押し、立ち去るだけだ。少し後、衣服はきれいになって出てくる。だが衣服をきれいにするため、回る槽の中では何が起きているのか。洗濯機は仕事をいくつかの明確な段階で行う。まず、水で満たし、入れた石けん、つまり洗剤を加える。洗剤は特別で、布から汚れや油を緩め、水の中へ浮かせて去らせる助けをする。次に洗濯そのものが来る。衣服は大きな槽の中にあり、ぐるぐる回る。槽が回ると、衣服は持ち上げられ、また水の中へ転がり落ち、繰り返される。この絶えざる動きが、洗剤とともに、汚れを緩め、布地から洗い出す。洗濯の後、汚れた石けん水は排出され、新鮮なきれいな水が加えられて衣服をすすぎ、石けんと汚れの最後を取り除く。最後に巧妙な脱水の段階が来る。槽が非常に速く回り、これが衣服から水の大半を槽の小さな穴を通して振り飛ばし、わずかに湿っただけの乾かす準備ができた状態にする。洗濯機は水・洗剤・動きを合わせて衣服を洗い、それからほぼ乾くまで回し、かつて手で何時間もかかった仕事を数分で行う。",
-        quiz: [
-          { q: "What does detergent do?", options: ["It loosens dirt and grease and lets them float away in the water", "It makes clothes dirtier", "It dries the clothes"], answer: 0 },
-          { q: "How does the drum help wash the clothes?", options: ["It turns so clothes are lifted and tumble back into the water, loosening dirt", "It freezes the water", "It stays completely still"], answer: 0 },
-          { q: "What does the fast spinning stage do?", options: ["It flings most of the water out of the clothes through tiny holes", "It adds more soap", "It heats the clothes until dry"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1211-3",
-        title: "How Do Countries Work Together to Protect Wild Animals?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Many of the world's most wonderful animals, such as elephants, tigers, whales, and sea turtles, are in danger. Their numbers have fallen, sometimes sharply, because of hunting, the loss of their natural homes, and other threats. Saving these animals is a huge challenge, and it is one that no single country can solve alone. This is because wild animals and the dangers they face do not respect borders.\n\nConsider a whale that swims across many different oceans, or a bird that flies between continents each year. To protect such an animal, all the countries along its journey must cooperate. If one country protects it but another does not, the animal is still in danger. For this reason, nations have learned that they must work together.\n\nCountries cooperate in several important ways. They make international agreements, promising together to protect certain species and the places they live. Many countries have also agreed to control or ban the trade in products made from endangered animals, such as ivory, which removes the reason for hunting them.\n\nNations also share knowledge and money. Richer countries may help poorer ones to create safe parks, train guards to stop illegal hunting, and study animals to understand how best to help them.\n\nThis cooperation is not always easy, and many species are still at risk. But together, countries have managed to bring some animals back from the edge of disappearing.\n\nSo protecting wild animals is a truly global effort, a reminder that caring for our shared planet is a task for the whole world.",
-        summaryJa: "国々はどうやって協力して野生動物を守るのかについて。象・虎・鯨・海亀など、世界の最も素晴らしい動物の多くが危機にある。その数は、狩猟・自然のすみかの喪失・その他の脅威のため、時に急激に減ってきた。この動物を救うのは巨大な課題で、一国だけでは解けないものだ。なぜなら、野生動物とそれが直面する危険は、国境を敬わないからだ。多くの異なる海を泳ぐ鯨、毎年大陸の間を飛ぶ鳥を考えよう。そんな動物を守るには、その旅沿いのすべての国が協力せねばならない。一国が守っても別の国が守らなければ、動物はなお危険だ。このため、国々は共に働かねばならないと学んだ。国々はいくつかの重要な仕方で協力する。国際的な合意を作り、特定の種とその住む場所を共に守ると約束する。多くの国はまた、象牙など絶滅危惧動物から作られる製品の取引を規制または禁止することに合意し、それが狩る理由を取り除く。国々は知識とお金も分かち合う。豊かな国は貧しい国が安全な公園を作り、違法な狩猟を止める監視員を訓練し、どう助けるのが最善か動物を研究するのを助けるかもしれない。この協力は常に容易ではなく、多くの種がなお危機にある。だが共に、国々はいくつかの動物を消失の縁から呼び戻すことができた。野生動物を守ることは真に世界的な取り組みで、共有の惑星を世話することが世界全体の務めだと思い出させる。",
-        quiz: [
-          { q: "Why can't one country protect migrating animals alone?", options: ["Wild animals and their dangers do not respect borders", "One country owns all the animals", "Animals never move at all"], answer: 0 },
-          { q: "What is one way countries cooperate to protect animals?", options: ["Making agreements and banning trade in products like ivory", "Hunting more animals together", "Removing all the parks"], answer: 0 },
-          { q: "How do richer countries help poorer ones?", options: ["Helping create parks, train guards, and study animals", "Taking their animals away", "Closing their borders forever"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1211-4",
-        title: "Bento: The Japanese Boxed Lunch",
-        level: "★★☆",
-        genre: "日本",
-        text: "At lunchtime in Japan, in schools, offices, and on trains, you will see people opening a special box filled with a carefully prepared meal. This is the bento, the Japanese boxed lunch, an everyday tradition that is both practical and surprisingly beautiful.\n\nA bento is a single-portion meal, packed neatly into a box with separate sections or small dividers. A typical bento is admired for its balance. It usually contains rice, a portion of protein such as fish, meat, or egg, and a colourful variety of cooked or pickled vegetables. In one small box, a person has a complete, varied meal.\n\nWhat makes the bento special is the care taken in preparing it. Many people, especially parents making lunches for their children, arrange the food to look attractive, with bright colours and neat shapes. Some even create cute designs, turning rice and vegetables into little animals or faces. A bento made with such care is a quiet way of showing love.\n\nBento are eaten everywhere. Children take them to school, workers take them to the office, and travellers buy a special kind, called ekiben, to enjoy on long train journeys.\n\nThe bento is practical too. It allows people to bring a healthy, home-made meal with them, saving money and controlling what they eat.\n\nSo the bento is far more than a packed lunch. It is a small, portable work of care and balance, bringing a complete and beautiful meal to wherever the day takes you.",
-        summaryJa: "弁当、日本の箱入り昼食について。日本の昼食時、学校・会社・電車の中で、丁寧に用意された食事で満たされた特別な箱を開ける人を見るだろう。これが弁当、日本の箱入り昼食で、実用的でありながら驚くほど美しい日常の伝統だ。弁当は一人分の食事で、仕切りや小さな区切りのある箱にきちんと詰められる。典型的な弁当はその均衡で称賛される。たいてい米、魚・肉・卵などのたんぱく質、そして色とりどりの様々な調理または漬けた野菜を含む。一つの小さな箱に、完全で変化に富んだ食事がある。弁当を特別にするのは、用意にかける心遣いだ。多くの人、とりわけ子どものために昼食を作る親は、鮮やかな色ときちんとした形で、食べ物を魅力的に見えるよう並べる。米や野菜を小さな動物や顔に変え、かわいい意匠を作る人さえいる。そんな心遣いで作られた弁当は、静かに愛を示す方法だ。弁当はどこででも食べられる。子どもは学校へ持って行き、働く人は会社へ持って行き、旅行者は長い電車の旅で楽しむ駅弁という特別な種類を買う。弁当は実用的でもある。健康的な手作りの食事を持参でき、お金を節約し、何を食べるか管理できる。弁当は箱入り昼食をはるかに超える。心遣いと均衡の、小さく持ち運べる作品で、一日が連れて行くどこへでも、完全で美しい食事をもたらす。",
-        quiz: [
-          { q: "What does a typical bento contain?", options: ["Rice, a protein such as fish or egg, and a variety of vegetables", "Only sweets", "Just a drink"], answer: 0 },
-          { q: "What makes a bento special?", options: ["The care taken to arrange the food attractively", "That it is always cold and plain", "That it has no vegetables"], answer: 0 },
-          { q: "What is 'ekiben'?", options: ["A special kind of bento bought to enjoy on long train journeys", "A type of train ticket", "A cooking pot"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1211-5",
-        title: "Why Do Birds Migrate?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Twice a year, an astonishing event takes place in the skies above us. Millions upon millions of birds take to the air and travel enormous distances, some flying thousands of kilometres across continents and oceans. This great seasonal journey is called migration. But why do these birds make such a long and dangerous trip, instead of simply staying in one place?\n\nThe main reason birds migrate is to follow their food and the warm weather. Many birds that spend the summer in cooler places, such as northern Europe or North America, face a serious problem when winter comes. The cold arrives, plants stop growing, and the insects and other food they depend on disappear. If they stayed, they would struggle to survive.\n\nSo, as winter approaches, these birds fly south to warmer lands where food is still plentiful. There, they spend the cold months in comfort. Then, when spring returns to their northern homes, they make the long journey back, to enjoy the long summer days and raise their young where food is once again abundant.\n\nHow birds find their way across such huge distances is one of nature's great wonders. Scientists believe they use many clues, including the position of the sun and stars, and even the Earth's invisible magnetic field, to navigate.\n\nMigration is hard and risky, and it takes great strength. But for these birds, the long journey is worth it.\n\nSo birds migrate to chase the seasons, always travelling to where the weather is kind and food is plentiful, in a rhythm as old as the birds themselves.",
-        summaryJa: "なぜ鳥は渡りをするのかについて。年に二度、私たちの上空で驚くべき出来事が起こる。何百万もの鳥が空へ舞い上がり、途方もない距離を旅し、一部は大陸と海を越えて何千キロも飛ぶ。この大きな季節の旅を渡りという。だがなぜこの鳥は、単に一か所にとどまる代わりに、そんなに長く危険な旅をするのか。鳥が渡る主な理由は、食べ物と暖かい天気を追うためだ。北ヨーロッパや北アメリカなど涼しい場所で夏を過ごす多くの鳥は、冬が来ると深刻な問題に直面する。寒さが来て、植物は育つのをやめ、頼りにする昆虫やその他の食べ物が消える。とどまれば、生き延びるのに苦労するだろう。だから冬が近づくと、この鳥は、食べ物がまだ豊富な暖かい土地へ南へ飛ぶ。そこで寒い数か月を心地よく過ごす。それから北のすみかに春が戻ると、長い旅をして戻り、長い夏の日を楽しみ、食べ物が再び豊富な場所で雛を育てる。鳥がそんな巨大な距離をどうやって道を見つけるかは、自然の大きな驚異の一つだ。科学者は、太陽や星の位置、さらには地球の見えない磁場さえ含む多くの手がかりを使って進むと考えている。渡りは大変で危険で、大きな力が要る。だがこの鳥にとって、長い旅はその価値がある。鳥は季節を追って渡り、常に天気がやさしく食べ物が豊富な場所へ旅する。鳥そのものと同じくらい古いリズムで。",
-        quiz: [
-          { q: "What is the main reason birds migrate?", options: ["To follow their food and the warm weather", "To avoid other birds", "Because they dislike flying"], answer: 0 },
-          { q: "What problem do summer birds face when winter comes?", options: ["Food such as insects disappears in the cold", "There is too much food", "The days become too long"], answer: 0 },
-          { q: "How do scientists think birds find their way?", options: ["Using clues like the sun, stars, and Earth's magnetic field", "By following road signs", "They never know where they are going"], answer: 0 }
         ]
       }
     ]
