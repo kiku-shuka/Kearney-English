@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-19",
+    passages: [
+      {
+        id: "d1219-1",
+        title: "How Are People Paid? Salary and Wages",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "When people go to work, they expect to be paid. But did you know that there are different ways in which a person can be paid for their work? The two most common methods are called a wage and a salary. Though both mean money for work, they are organised quite differently, and understanding the difference is useful for anyone who works.\n\nA wage usually means being paid for each hour that you work. A worker paid a wage might earn, for example, a certain amount of money for every hour. If they work more hours, they earn more; if they work fewer, they earn less. Wages are common in jobs where the hours can change from week to week, such as in shops or restaurants.\n\nA salary is different. A salaried worker is paid a fixed amount for the year, usually divided into equal monthly payments. It does not matter if one week is a little busier than another; the payment stays the same. Salaries are common in office jobs and professional roles.\n\nEach way has its advantages. A salary gives a worker a steady, predictable income, which makes it easier to plan their spending. A wage can reward people directly for working extra hours.\n\nBesides their basic pay, workers may also receive other things, such as a bonus for good work, or paid holidays.\n\nSo a wage and a salary are two different ways of turning work into money. Knowing which one a job offers, and how it works, helps a worker understand exactly what they will earn.",
+        summaryJa: "人はどう給料を受け取るのか、給与と賃金について。人は働きに行くとき、給料を受け取ることを期待する。だが、働きに対して支払われる仕方に異なるものがあると知っていただろうか。最も一般的な二つの方法は、賃金と給与と呼ばれる。どちらも働きへのお金を意味するが、かなり違った仕組みで、違いを理解することは働く誰にとっても役立つ。賃金はたいてい、働いた各時間に対して支払われることを意味する。賃金で支払われる労働者は、例えば一時間ごとに一定の金額を稼ぐ。より多くの時間働けばより多く稼ぎ、少なければ少なく稼ぐ。賃金は、店や飲食店など、時間が週ごとに変わりうる仕事で一般的だ。給与は違う。給与制の労働者は年単位で固定された額を支払われ、たいてい等しい月々の支払いに分けられる。ある週が別の週より少し忙しくても関係ない。支払いは同じままだ。給与は事務仕事や専門職で一般的だ。どちらの仕方にも利点がある。給与は労働者に安定した予測できる収入を与え、支出を計画しやすくする。賃金は、余分に働くことに人に直に報いられる。基本の給料のほか、労働者は、良い働きへの賞与や有給休暇など、他のものも受け取るかもしれない。賃金と給与は、働きをお金に変える二つの異なる仕方だ。仕事がどちらを提供し、どう働くか知ることは、労働者が正確に何を稼ぐか理解する助けになる。",
+        quiz: [
+          { q: "What does being paid a 'wage' usually mean?", options: ["Being paid for each hour that you work", "Being paid the same fixed amount no matter the hours", "Being paid only once a year"], answer: 0 },
+          { q: "How is a 'salary' usually organised?", options: ["A fixed amount for the year, divided into equal monthly payments", "A different amount every single day", "Only paid when the worker asks"], answer: 0 },
+          { q: "What is one advantage of a salary?", options: ["It gives a steady, predictable income that is easier to plan around", "It changes wildly every week", "It can never be planned for"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1219-2",
+        title: "How Does an Escalator Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "In shopping centres, train stations, and airports, escalators carry streams of people smoothly up and down between floors, without anyone having to climb a single step. An escalator is simply a moving staircase. But how does a solid staircase move, and how do its steps magically appear at the bottom and flatten out at the top?\n\nThe heart of an escalator is a long loop of steps joined together, rather like a giant chain. This chain of steps runs in a continuous loop: the steps you stand on travel up (or down) on the side you can see, then, at the end, they turn and travel back on the hidden side, underneath, before coming around again. A powerful electric motor drives this loop, keeping the steps moving steadily.\n\nThe clever part is what happens at the top and bottom. If the steps stayed as steps all the way, it would be very difficult and dangerous to step on and off. To solve this, the steps are designed so that, as they reach the top or bottom, they slide together and flatten out, forming a smooth, flat surface like a moving walkway. This gives you a moment to step on or off safely before the steps rise up again.\n\nThe handrail moves too, at the same speed as the steps, so that you can hold on steadily as you ride.\n\nSo an escalator is a clever loop of moving steps, driven by a motor and flattening at each end, carrying us effortlessly from floor to floor.",
+        summaryJa: "エスカレーターはどう働くのかについて。商業施設、駅、空港で、エスカレーターは人の流れを階の間で滑らかに上下に運ぶ。誰も一段も登らずに。エスカレーターは単に動く階段だ。だが固い階段はどう動き、その段はどうやって魔法のように下に現れ、上で平らになるのか。エスカレーターの心臓は、つながれた段の長い輪で、巨大な鎖のようなものだ。この段の鎖は切れ目のない輪で動く。あなたが立つ段は、見える側を上へ（または下へ）進み、端で向きを変え、下の隠れた側を戻り、また回ってくる。強力な電動モーターがこの輪を動かし、段を着実に動かし続ける。巧妙な部分は、上と下で起こることだ。段が最後まで段のままなら、乗り降りは非常に難しく危険だろう。これを解くため、段は、上や下に達すると、互いに滑り合わさって平らになり、動く歩道のような滑らかで平らな面を作るよう設計されている。これが、段がまた立ち上がる前に、安全に乗り降りする一瞬を与える。手すりも動き、段と同じ速さで動くので、乗っている間しっかりつかまれる。エスカレーターは、モーターで動かされ各端で平らになる、動く段の巧妙な輪で、私たちを楽々と階から階へ運ぶ。",
+        quiz: [
+          { q: "What is at the heart of an escalator?", options: ["A long loop of steps joined together, driven by a motor", "A pool of water", "A large magnet"], answer: 0 },
+          { q: "What happens to the steps at the top and bottom?", options: ["They slide together and flatten out to form a smooth surface", "They disappear completely", "They stack up into a pile"], answer: 0 },
+          { q: "What does the handrail do?", options: ["It moves at the same speed as the steps so you can hold on steadily", "It stays completely still", "It moves much faster than the steps"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1219-3",
+        title: "Why Do Countries Have Governments?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Every country in the world has a government. We hear about governments in the news every day, but have you ever stopped to ask why they exist at all? Why does a nation of millions of people need a group of leaders to run it? The answer becomes clear when we imagine what life might be like with no government at all.\n\nWhen many millions of people live together in one country, countless problems and needs arise that no single person or family can solve alone. Who will build and repair the roads that everyone uses? Who will run schools and hospitals? Who will make sure the water is safe to drink? Who will protect people from crime, or help them after a disaster? A government exists to take care of these shared needs.\n\nTo do this, a government does a few key things. First, it makes laws, the rules that everyone must follow so that people can live together safely and fairly. Second, it provides public services, such as roads, schools, and safety, which are paid for through taxes. Third, it settles disagreements and keeps order, so that problems are solved peacefully rather than through fighting.\n\nGovernments come in many forms, and countries choose their leaders in different ways. People do not always agree with their government's decisions, and debating those decisions is a normal part of public life.\n\nSo a country has a government to manage the needs that a huge group of people share. It is how millions of strangers can live together in a single, organised society.",
+        summaryJa: "なぜ国には政府があるのかについて。世界のどの国にも政府がある。毎日ニュースで政府のことを聞くが、なぜそれが存在するのか、立ち止まって尋ねたことはあるだろうか。なぜ何百万もの人の国を運営するのに、指導者の集団が要るのか。政府がまったくない暮らしがどんなものか想像すると、答えははっきりする。何百万もの人が一つの国で共に暮らすと、一人の人や一家では解けない、数えきれぬ問題や必要が生じる。皆が使う道路を誰が造り直すのか。学校や病院を誰が運営するのか。水が安全に飲めるよう誰が確かめるのか。犯罪から人を守り、災害の後に助けるのは誰か。政府はこの共有の必要を世話するために存在する。そのため、政府はいくつかの鍵となることをする。第一に法律、つまり人々が安全に公平に共に暮らせるよう皆が従わねばならない規則を作る。第二に、道路・学校・安全などの公共サービスを提供し、これは税金で賄われる。第三に、対立を収め秩序を保ち、問題が争いでなく平和に解かれるようにする。政府は多くの形をとり、国々は様々な仕方で指導者を選ぶ。人々は政府の決定に常に賛成するわけではなく、その決定を論じることは公共の暮らしの普通の一部だ。国に政府があるのは、巨大な人の集団が共有する必要を管理するためだ。何百万もの見知らぬ者同士が、一つの組織された社会で共に暮らせる仕組みだ。",
+        quiz: [
+          { q: "Why does a country need a government?", options: ["To take care of shared needs that no single person can solve alone", "Because governments are fun to watch", "To make life more difficult"], answer: 0 },
+          { q: "What is one key thing a government does?", options: ["Makes laws so people can live together safely and fairly", "Builds nothing and makes no rules", "Keeps all services secret"], answer: 0 },
+          { q: "How are public services such as roads and schools paid for?", options: ["Through taxes", "They are always free to provide", "By selling the roads"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1219-4",
+        title: "Tatami: The Traditional Japanese Floor",
+        level: "★★☆",
+        genre: "日本",
+        text: "When you step into a traditional Japanese room, you may notice that the floor is not made of wood or carpet, but of large, firm mats with a soft, grassy smell. These are tatami mats, and for many centuries they have been the traditional flooring of Japanese homes. To this day, many houses keep at least one tatami room.\n\nA tatami mat is made from natural materials. Traditionally, it has a thick, firm core, which is then covered with a woven surface made from a kind of soft rush grass. This gives the mat its gentle green colour when new, its pleasant natural smell, and a surface that is firm but softer than a wooden floor. The edges are usually finished with a band of cloth.\n\nTatami mats come in a standard rectangular shape and size, and this has led to an interesting custom. In Japan, the size of a room is often measured not in metres, but by the number of tatami mats that would fit inside it. People might speak of a \"six-mat room,\" and everyone understands roughly how big that is.\n\nLiving with tatami shapes how a room is used. People usually remove their shoes and may sit or even sleep directly on the mats, so the floor is kept very clean.\n\nSo tatami is far more than simple flooring. With its natural materials, calm colour, and gentle smell, it is a quiet, comfortable foundation of the traditional Japanese home, shaping the very feel of the rooms we live in.",
+        summaryJa: "畳、日本の伝統的な床について。伝統的な日本の部屋に足を踏み入れると、床が木やカーペットでなく、柔らかな草の匂いのする大きくしっかりした敷物でできていることに気づくかもしれない。これが畳で、何世紀もの間、日本の家の伝統的な床だった。今日でも、多くの家は少なくとも一つの畳の部屋を保つ。畳は自然の材料から作られる。伝統的に、厚くしっかりした芯があり、それが一種の柔らかいイグサから作られた織りの表面で覆われる。これが新しいときの優しい緑の色、心地よい自然な匂い、そして木の床より柔らかいがしっかりした面を与える。縁はたいてい布の帯で仕上げられる。畳は標準の長方形の形と大きさで作られ、これが面白い習慣を生んだ。日本では、部屋の広さがしばしばメートルでなく、中に収まる畳の枚数で測られる。人々は「六畳間」と言い、皆それがおおよそどれくらいの広さか分かる。畳とともに暮らすことは、部屋の使い方を形づくる。人々はたいてい靴を脱ぎ、畳に直に座ったり眠ったりさえするので、床はとても清潔に保たれる。畳は単純な床をはるかに超える。自然の材料、穏やかな色、優しい匂いで、伝統的な日本の家の静かで心地よい土台であり、私たちが暮らす部屋の感じそのものを形づくる。",
+        quiz: [
+          { q: "What is a tatami mat's surface traditionally made from?", options: ["A woven covering made from a kind of soft rush grass", "Plastic sheets", "Thin metal"], answer: 0 },
+          { q: "How is the size of a room often measured in Japan?", options: ["By the number of tatami mats that would fit inside it", "By its weight", "By how many windows it has"], answer: 0 },
+          { q: "How does living with tatami shape how a room is used?", options: ["People remove their shoes and may sit or sleep on the mats, keeping the floor clean", "People wear heavy boots indoors", "People never enter the room"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1219-5",
+        title: "How Does Our Memory Work?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Think of your favourite song, the face of a friend, or what you ate for breakfast. In an instant, your mind can bring back all of these. This amazing ability to store and recall information is called memory, and it is one of the most important things the human brain does. But how does our memory actually work?\n\nScientists often describe memory as having different stages. First, there is short-term memory. This holds a small amount of information for just a short time, perhaps a few seconds, such as a phone number you are about to dial. Short-term memory is like a small desk: useful, but with very limited space, and things on it are quickly cleared away.\n\nIf a piece of information is important, or if we go over it again and again, it can pass into long-term memory. This is the brain's vast, lasting store, where memories can stay for years or even a whole lifetime. Here the brain keeps everything from facts and skills to the events of our lives.\n\nHow do we move things into long-term memory? Repetition helps a great deal; this is why practising something again and again helps you remember it. Sleep is also very important, as the brain uses sleep to sort through the day and strengthen important memories.\n\nMemory is not perfect, however. We forget things, and our memories can even change over time.\n\nSo memory is the brain's remarkable system for storing and recalling our experiences, a living library that holds who we are and everything we have learned.",
+        summaryJa: "記憶はどう働くのかについて。好きな歌、友人の顔、朝食に食べたものを思い浮かべよう。一瞬で、心はこれらすべてを呼び戻せる。情報を蓄え呼び出すこの驚くべき能力を記憶といい、人間の脳がする最も重要なことの一つだ。だが記憶は実際どう働くのか。科学者はしばしば記憶を異なる段階があるものとして説明する。まず、短期記憶がある。これは少量の情報をほんの短い間、おそらく数秒だけ保つ。今まさにかけようとする電話番号などだ。短期記憶は小さな机のようだ。役立つが、場所がとても限られ、その上のものは素早く片づけられる。情報が重要であれば、あるいは何度も繰り返せば、長期記憶に移れる。これは脳の広大で持続する蓄えで、記憶は何年も、あるいは一生さえとどまれる。ここで脳は、事実や技能から人生の出来事まで、すべてを保つ。どうやって長期記憶に移すのか。繰り返しが大いに助ける。だから何かを何度も練習すると覚える助けになる。睡眠もとても重要で、脳は睡眠を使ってその日を整理し、重要な記憶を強める。だが記憶は完璧ではない。私たちは物事を忘れ、記憶は時とともに変わりさえする。記憶は、経験を蓄え呼び出す脳の注目すべき仕組みで、私たちが誰か、学んだすべてを保つ、生きた図書館だ。",
+        quiz: [
+          { q: "What does short-term memory do?", options: ["Holds a small amount of information for just a short time", "Stores memories for a whole lifetime", "Controls the heartbeat"], answer: 0 },
+          { q: "What helps move information into long-term memory?", options: ["Repetition — going over it again and again", "Forgetting it immediately", "Never thinking about it"], answer: 0 },
+          { q: "Why is sleep important for memory?", options: ["The brain uses sleep to sort through the day and strengthen important memories", "Sleep erases all memories", "Sleep has no effect on memory"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-18",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What are the tiny structures on the tongue that detect taste called?", options: ["Taste buds", "Blood vessels", "Muscles"], answer: 0 },
           { q: "What is the fifth basic taste that scientists now recognise?", options: ["Umami, a savoury taste found in foods like cheese and soup", "A spicy taste", "A cold taste"], answer: 0 },
           { q: "Why does food seem to have little flavour when you have a blocked nose?", options: ["Taste and smell work closely together, and smell is blocked", "The tongue stops working in winter", "Food loses all its chemicals"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-12",
-    passages: [
-      {
-        id: "d1212-1",
-        title: "What Is Profit?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Why do people start businesses? There are many reasons, but for most companies, one goal is essential: to make a profit. Profit is one of the most important ideas in all of business, and understanding it is simple once you see how it works.\n\nProfit is the money a business has left over after it has paid for all of its costs. Imagine a small bakery. Each day, it earns money by selling bread and cakes. This money coming in is called revenue. But the bakery also has to spend money: on flour and sugar, on the wages of its workers, on electricity, and on rent for the shop. These are its costs.\n\nProfit is simply what remains when you take the costs away from the revenue. If the bakery earns 1,000 in a day but spends 700 on all its costs, its profit is 300. If, however, the costs are higher than the revenue, the business makes a loss, which is the opposite of a profit.\n\nWhy does profit matter so much? Profit is what allows a business to survive and grow. A company can use its profit to pay its owners, to save for hard times, or to invest in becoming bigger and better, perhaps by opening a new shop or buying better equipment.\n\nA business that never makes a profit cannot last for long.\n\nSo profit is the reward that is left after all the bills are paid. It is the lifeblood that keeps a business alive and gives it the means to grow.",
-        summaryJa: "利益とは何かについて。なぜ人は商いを始めるのか。理由は多いが、ほとんどの会社にとって、一つの目標が不可欠だ。利益を上げることだ。利益は商い全体で最も重要な考えの一つで、どう働くか分かれば理解は単純だ。利益とは、商いがすべての費用を払った後に残るお金だ。小さなパン屋を想像しよう。毎日、パンや菓子を売ってお金を稼ぐ。この入ってくるお金を収益という。だがパン屋はお金を使いもせねばならない。小麦粉や砂糖に、働く人の賃金に、電気に、店の家賃に。これが費用だ。利益は単に、収益から費用を引いて残るものだ。パン屋が一日に1,000稼ぎ、すべての費用に700使えば、利益は300だ。だが費用が収益より高ければ、商いは損失を出し、それは利益の逆だ。なぜ利益はそれほど大切なのか。利益は、商いが生き延び成長できるようにするものだ。会社は利益を、持ち主に払うのに、苦しい時に備えて蓄えるのに、あるいはより大きくより良くなる投資に使える。おそらく新しい店を開いたり、より良い設備を買ったりして。決して利益を上げない商いは長く続けない。利益は、すべての勘定を払った後に残る報酬だ。商いを生かし続け、成長する手段を与える命の血だ。",
-        quiz: [
-          { q: "What is profit?", options: ["The money left over after a business pays all its costs", "The total money coming in before any costs", "A kind of tax"], answer: 0 },
-          { q: "If a bakery earns 1,000 but spends 700 on costs, what is its profit?", options: ["300", "1,000", "700"], answer: 0 },
-          { q: "Why does profit matter so much?", options: ["It allows a business to survive and grow", "It makes a business close down", "It has no real use"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1212-2",
-        title: "How Does a Lock and Key Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Every day we trust locks to keep our homes, our bicycles, and our valuables safe. We slide in a key, give it a turn, and the lock opens as if by magic, yet the wrong key will not work at all. How does a simple metal lock know the difference between the right key and the wrong one?\n\nThe most common type of lock contains a clever system of small pins. Inside the lock is a round part called the plug, which must turn in order to open the lock. But the plug is held still by a set of small metal pins of different lengths, which drop down and block it from turning. As long as these pins are in the way, the plug cannot move, and the door stays locked.\n\nHere is where the key comes in. If you look closely at a key, you will see that its top edge is cut into a jagged shape of different heights. When you push the correct key into the lock, these bumps and dips push each pin up by exactly the right amount. When every pin is lifted to precisely the correct height, they all line up and clear the way, allowing the plug to turn freely and the lock to open.\n\nA wrong key has the wrong pattern of bumps. It lifts the pins to the wrong heights, so they still block the plug, and the lock will not turn.\n\nSo a lock and key work like a tiny, precise puzzle. Only the key with exactly the right shape can solve it and open the lock.",
-        summaryJa: "錠と鍵の仕組みについて。毎日、私たちは家・自転車・貴重品を守るため錠を信頼する。鍵を差し込み、回すと、まるで魔法のように錠が開く。だが間違った鍵はまったく働かない。単純な金属の錠は、どうやって正しい鍵と間違った鍵の違いを知るのか。最も一般的な種類の錠は、小さなピンの巧妙な仕組みを含む。錠の中にはプラグと呼ばれる丸い部分があり、錠を開けるには回らねばならない。だがプラグは、異なる長さの小さな金属のピンの組に静止させられ、それが落ちて回転を妨げる。このピンが邪魔している限り、プラグは動けず、扉は施錠されたままだ。ここで鍵が登場する。鍵をよく見ると、その上の縁が異なる高さのぎざぎざの形に切られているのが分かる。正しい鍵を錠に押し込むと、この凸凹が各ピンをちょうど正しい分だけ押し上げる。すべてのピンが正確に正しい高さに持ち上げられると、みな一直線に並んで道を開け、プラグが自由に回り、錠が開く。間違った鍵は凸凹の型が違う。ピンを間違った高さに持ち上げるので、なおプラグを妨げ、錠は回らない。錠と鍵は小さく精密なパズルのように働く。ちょうど正しい形の鍵だけがそれを解き、錠を開けられる。",
-        quiz: [
-          { q: "What holds the plug still so the lock stays closed?", options: ["A set of small metal pins of different lengths", "A drop of glue", "A tiny battery"], answer: 0 },
-          { q: "What does the correct key do to the pins?", options: ["It pushes each pin up to exactly the right height so they line up", "It melts the pins", "It removes the pins completely"], answer: 0 },
-          { q: "Why does a wrong key fail to open the lock?", options: ["It lifts the pins to the wrong heights, so they still block the plug", "It is too heavy to turn", "It is the wrong colour"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1212-3",
-        title: "How Does International Mail Work?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Imagine writing a letter and posting it in a small box on your street. A week or two later, that same letter is delivered to a friend living on the other side of the world, in a completely different country. This everyday miracle happens millions of times a day, and it only works because the countries of the world cooperate in a remarkable way.\n\nAt first, there seems to be a problem. Each country has its own postal service, its own stamps, and its own language. How can a letter posted in one country be understood and delivered by a totally separate postal system in another?\n\nThe answer is international cooperation. Long ago, the nations of the world agreed to work together on mail. They created shared rules so that almost every country's post office agrees to accept, carry, and deliver letters coming from other countries.\n\nSo when you post an international letter, your own country's postal service collects it and carries it to the border. There, it is handed over to the destination country's postal service, which takes responsibility for the final delivery, carrying it the last distance to your friend's door.\n\nThe stamp you buy helps pay for this whole journey, and countries have systems to share these costs fairly between them.\n\nBecause of this quiet agreement, a letter can pass smoothly from the hands of one nation's postal workers into another's.\n\nSo international mail is a beautiful example of global teamwork, a worldwide chain of trust that carries our words and parcels across every border on Earth.",
-        summaryJa: "国際郵便はどう働くのかについて。手紙を書き、通りの小さな箱に投函すると想像しよう。一、二週間後、その同じ手紙が、世界の反対側、まったく異なる国に住む友人に届けられる。この日常の奇跡は毎日何百万回も起こり、それは世界の国々が見事な仕方で協力してのみ働く。初めは、問題があるように見える。どの国も独自の郵便事業、独自の切手、独自の言語を持つ。ある国で投函された手紙を、別の国のまったく別個の郵便の仕組みが、どう理解し届けられるのか。答えは国際協力だ。昔、世界の国々は郵便で協力することに合意した。共有の規則を作り、ほぼすべての国の郵便局が、他国から来る手紙を受け取り、運び、届けることに同意する。だから国際郵便を投函すると、自国の郵便事業がそれを集め、国境まで運ぶ。そこで宛先国の郵便事業に引き渡され、最後の配達の責任を負い、友人の戸口まで最後の距離を運ぶ。買う切手は、この旅全体の費用を払う助けになり、国々はこの費用を互いに公平に分ける仕組みを持つ。この静かな合意のおかげで、手紙は一つの国の郵便職員の手から別の国の手へ滑らかに渡れる。国際郵便は世界的な協働の美しい例で、私たちの言葉と小包を地球のあらゆる国境を越えて運ぶ、世界規模の信頼の鎖だ。",
-        quiz: [
-          { q: "Why is it surprising that international mail works?", options: ["Each country has its own postal service, stamps, and language", "Letters can walk by themselves", "Every country shares one post office"], answer: 0 },
-          { q: "What makes international mail possible?", options: ["Countries agreed on shared rules to accept and deliver each other's mail", "One country delivers all the world's mail", "Letters are carried only by travellers"], answer: 0 },
-          { q: "Who makes the final delivery to your friend's door?", options: ["The destination country's postal service", "Your own country's postal service", "The friend themselves"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1212-4",
-        title: "Origami: The Art of Paper Folding",
-        level: "★★☆",
-        genre: "日本",
-        text: "Take a simple square of paper. With nothing but careful folding, no scissors and no glue, it can be transformed into a graceful crane, a leaping frog, or a delicate flower. This beautiful art of folding paper is called origami, and it is one of Japan's most charming and well-loved traditions.\n\nThe word origami comes from two Japanese words meaning \"folding\" and \"paper.\" The rules are simple but strict: you start with a flat piece of paper, usually a square, and create your design using only folds. A skilled folder can make astonishingly detailed shapes, from simple animals to complex dragons, all from one uncut sheet.\n\nOrigami is enjoyed by people of all ages in Japan, and it is often one of the first crafts that children learn. It is far more than just play, however. Folding origami teaches patience, care, and the ability to follow steps in the right order. It also helps develop clever fingers and a good sense of shapes.\n\nThe most famous origami model of all is the paper crane. In Japan, the crane is a symbol of good luck and long life. There is a well-known belief that a person who folds a thousand paper cranes may be granted a wish, and strings of colourful cranes are often made as a heartfelt sign of hope.\n\nToday, origami is loved all around the world.\n\nSo origami is proof that great beauty can come from the simplest things. With patience and a single square of paper, anyone can create a small work of art.",
-        summaryJa: "折り紙、紙を折る芸術について。単純な一枚の四角い紙を取ろう。はさみも糊も使わず、丁寧に折るだけで、優美な鶴、跳ねる蛙、繊細な花に変えられる。この美しい紙を折る芸術を折り紙といい、日本の最も魅力的で愛される伝統の一つだ。折り紙という語は、「折る」と「紙」を意味する二つの日本語から来る。規則は単純だが厳格だ。平らな紙、たいてい四角から始め、折りだけで意匠を作る。熟練した折り手は、単純な動物から複雑な竜まで、驚くほど精巧な形を、一枚の切らない紙から作れる。折り紙は日本であらゆる年齢の人に楽しまれ、しばしば子どもが最初に学ぶ工作の一つだ。だが単なる遊びをはるかに超える。折り紙を折ることは、忍耐・心遣い・正しい順に手順を追う力を教える。器用な指と形の良い感覚を育てる助けにもなる。最も有名な折り紙の型は折り鶴だ。日本で鶴は幸運と長寿の象徴だ。千羽の折り鶴を折る人は願いがかなうかもしれないという有名な言い伝えがあり、色とりどりの鶴の連なりがしばしば心からの希望のしるしとして作られる。今日、折り紙は世界中で愛される。折り紙は、最も単純なものから大きな美が生まれうる証だ。忍耐と一枚の四角い紙があれば、誰でも小さな芸術作品を作れる。",
-        quiz: [
-          { q: "What are the rules of origami?", options: ["Start with a piece of paper and create a design using only folds, no scissors or glue", "Cut the paper into many pieces", "Use glue and paint only"], answer: 0 },
-          { q: "What skills does folding origami teach?", options: ["Patience, care, and following steps in the right order", "Running fast", "Shouting loudly"], answer: 0 },
-          { q: "What is the paper crane a symbol of in Japan?", options: ["Good luck and long life", "Bad weather", "Hunger"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1212-5",
-        title: "Why Does Ice Float?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Drop an ice cube into a glass of water, and it floats. Look at a frozen pond in winter, and you will see a solid layer of ice sitting on top of the liquid water below. We see this so often that it seems completely normal. But it is actually very strange, and understanding why reveals one of water's most unusual and important secrets.\n\nNormally, when a liquid becomes a solid, it gets denser and heavier, and the solid form sinks. Most substances behave this way. So we might expect ice, the solid form of water, to be heavier than liquid water and to sink to the bottom. Yet ice does the opposite: it floats.\n\nThe reason is that water is unusual. When water freezes into ice, its tiny particles arrange themselves into a special open pattern that actually takes up more space than the liquid. Because the same amount of water now fills more space as ice, the ice is lighter, or less dense, than the water around it. And anything less dense than water will float.\n\nThis strange behaviour is incredibly important for life. In winter, because ice floats, it forms a layer on top of a lake or pond, not the bottom. This floating ice acts like a blanket, keeping the water below from freezing solid. This allows fish and other creatures to survive the winter in the liquid water beneath the ice.\n\nSo ice floats because frozen water takes up more space and becomes lighter, a small, strange fact that helps keep life safe through the cold.",
-        summaryJa: "なぜ氷は浮くのかについて。氷の塊を水の入ったコップに落とすと、浮く。冬の凍った池を見ると、下の液体の水の上に固い氷の層が乗っているのが見える。あまりによく見るので、まったく普通に思える。だが実はとても奇妙で、なぜかを理解すると、水の最も珍しく重要な秘密の一つが明らかになる。普通、液体が固体になると、より密に重くなり、固体の形は沈む。ほとんどの物質はこう振る舞う。だから水の固体の形である氷は、液体の水より重く、底に沈むと思うかもしれない。だが氷は逆をする。浮くのだ。理由は、水が珍しいからだ。水が凍って氷になると、その小さな粒が、実は液体より多くの場所を取る特別な開いた型に自らを並べる。同じ量の水が今や氷としてより多くの場所を満たすので、氷は周りの水より軽い、つまり密度が低い。そして水より密度の低いものは何でも浮く。この奇妙な振る舞いは生命にとって信じがたく重要だ。冬、氷が浮くので、湖や池の底でなく上に層を作る。この浮く氷は毛布のように働き、下の水が固く凍るのを防ぐ。これが魚やその他の生き物が、氷の下の液体の水の中で冬を生き延びることを可能にする。氷が浮くのは、凍った水がより多くの場所を取り軽くなるからで、寒さの間、生命を安全に保つ助けになる、小さく奇妙な事実だ。",
-        quiz: [
-          { q: "What do most substances do when they turn from liquid to solid?", options: ["They get denser and the solid form sinks", "They always float", "They disappear"], answer: 0 },
-          { q: "Why does ice float on water?", options: ["Frozen water takes up more space, so ice is less dense than water", "Ice is heavier than water", "Ice is pushed up by fish"], answer: 0 },
-          { q: "Why is floating ice important for life?", options: ["It acts like a blanket, keeping the water below from freezing solid", "It makes the whole pond freeze faster", "It has no effect on living things"], answer: 0 }
         ]
       }
     ]
