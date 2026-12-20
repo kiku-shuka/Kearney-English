@@ -283,7 +283,19 @@ KE_DATA.extraSentences = [
   { id: "w2650-s09", ja: "その条件は受け入れかねます。", en: "I'm afraid we can't accept those terms.", note: "terms = 条件" },
   { id: "w2650-s10", ja: "引き続きよろしくお願いいたします。", en: "Thank you for your continued support.", note: "continued support = 引き続きのご支援" },
   { id: "w2650-s11", ja: "なるべく早くお返事します。", en: "I'll reply as soon as I can.", note: "as soon as I can = できるだけ早く" },
-  { id: "w2650-s12", ja: "この件は私が責任を持ちます。", en: "I'll take responsibility for this.", note: "take responsibility for = 〜の責任を持つ" }
+  { id: "w2650-s12", ja: "この件は私が責任を持ちます。", en: "I'll take responsibility for this.", note: "take responsibility for = 〜の責任を持つ" },
+  { id: "w2651-s01", ja: "ご確認いただけますでしょうか。", en: "Could you confirm this for me?", note: "confirm = 確認する" },
+  { id: "w2651-s02", ja: "もう少し詳しく教えていただけますか。", en: "Could you tell me more about that?", note: "丁寧に詳細を求める型" },
+  { id: "w2651-s03", ja: "私の理解では、こういうことです。", en: "The way I understand it is this.", note: "The way I understand it = 私の理解では" },
+  { id: "w2651-s04", ja: "問題が起きたらすぐ知らせてください。", en: "Please let me know right away if any problem comes up.", note: "come up = 持ち上がる・起きる" },
+  { id: "w2651-s05", ja: "それは想定外でした。", en: "That was unexpected.", note: "unexpected = 予想外の" },
+  { id: "w2651-s06", ja: "条件を交渉させていただきたいのですが。", en: "I'd like to negotiate the terms.", note: "negotiate = 交渉する" },
+  { id: "w2651-s07", ja: "予定を調整し直します。", en: "I'll rearrange my schedule.", note: "rearrange = 調整し直す" },
+  { id: "w2651-s08", ja: "今後の見通しを共有させてください。", en: "Let me share my outlook with you.", note: "outlook = 見通し" },
+  { id: "w2651-s09", ja: "ご都合のよい時間はいつでしょうか。", en: "When would be a good time for you?", note: "日程調整の定番" },
+  { id: "w2651-s10", ja: "こちらの不手際でした。申し訳ありません。", en: "That was our mistake. I'm sorry.", note: "率直に非を認める表現" },
+  { id: "w2651-s11", ja: "前向きに検討いたします。", en: "I'll give it serious thought.", note: "give it serious thought = 真剣に検討する" },
+  { id: "w2651-s12", ja: "良い週末をお過ごしください。", en: "Have a good weekend.", note: "週末前の別れの挨拶" }
 ];
 
 /* 型・表現の追加（phrases.js の items と同スキーマ: {id, en, ja, tip}） */
@@ -801,6 +813,24 @@ KE_DATA.extraShadowing = [
       { s: "A", en: "Of course. We specialize in software for small businesses.", ja: "もちろんです。弊社は小規模企業向けのソフトウェアを専門にしています。" },
       { s: "B", en: "That sounds very interesting. Please tell me more.", ja: "とても興味深いですね。もっと詳しく教えてください。" }
     ]
+  },
+  {
+    id: "w2651-sh1",
+    title: "数量割引の電話交渉",
+    level: "★★☆",
+    description: "まとまった数量を注文する代わりに割引をお願いできないか、仕入先に電話で相談する場面。",
+    lines: [
+      { s: "A", en: "Hello, this is Kenji from Aoki Foods. I'd like to ask about a larger order.", ja: "もしもし、青木フーズの健二です。より大きな注文についてお尋ねしたいのですが。" },
+      { s: "B", en: "Of course. How many units are you thinking of?", ja: "もちろんです。何個をお考えですか？" },
+      { s: "A", en: "About five hundred, if we can agree on the price.", ja: "価格で折り合えれば、500個ほどです。" },
+      { s: "B", en: "That's a good quantity. What price did you have in mind?", ja: "良い数量ですね。どのくらいの価格をお考えでしたか？" },
+      { s: "A", en: "For such a large order, could you offer a discount?", ja: "これほど大きな注文なので、割引していただけますか？" },
+      { s: "B", en: "Let me see. I could take ten percent off for five hundred units.", ja: "ええと。500個なら10パーセント引きにできます。" },
+      { s: "A", en: "Would you consider fifteen percent? We hope to order again soon.", ja: "15パーセントはご検討いただけますか？近いうちにまた注文したいと思っています。" },
+      { s: "B", en: "I understand. Let's meet in the middle at twelve percent.", ja: "承知しました。間を取って12パーセントでいかがでしょう。" },
+      { s: "A", en: "That sounds fair. Thank you very much.", ja: "それなら納得です。ありがとうございます。" },
+      { s: "B", en: "Great. I'll email you the details to confirm.", ja: "いいですね。確認のため詳細をメールします。" }
+    ]
   }
 ];
 
@@ -1081,6 +1111,18 @@ KE_DATA.extraPrep = [
   {
     id: "w2650-t03", ja: "人は生涯にわたって新しいことを学び続けるべきだと思いますか？", en: "Should people keep learning new things throughout their lives?",
     sample: { point: "Yes, I strongly believe that people should keep learning throughout their whole lives.", reason: "The main reason is that the world changes quickly, so new skills keep us useful and confident, and learning also keeps the mind active and life interesting.", example: "For example, an older person who learns to use a smartphone or takes up a new hobby often feels more connected, capable, and happy.", point2: "So lifelong learning is valuable at any age, both for practical reasons and for the simple joy of discovering something new." }
+  },
+  {
+    id: "w2651-t01", ja: "人々はソーシャルメディアを使う時間を減らすべきだと思いますか？", en: "Should people reduce how much time they spend on social media?",
+    sample: { point: "I think many people would benefit from reducing their social media use, though it also has real value.", reason: "The main reason is that too much time on social media can harm sleep, focus, and mood, yet it also helps us stay in touch and find useful information.", example: "For example, someone who checks their phone constantly may feel anxious and distracted, while using it for just a short time each day can keep the benefits without the stress.", point2: "So rather than giving it up completely, using social media in a limited, mindful way is usually the healthiest choice." }
+  },
+  {
+    id: "w2651-t02", ja: "他の国の文化について学ぶことは大切だと思いますか？", en: "Is it important to learn about the cultures of other countries?",
+    sample: { point: "Yes, I believe learning about other cultures is very important in today's connected world.", reason: "The main reason is that understanding other cultures helps us communicate, avoid misunderstandings, and respect people who are different from us.", example: "For example, someone who learns about another country's customs before visiting can avoid giving offence by accident and will often be welcomed much more warmly.", point2: "So learning about other cultures is not just interesting, but a key skill for living and working in a global world." }
+  },
+  {
+    id: "w2651-t03", ja: "都市にはもっと公園や緑地を作るべきだと思いますか？", en: "Should cities create more parks and green spaces?",
+    sample: { point: "Yes, I strongly believe that cities should create more parks and green spaces.", reason: "The main reason is that green spaces improve people's health and happiness, clean the air, and give city residents a place to relax and exercise.", example: "For example, a crowded neighbourhood with a new park gives families somewhere to play and older people somewhere to walk, making the whole area more pleasant.", point2: "So although land in cities is limited and expensive, investing in parks brings great benefits to everyone who lives there." }
   }
 ];
 
