@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-20",
+    passages: [
+      {
+        id: "d1220-1",
+        title: "Why Do Deadlines Matter?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "A deadline is a fixed time by which a piece of work must be finished. In school, at work, and in everyday life, we meet deadlines all the time. Many people see deadlines as stressful enemies, but in truth, deadlines are extremely useful tools. So why do they matter so much, and how can we meet them well?\n\nThe first reason deadlines matter is that they help people work together. In most companies, one person's work depends on another's. If a designer is late finishing a drawing, the person who must build from it cannot start. A shared deadline keeps everyone moving in step, like musicians keeping the same beat.\n\nDeadlines also help us keep our promises. When a company tells a customer their order will arrive on Friday, that is a kind of deadline. Meeting it builds trust; missing it disappoints people and can damage the company's good name.\n\nThere is a psychological reason too. A clear deadline helps us focus and actually get things done. Without one, a task can drift on forever, always left for \"later.\" A deadline turns a vague wish into a real plan.\n\nHow can we meet deadlines well? The secret is usually to start early and to break a big job into smaller steps, finishing a little at a time rather than rushing everything at the last minute.\n\nSo deadlines are not just pressure. They help teams work together, keep promises to others, and turn our good intentions into finished work. Used wisely, a deadline is a friend, not an enemy.",
+        summaryJa: "なぜ締め切りは大切なのかについて。締め切りとは、仕事を終えねばならない決まった時刻だ。学校でも職場でも日常でも、私たちは絶えず締め切りに向き合う。多くの人は締め切りをストレスの多い敵と見るが、実は締め切りはきわめて役立つ道具だ。ではなぜそれほど大切で、どうすればうまく守れるのか。締め切りが大切な第一の理由は、人々が共に働くのを助けることだ。ほとんどの会社で、一人の仕事は別の人の仕事に依存する。設計者が図面を仕上げるのが遅れれば、それをもとに作る人は始められない。共有の締め切りは、同じ拍子を保つ音楽家のように、皆を歩調を合わせて動かし続ける。締め切りは約束を守る助けにもなる。会社が客に注文は金曜に届くと伝えれば、それは一種の締め切りだ。守れば信頼を築き、破れば人を失望させ、会社の評判を損ないうる。心理的な理由もある。明確な締め切りは、集中し実際に物事を片づける助けになる。それがないと、仕事はいつまでも漂い、常に「後で」に回される。締め切りは漠然とした願いを本当の計画に変える。どうすればうまく守れるのか。秘訣はたいてい、早く始め、大きな仕事を小さな段階に分け、最後の最後に慌てるのでなく、少しずつ仕上げることだ。締め切りは単なる圧力ではない。チームが共に働き、他者への約束を守り、良い意図を仕上がった仕事に変える助けになる。賢く使えば、締め切りは敵でなく友だ。",
+        quiz: [
+          { q: "Why do deadlines help people work together?", options: ["One person's work often depends on another's, so a shared deadline keeps everyone in step", "They let everyone work completely alone", "They stop all work"], answer: 0 },
+          { q: "How does meeting a deadline affect trust?", options: ["Meeting it builds trust; missing it disappoints people", "Missing it builds trust", "It has no effect on trust"], answer: 0 },
+          { q: "What is the secret to meeting deadlines well?", options: ["Start early and break a big job into smaller steps", "Leave everything to the last minute", "Never make a plan"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1220-2",
+        title: "How Is Paper Made?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "We use paper every day, for books, notes, boxes, and countless other things, yet we rarely think about where it comes from or how it is made. The paper you are reading began its life as something that looks completely different: usually a tree. So how is a solid, woody tree turned into a thin, smooth, white sheet of paper?\n\nThe secret ingredient in paper is tiny threads called fibres, which are found inside wood. To make paper, these fibres must first be separated from the wood and from one another. In a paper mill, wood is cut into small chips and then broken down, by crushing and with the help of water and chemicals, into a soft, wet, mushy mixture. This grey or brown mixture of loose fibres and water is called pulp.\n\nThe pulp is then cleaned and, if white paper is wanted, treated to make it paler. Next comes the key step. The watery pulp is spread out in a very thin, even layer onto a moving screen or mesh. As it travels along, most of the water drains away or is pressed out, leaving behind a thin mat of tangled fibres.\n\nFinally, this damp sheet is pressed and dried, often passing over heated rollers. As it dries, the fibres bond tightly together, forming a strong, smooth sheet: paper.\n\nToday, a great deal of paper is also made by recycling old paper back into pulp.\n\nSo paper is really a thin, dried mat of wood fibres, a simple but clever way to turn trees into the pages of our lives.",
+        summaryJa: "紙はどう作られるのかについて。私たちは毎日、本・メモ・箱その他数えきれぬものに紙を使うが、それがどこから来てどう作られるか、めったに考えない。あなたが読んでいる紙は、まったく違って見えるもの、たいてい木として生を始めた。では固い木質の木が、どうやって薄く滑らかな白い紙の一枚になるのか。紙の秘密の材料は、木の中にある繊維と呼ばれる小さな糸だ。紙を作るには、この繊維をまず木から、そして互いから分けねばならない。製紙工場で、木は小さな片に切られ、それから砕くことと水や薬品の助けで分解され、柔らかく濡れたどろどろの混合物になる。このゆるい繊維と水の灰色か茶色の混合物をパルプという。パルプはそれから洗われ、白い紙が望まれれば、淡くする処理をされる。次に鍵となる段階が来る。水っぽいパルプが、動く網やメッシュの上に、とても薄く均一な層に広げられる。進むにつれ、水の大半が排出されるか押し出され、絡み合った繊維の薄いマットが残る。最後に、この湿った紙は押され乾かされ、しばしば熱したローラーの上を通る。乾くにつれ、繊維はしっかり結びつき、強く滑らかな一枚、紙になる。今日、多くの紙は古紙をパルプに戻して再生することでも作られる。紙は実は、木の繊維の薄く乾いたマットで、木を私たちの暮らしのページに変える、単純だが巧妙な方法だ。",
+        quiz: [
+          { q: "What is the secret ingredient in paper?", options: ["Tiny threads called fibres, found inside wood", "Small stones", "Drops of oil"], answer: 0 },
+          { q: "What is 'pulp'?", options: ["A soft, wet mixture of loose fibres and water", "A kind of dry powder", "A finished sheet of paper"], answer: 0 },
+          { q: "What happens as the damp sheet is pressed and dried?", options: ["The fibres bond tightly together, forming a strong, smooth sheet", "The fibres melt into liquid", "It turns back into a tree"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1220-3",
+        title: "What Is a Capital City?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Almost every country has one city that holds a special importance above all the others: its capital city. Tokyo, London, Washington, Cairo, these names are known around the world. But what exactly makes a city a capital, and why does every nation need one?\n\nA capital city is the city chosen as the official centre of a country's government. It is the place where the most important decisions for the whole nation are made. Usually, the capital is home to the country's leaders, its parliament or other law-making body, and the main offices of the government. It is, in a sense, the beating heart of the nation's public life.\n\nBecause the capital is so important, it often hosts other key things too. The embassies of foreign countries are usually found there, so that other nations can deal directly with the government. National museums, important ceremonies, and official events are also often held in the capital.\n\nInterestingly, a capital is not always the largest or most famous city in a country. Sometimes a smaller, more central city is chosen as the capital, while a bigger city remains the centre of business or culture. A few countries have even built brand-new cities especially to serve as their capital.\n\nChoosing or moving a capital is a serious decision, because it shapes where power and attention are focused in a country.\n\nSo a capital city is the official home of a nation's government, the place where a country is run. It is a powerful symbol of the nation and the centre of its shared public life.",
+        summaryJa: "首都とは何かについて。ほぼどの国にも、他のすべてより特別な重要性を持つ一つの都市がある。首都だ。東京、ロンドン、ワシントン、カイロ、この名は世界中で知られる。だが正確には何が都市を首都にし、なぜどの国も一つ必要とするのか。首都とは、国の政府の公式の中心として選ばれた都市だ。国全体のための最も重要な決定がなされる場所だ。たいてい首都は、国の指導者、議会やその他の立法機関、政府の主な役所の本拠だ。いわば、国の公共の暮らしの脈打つ心臓だ。首都はとても重要なので、しばしば他の鍵となるものも置く。外国の大使館はたいていそこにあり、他の国々が政府と直に取引できる。国立博物館、重要な式典、公式行事もしばしば首都で行われる。興味深いことに、首都は国で常に最大の、または最も有名な都市とは限らない。時にはより小さくより中心的な都市が首都に選ばれ、より大きな都市が商いや文化の中心のままであることもある。首都として役立てるため、特に真新しい都市を建てた国さえいくつかある。首都を選ぶ、あるいは移すことは重大な決定だ。国で権力と注目がどこに集まるかを形づくるからだ。首都は国の政府の公式の本拠で、国が運営される場所だ。国の強力な象徴であり、共有の公共の暮らしの中心だ。",
+        quiz: [
+          { q: "What is a capital city?", options: ["The city chosen as the official centre of a country's government", "Always the largest city in a country", "A city with no people"], answer: 0 },
+          { q: "What is often found in a capital besides the government?", options: ["The embassies of foreign countries", "All the country's farms", "The only shops in the country"], answer: 0 },
+          { q: "Is the capital always the biggest city?", options: ["No; sometimes a smaller or more central city is chosen as the capital", "Yes, always", "Only if it has a river"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1220-4",
+        title: "The Kimono: Japan's Traditional Dress",
+        level: "★★☆",
+        genre: "日本",
+        text: "When people around the world picture traditional Japan, one beautiful image often comes to mind: a person wearing a kimono, a long, graceful robe wrapped elegantly around the body. The kimono is Japan's traditional dress, and although it is worn less often in everyday life today, it remains a deeply loved symbol of Japanese culture.\n\nThe word kimono originally meant simply \"a thing to wear.\" A kimono is a long robe with wide sleeves, which is wrapped around the body, with the left side folded over the right. It is not fastened with buttons or zips. Instead, it is held in place by a wide, decorative sash called an obi, which is tied around the waist, often in a beautiful knot at the back.\n\nKimonos are famous for their stunning fabrics and designs. They are often decorated with lovely patterns taken from nature, such as flowers, birds, or waves. Traditionally, the colours and patterns were chosen to match the season or the occasion, with cherry blossoms for spring, for example.\n\nToday, most people in Japan wear modern, Western-style clothes for daily life. The kimono is now usually saved for special occasions: weddings, festivals, tea ceremonies, and celebrations such as the coming-of-age day for young adults.\n\nPutting on a formal kimono correctly is a real skill, and some people need help to do it well.\n\nSo the kimono is far more than just clothing. It is a wearable piece of art and a graceful, living link to Japan's long cultural history.",
+        summaryJa: "着物、日本の伝統的な衣装について。世界中の人が伝統的な日本を思い描くとき、しばしば一つの美しい像が心に浮かぶ。着物を着た人、体に優雅に巻かれた長く優美な衣だ。着物は日本の伝統的な衣装で、今日では日常であまり着られなくなったが、深く愛される日本文化の象徴であり続ける。着物という語は元来、単に「着るもの」を意味した。着物は幅広い袖を持つ長い衣で、体に巻かれ、左側を右の上に重ねる。ボタンやファスナーで留めない。代わりに、帯という幅広い飾りの帯で留められ、腰に巻かれ、しばしば背中で美しい結び目になる。着物は見事な生地と意匠で有名だ。しばしば自然から取られた美しい模様、花・鳥・波などで飾られる。伝統的に、色や模様は季節や場に合わせて選ばれ、例えば春には桜だ。今日、日本のほとんどの人は日常に現代的な洋服を着る。着物は今、たいてい特別な場に取っておかれる。結婚式、祭り、茶会、そして若者の成人の日のような祝いだ。正式な着物を正しく着るのは本当の技で、うまく着るのに助けが要る人もいる。着物は単なる衣服をはるかに超える。着られる芸術作品であり、日本の長い文化の歴史への優美で生きたつながりだ。",
+        quiz: [
+          { q: "How is a kimono held in place?", options: ["By a wide, decorative sash called an obi, tied around the waist", "By buttons and zips", "By a belt of metal"], answer: 0 },
+          { q: "What were the colours and patterns traditionally chosen to match?", options: ["The season or the occasion", "The person's age only", "The day of the week"], answer: 0 },
+          { q: "When do most people in Japan wear kimonos today?", options: ["For special occasions such as weddings, festivals, and celebrations", "Every single day for work", "Only while sleeping"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1220-5",
+        title: "Why Does Bread Rise?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "A loaf of bread is a small, everyday miracle. It begins as a flat, heavy lump of dough, made mostly from flour and water, yet it comes out of the oven light, soft, and full of tiny holes. Something has made it puff up and grow. So what is the secret that makes bread rise?\n\nThe answer, in most bread, is a tiny living thing called yeast. Yeast is a microscopic organism, far too small to see, but it is alive, and like all living things, it needs to eat. When yeast is mixed into dough, it begins to feed on the natural sugars found in the flour.\n\nAs the yeast eats, it produces a gas called carbon dioxide, the same gas we breathe out. This gas cannot escape easily from the thick, stretchy dough. Instead, it gets trapped inside, forming thousands of tiny bubbles. As more and more gas is made, these bubbles grow, and the whole lump of dough slowly swells and rises, like a balloon being gently blown up from the inside.\n\nThis is why bakers leave their dough in a warm place for a while before baking: they are giving the yeast time to do its work.\n\nThen, in the heat of the oven, the dough is baked firm, trapping all those airy bubbles in place forever. That is what gives good bread its light, soft texture.\n\nSo bread rises thanks to tiny living yeast, which fills the dough with gas, turning a heavy lump into a light and delicious loaf.",
+        summaryJa: "なぜパンは膨らむのかについて。一斤のパンは小さな日常の奇跡だ。主に小麦粉と水から作られた平たく重い生地の塊として始まるのに、軽く柔らかく小さな穴でいっぱいになってオーブンから出てくる。何かがそれを膨らませ大きくした。ではパンを膨らませる秘密は何か。ほとんどのパンで、答えは酵母という小さな生き物だ。酵母は顕微鏡でしか見えない微生物で、見るにはあまりに小さいが生きており、すべての生き物と同じく食べる必要がある。酵母が生地に混ぜられると、小麦粉にある天然の糖を食べ始める。酵母は食べるにつれ、二酸化炭素という気体を作る。私たちが吐き出すのと同じ気体だ。この気体は、厚く伸びる生地から容易には逃げられない。代わりに中に閉じ込められ、何千もの小さな泡を作る。ますます多くの気体が作られるにつれ、この泡は育ち、生地の塊全体がゆっくり膨らみ上がる。内側からそっと膨らまされる風船のように。だからパン職人は焼く前にしばらく生地を暖かい場所に置く。酵母に仕事をする時間を与えているのだ。それからオーブンの熱で、生地はしっかり焼かれ、その空気を含んだ泡すべてを永遠にその場に閉じ込める。それが良いパンに軽く柔らかな食感を与える。パンが膨らむのは小さな生きた酵母のおかげで、酵母が生地を気体で満たし、重い塊を軽くおいしい一斤に変える。",
+        quiz: [
+          { q: "What is the secret that makes most bread rise?", options: ["A tiny living thing called yeast", "A kind of metal powder", "Cold water only"], answer: 0 },
+          { q: "What does the yeast produce as it eats the sugars in the flour?", options: ["A gas called carbon dioxide", "Liquid oil", "Light"], answer: 0 },
+          { q: "Why do bakers leave dough in a warm place before baking?", options: ["To give the yeast time to do its work and make gas", "To freeze the dough", "To remove all the air"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-19",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What happens in the skin to make goosebumps appear?", options: ["Tiny muscles at the base of each hair tighten and make the hair stand up", "The skin fills with water", "The bones move"], answer: 0 },
           { q: "How were goosebumps useful for our hairier ancestors when cold?", options: ["Raised hairs trapped a layer of warm air close to the skin", "They made the animal invisible", "They cooled the animal down"], answer: 0 },
           { q: "Why don't goosebumps do much for humans today?", options: ["We have lost most of our thick body hair, so it is a leftover reflex", "Our muscles are too strong", "We never feel cold"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-13",
-    passages: [
-      {
-        id: "d1213-1",
-        title: "What Is a Meeting For?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "In almost every workplace, people spend part of their time in meetings, sitting together in a room or joining a call to talk about their work. Some people love meetings, while others find them a waste of time. But used well, a meeting is a powerful and important tool. So what is a meeting actually for?\n\nA meeting has a few main purposes. The first is to share information. Rather than sending many separate messages, a team can gather so that everyone hears the same news at the same time and can ask questions right away.\n\nThe second purpose is to make decisions together. When a choice affects several people, it is often best to discuss it as a group. By talking it through, the team can share ideas, weigh the options, and agree on the best way forward.\n\nThe third purpose is to solve problems. When something has gone wrong, bringing the right people together allows them to combine their knowledge and find a solution faster than any one person could alone.\n\nHowever, meetings are only useful if they are run well. A good meeting has a clear purpose, includes only the people who are needed, and does not last longer than necessary. A meeting with no clear goal can waste everyone's valuable time.\n\nThe best meetings end with everyone knowing what was decided and what they must do next.\n\nSo a meeting is a tool for sharing, deciding, and solving things together. When it has a clear purpose and is kept focused, it helps a team work as one.",
-        summaryJa: "会議は何のためにあるのかについて。ほぼどの職場でも、人は時間の一部を会議で過ごす。部屋に一緒に座ったり通話に加わったりして、仕事について話す。会議を愛する人もいれば、時間の無駄と思う人もいる。だがうまく使えば、会議は強力で重要な道具だ。では会議は実際何のためにあるのか。会議にはいくつかの主な目的がある。第一は情報の共有だ。多くの別々のメッセージを送る代わりに、チームが集まって、皆が同じ知らせを同時に聞き、すぐに質問できる。第二の目的は共に決定することだ。選択が数人に影響するとき、集団として論じるのが最善であることが多い。話し合うことで、チームは考えを分かち合い、選択肢を比べ、最善の進め方に合意できる。第三の目的は問題解決だ。何かがうまくいかなかったとき、適切な人を集めれば、知識を合わせ、一人よりも速く解決を見つけられる。だが会議は、うまく運営されてこそ役立つ。良い会議は目的が明確で、必要な人だけを含み、必要以上に長引かない。明確な目標のない会議は、皆の貴重な時間を無駄にしうる。最良の会議は、何が決まり、次に何をすべきかを皆が分かって終わる。会議は、共に共有し、決定し、解決する道具だ。明確な目的があり焦点が保たれると、チームが一つになって働く助けになる。",
-        quiz: [
-          { q: "What is one main purpose of a meeting?", options: ["To share information so everyone hears the same news at once", "To avoid doing any work", "To keep information secret"], answer: 0 },
-          { q: "Why is it often best to make certain decisions in a group?", options: ["The team can share ideas, weigh options, and agree on the best way forward", "One person should decide everything alone", "Decisions do not matter"], answer: 0 },
-          { q: "What does a good meeting have?", options: ["A clear purpose, only the needed people, and no wasted time", "No purpose and many extra people", "No ending at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1213-2",
-        title: "Why Do We Put Telescopes in Space?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "For hundreds of years, people have used telescopes on the ground to study the stars. But some of the most amazing pictures of distant galaxies come from a very different kind of telescope: one that floats high above the Earth, out in space. Building and launching a telescope into space is enormously difficult and expensive. So why do scientists go to all this trouble, instead of simply using telescopes on the ground?\n\nThe answer is our atmosphere, the blanket of air around our planet. While this air is essential for us to breathe, it is a serious problem for astronomers. As light from distant stars passes through the moving air, it gets bent and blurred. This is the same effect that makes stars appear to twinkle. Twinkling is pretty to look at, but it makes it very hard to see faint, distant objects clearly.\n\nA telescope in space is above all of this air. With no atmosphere to blur the view, it can see the universe with incredible sharpness and detail, capturing images that no telescope on the ground could ever match.\n\nThere is another benefit. Our atmosphere also blocks certain kinds of light, such as some of the light given off by very distant or very hot objects. A space telescope can detect this hidden light, revealing things that are completely invisible from the ground.\n\nSo we put telescopes in space to rise above the blurring, blocking air. From that clear, dark vantage point, they give us our sharpest and deepest views of the vast universe around us.",
-        summaryJa: "なぜ望遠鏡を宇宙に置くのかについて。何百年もの間、人々は地上の望遠鏡で星を研究してきた。だが遠い銀河の最も驚くべき写真のいくつかは、まったく異なる種類の望遠鏡から来る。地球のはるか上、宇宙に浮かぶものだ。望遠鏡を造り宇宙へ打ち上げるのは、途方もなく難しく費用がかかる。ではなぜ科学者は、単に地上の望遠鏡を使う代わりに、これほどの苦労をするのか。答えは私たちの大気、惑星を包む空気の毛布だ。この空気は私たちが呼吸するのに不可欠だが、天文学者には深刻な問題だ。遠い星からの光が動く空気を通ると、曲げられ、ぼやける。これは星が瞬いて見えるのと同じ効果だ。瞬きは見るには美しいが、かすかで遠い天体をはっきり見るのを非常に難しくする。宇宙の望遠鏡は、このすべての空気の上にある。視界をぼやかす大気がないので、信じがたい鋭さと詳細で宇宙を見られ、地上のどの望遠鏡も決して及ばない画像を捉える。もう一つの利点がある。私たちの大気は、ある種の光、例えば非常に遠い、または非常に熱い天体が放つ光の一部も遮る。宇宙望遠鏡はこの隠れた光を捉え、地上からまったく見えないものを明らかにできる。望遠鏡を宇宙に置くのは、ぼやかし遮る空気の上に出るためだ。その澄んだ暗い見晴らしから、周りの広大な宇宙の最も鋭く深い眺めを与えてくれる。",
-        quiz: [
-          { q: "Why is Earth's atmosphere a problem for telescopes?", options: ["Moving air bends and blurs the light from distant stars", "It makes stars too bright to see", "It has no effect at all"], answer: 0 },
-          { q: "What makes stars appear to twinkle?", options: ["Their light passing through the moving air", "The stars turning on and off", "Clouds covering them"], answer: 0 },
-          { q: "What is one benefit of a telescope being above the atmosphere?", options: ["It can see the universe with incredible sharpness and detect hidden light", "It is cheaper and easier to build", "It can breathe the air better"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1213-3",
-        title: "How Do People Around the World Celebrate the New Year?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "As one year ends and another begins, something wonderful happens across the whole planet. All around the world, in almost every country, people pause to mark the arrival of the new year. Yet while the moment is shared, the ways people celebrate it are wonderfully different from place to place.\n\nIn many Western countries, the new year is welcomed at midnight with noise and light. Huge crowds gather to count down the final seconds, and when the clock strikes twelve, the sky fills with bright fireworks, and people cheer, hug, and wish one another a happy new year.\n\nIn Japan, the mood is often quieter and more thoughtful. Families gather, special foods are eaten, and at midnight, temple bells ring slowly to clear away the troubles of the old year. Many people then visit a shrine to pray for good fortune.\n\nIn Spain and some other countries, there is a charming custom of eating twelve grapes, one at each stroke of midnight, for good luck in the twelve months ahead. In other places, people make loud noises to drive away bad spirits, or wear special colours believed to bring luck.\n\nDespite these many differences, something deep is shared. Almost everywhere, the new year is a time to say goodbye to the past, to gather with loved ones, and to hope for better things to come.\n\nSo the new year shows us both our wonderful variety and our common humanity. The customs differ from country to country, but the hope for a happy fresh start unites people everywhere.",
-        summaryJa: "世界の人々はどう新年を祝うのかについて。一つの年が終わり別の年が始まるとき、惑星全体で素晴らしいことが起こる。世界中、ほぼすべての国で、人々は立ち止まって新年の到来を記す。だがその瞬間は共有されても、祝い方は場所ごとに見事に異なる。多くの西洋の国では、新年は真夜中に音と光で迎えられる。巨大な人出が最後の数秒を数え、時計が十二時を打つと、空は明るい花火で満ち、人々は歓声を上げ、抱き合い、互いに新年を祝う。日本では、雰囲気はしばしばより静かで思慮深い。家族が集まり、特別な食べ物が食べられ、真夜中には寺の鐘がゆっくり鳴って古い年の煩悩を払う。多くの人はそれから神社を訪ね幸運を祈る。スペインや他のいくつかの国では、十二の葡萄を、真夜中の鐘の一打ごとに一粒食べ、来る十二か月の幸運を願う魅力的な習慣がある。他の場所では、人々は悪霊を追い払うため大きな音を立てたり、幸運をもたらすとされる特別な色を身につけたりする。この多くの違いにもかかわらず、深い何かが共有される。ほぼどこでも、新年は過去に別れを告げ、愛する人と集まり、来るより良いことを願う時だ。新年は、私たちの素晴らしい多様性と共通の人間性の両方を示す。習慣は国ごとに異なるが、幸せな新たな始まりへの希望は、どこの人々も結びつける。",
-        quiz: [
-          { q: "How is the new year often welcomed in many Western countries?", options: ["At midnight with a countdown, fireworks, and cheering", "By staying completely silent all day", "By sleeping through it"], answer: 0 },
-          { q: "What is the Spanish custom mentioned for good luck?", options: ["Eating twelve grapes, one at each stroke of midnight", "Eating twelve cakes at noon", "Planting twelve trees"], answer: 0 },
-          { q: "What deep thing is shared across all these different celebrations?", options: ["Saying goodbye to the past and hoping for better things to come", "Using exactly the same customs everywhere", "Refusing to celebrate at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1213-4",
-        title: "Daruma: The Doll of Perseverance",
-        level: "★★☆",
-        genre: "日本",
-        text: "In homes and shops across Japan, especially around the new year, you will often see a curious and charming object: a round, hollow doll, usually painted bright red, with a serious face, a fine moustache, and two large circles where its eyes should be. Strangely, these eye-circles are often left completely blank and white. This is a daruma, one of Japan's most beloved good-luck symbols.\n\nThe daruma is far more than a decoration. It is connected to the idea of working hard to achieve a goal. When a person has an important wish or goal, they buy a daruma and, with a brush, paint in just one of its two blank eyes. This single eye is a promise to themselves, a reminder of the goal they are working towards.\n\nThen the daruma is placed somewhere it can be seen every day. Each time the person looks at its one staring eye, they are reminded of their aim and encouraged to keep trying. Finally, when the goal is at last achieved, there is a happy reward: the person paints in the second eye, completing the daruma's face.\n\nThe daruma also carries a famous message about never giving up. Because it is round and weighted at the bottom, if you push it over, it always rolls back upright. This represents a well-known saying: \"fall down seven times, stand up eight.\"\n\nSo the daruma is a doll of determination. It watches over our goals with its single eye, quietly reminding us to keep going until our wish comes true.",
-        summaryJa: "だるま、不屈の人形について。日本中の家や店で、とりわけ新年のころ、不思議で魅力的な品をよく見る。丸くて中空の人形で、たいてい明るい赤に塗られ、真剣な顔、立派な口ひげ、そして目があるべき場所に二つの大きな円がある。奇妙なことに、この目の円はしばしばまったく白紙のまま残される。これがだるまで、日本で最も愛される幸運の象徴の一つだ。だるまは飾り以上のものだ。目標を達成するため懸命に働くという考えに結びつく。重要な願いや目標があるとき、人はだるまを買い、筆でその二つの白紙の目の片方だけを描き入れる。この片目は自分への約束、取り組む目標の思い出させだ。それからだるまは毎日見える所に置かれる。その見つめる片目を見るたび、人は目的を思い出し、努力を続けるよう励まされる。最後に、目標がついに達成されると、幸せな報酬がある。人は二つ目の目を描き入れ、だるまの顔を完成させる。だるまは決して諦めないという有名な教えも帯びる。丸く底が重いので、倒しても必ず起き上がる。これは「七転び八起き」という有名なことわざを表す。だるまは決意の人形だ。片目で私たちの目標を見守り、願いがかなうまで続けるよう静かに思い出させる。",
-        quiz: [
-          { q: "What does a person do when they first get a daruma with a goal?", options: ["Paint in just one of its two blank eyes as a promise to themselves", "Paint in both eyes at once", "Throw it away"], answer: 0 },
-          { q: "When is the second eye painted in?", options: ["When the goal is finally achieved", "On the first day of every month", "Never"], answer: 0 },
-          { q: "What saying does the daruma represent, since it always rolls back upright?", options: ["\"Fall down seven times, stand up eight\"", "\"Look before you leap\"", "\"Better late than never\""], answer: 0 }
-        ]
-      },
-      {
-        id: "d1213-5",
-        title: "How Does Our Sense of Taste Work?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Biting into a sweet, juicy peach or a slice of sour lemon creates an instant, powerful sensation on your tongue. This is your sense of taste at work, one of the ways your body explores the world and, importantly, checks the food you eat. But how does your tongue actually tell the difference between sweet, salty, and sour?\n\nThe secret lies in thousands of tiny structures on your tongue called taste buds. Although they are too small to see easily, your tongue is covered with them. Each taste bud contains special cells that can detect the chemicals in your food once it is mixed with your saliva.\n\nFor a long time, people believed there were four basic tastes: sweet, salty, sour, and bitter. Today, scientists recognise a fifth basic taste as well, called umami, which is a savoury, meaty taste found in foods like cheese and soup. When you eat, your taste buds detect which of these basic tastes are present and send signals to your brain, which combines them into the flavour you experience.\n\nHere is a surprising fact: much of what we call taste is actually smell. Your sense of taste and your sense of smell work closely together. This is why, when you have a bad cold and your nose is blocked, food can suddenly seem to have very little flavour.\n\nSo your sense of taste works through tiny taste buds that detect the basic tastes and report to the brain. Together with smell, it turns every meal into a rich experience.",
-        summaryJa: "味覚はどう働くのかについて。甘く汁気の多い桃や、酸っぱいレモンの一切れをかじると、舌に即座の強い感覚が生まれる。これが働いている味覚で、体が世界を探り、そして重要なことに、食べる食べ物を確かめる方法の一つだ。だが舌は実際どうやって、甘い・塩辛い・酸っぱいの違いを分かるのか。秘密は、舌にある味蕾と呼ばれる何千もの小さな構造にある。簡単には見えないほど小さいが、舌はそれで覆われている。各味蕾には、食べ物が唾液と混ざると、その中の化学物質を感知できる特別な細胞がある。長い間、人々は四つの基本の味があると信じていた。甘味・塩味・酸味・苦味だ。今日、科学者は五つ目の基本の味も認め、うま味と呼ばれる。チーズやスープのような食べ物にある、風味豊かでこくのある味だ。食べるとき、味蕾はこの基本の味のどれがあるか感知し、脳に信号を送り、脳がそれらを、あなたが感じる風味に組み合わせる。意外な事実がある。私たちが味と呼ぶものの多くは、実は匂いだ。味覚と嗅覚は密に協力して働く。だからひどい風邪で鼻が詰まると、食べ物が急にほとんど風味がないように思えることがある。味覚は、基本の味を感知し脳に報告する小さな味蕾を通じて働く。嗅覚とともに、あらゆる食事を豊かな経験に変える。",
-        quiz: [
-          { q: "What are the tiny structures on the tongue that detect taste called?", options: ["Taste buds", "Blood vessels", "Muscles"], answer: 0 },
-          { q: "What is the fifth basic taste that scientists now recognise?", options: ["Umami, a savoury taste found in foods like cheese and soup", "A spicy taste", "A cold taste"], answer: 0 },
-          { q: "Why does food seem to have little flavour when you have a blocked nose?", options: ["Taste and smell work closely together, and smell is blocked", "The tongue stops working in winter", "Food loses all its chemicals"], answer: 0 }
         ]
       }
     ]
