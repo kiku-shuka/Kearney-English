@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-21",
+    passages: [
+      {
+        id: "d1221-1",
+        title: "What Is Quality Control?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "When you buy a new product, such as a phone, a toy, or a packet of food, you usually expect it to work properly and to be safe. You trust that it is not broken or faulty. The reason you can usually trust this is because of an important process in business called quality control.\n\nQuality control, often shortened to QC, is the work a company does to make sure its products or services meet a certain standard before they reach the customer. In short, it is the process of checking the work to catch problems before anyone buys it.\n\nHow does it work? Imagine a factory making thousands of toys. If a mistake happens in the process, some toys might come out broken or dangerous. To prevent faulty toys from being sold, the company employs quality control. Workers or machines inspect the products, checking that each one is made correctly, is complete, and is safe. Products that fail the check are removed, repaired, or thrown away.\n\nWhy does this matter so much? First, it keeps customers safe and happy. A customer who receives a faulty product will be disappointed and may never buy from that company again. Second, it protects the company's reputation. A business known for high quality earns trust, while one known for faults loses it.\n\nGood quality control is not only about catching mistakes, but also about finding why they happened, so they can be prevented in future.\n\nSo quality control is the careful checking that stands between a company's work and its customers, making sure that what we buy is reliable and safe.",
+        summaryJa: "品質管理とは何かについて。新しい商品、電話や玩具や食品の袋などを買うとき、たいていきちんと動き安全であることを期待する。壊れていたり欠陥があったりしないと信頼する。たいていこれを信頼できる理由は、品質管理と呼ばれる商いの重要な過程のおかげだ。品質管理、しばしばQCと略されるものは、商品やサービスが客に届く前に一定の基準を満たすよう、会社がする働きだ。要するに、誰かが買う前に問題を捕らえるため、仕事を確認する過程だ。どう働くのか。何千もの玩具を作る工場を想像しよう。過程で間違いが起これば、一部の玩具は壊れたり危険だったりして出てくるかもしれない。欠陥のある玩具が売られるのを防ぐため、会社は品質管理を行う。作業員や機械が商品を検査し、各々が正しく作られ、完全で、安全かを確かめる。確認に通らない商品は、取り除かれ、修理され、または捨てられる。なぜこれがそれほど大切なのか。第一に、客を安全で満足に保つ。欠陥品を受け取った客は失望し、二度とその会社から買わないかもしれない。第二に、会社の評判を守る。高品質で知られる商いは信頼を得て、欠陥で知られるものは失う。良い品質管理は間違いを捕らえるだけでなく、なぜ起きたか見つけ、将来防げるようにすることでもある。品質管理は、会社の仕事と客の間に立つ入念な確認で、私たちが買うものが信頼でき安全であることを確かめる。",
+        quiz: [
+          { q: "What is quality control?", options: ["Checking products meet a standard before they reach the customer", "A way to sell broken products", "A kind of advertising"], answer: 0 },
+          { q: "What happens to products that fail the quality check?", options: ["They are removed, repaired, or thrown away", "They are always sold anyway", "They are given extra decoration"], answer: 0 },
+          { q: "Why does quality control matter for a company?", options: ["It keeps customers safe and happy and protects the company's reputation", "It makes products more dangerous", "It has no effect on customers"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1221-2",
+        title: "How Does a Bridge Stay Up?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "A bridge is a wonderful solution to a simple problem: how to cross a gap, such as a river or a valley, without going all the way around. Some bridges are so long and carry such heavy loads, like trains and lorries, that it seems almost impossible they do not collapse. So how does a bridge hold up all that weight and stay standing?\n\nThe challenge for any bridge is to deal with weight, or load. A bridge must hold up two things: its own heavy weight, and the weight of everything that crosses it. All of this weight pushes down, pulled by gravity. The job of the bridge is to carry this load safely down into strong supports and, finally, into the solid ground.\n\nEngineers have invented clever designs to do this. The simplest is the beam bridge: a flat beam resting on supports at each end, good for short distances. For longer gaps, an arch bridge is often used. Its curved shape is very strong, cleverly sending the weight outwards and down along the curve to the ground at each end.\n\nFor the very longest bridges, engineers often use a suspension bridge. Here, the road hangs from huge, strong cables, which are held up by tall towers. The cables carry the weight to the towers, which pass it down to the ground.\n\nEvery design is really a way of guiding the force of the weight safely into the ground.\n\nSo a bridge stays up by carefully carrying its load, through beams, arches, or cables, down into supports strong enough to hold it all.",
+        summaryJa: "橋はどうやって立っているのかについて。橋は単純な問題への素晴らしい解決だ。川や谷のような隙間を、ぐるりと回らずにどう渡るか。とても長く、列車やトラックのような重い荷を運ぶ橋もあり、崩れないのがほとんど不可能に思える。では橋はどうやってそのすべての重さを支え、立ち続けるのか。どの橋にとっても課題は、重さ、つまり荷重を扱うことだ。橋は二つを支えねばならない。自らの重い重さと、渡るすべてのものの重さだ。このすべての重さが、重力に引かれて下に押す。橋の仕事は、この荷重を強い支えへ、そして最後に固い地面へ安全に運び下ろすことだ。技術者はこれをする巧妙な設計を発明した。最も単純なのは桁橋、両端の支えに載る平らな桁で、短い距離に向く。より長い隙間には、しばしばアーチ橋が使われる。その曲がった形はとても強く、巧妙に重さを曲線に沿って外へ、そして両端で地面へ下ろす。最も長い橋には、技術者はしばしば吊り橋を使う。ここでは道が巨大で強いケーブルからつり下げられ、ケーブルは高い塔で支えられる。ケーブルは重さを塔へ運び、塔はそれを地面へ下ろす。どの設計も実は、重さの力を安全に地面へ導く方法だ。橋は、桁・アーチ・ケーブルを通じて荷重を注意深く運び、それをすべて支えられるほど強い支えへ下ろして立っている。",
+        quiz: [
+          { q: "What two things must a bridge hold up?", options: ["Its own weight and the weight of everything that crosses it", "Only the wind", "Nothing at all"], answer: 0 },
+          { q: "How does an arch bridge carry weight?", options: ["Its curved shape sends the weight outwards and down to the ground at each end", "It floats on water", "It pushes the weight upward"], answer: 0 },
+          { q: "In a suspension bridge, what holds up the road?", options: ["Huge strong cables held up by tall towers", "A single thin rope", "Nothing; it floats"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1221-3",
+        title: "Why Do We Have Laws?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "In every country in the world, people live under a system of laws: official rules that everyone is expected to follow. There are laws about how fast you may drive, laws against stealing, and laws about how businesses must treat their workers. We live surrounded by laws, but have you ever stopped to ask why? Why does a society need laws at all?\n\nImagine a town with no laws whatsoever. There would be no rules of the road, so driving would be terrifyingly dangerous. Nothing would stop a stronger person from simply taking a weaker person's belongings. With no agreed rules, life would be confusing, unfair, and often frightening. Laws exist to prevent this.\n\nLaws do several important jobs. First, they keep people safe, for example, by punishing violence and theft. Second, they make life fair, by setting rules that apply to everyone, rich or poor. Third, they help solve disagreements peacefully. When two people have a dispute, they can go to a court, where a judge decides the matter according to the law, instead of the two sides fighting.\n\nFor laws to work well, a few things are important. The laws should be clear, so people know what is expected. They should be fair, applying equally to everyone. And they must be enforced, usually by the police and the courts.\n\nPeople do not always agree about what the laws should be, and in many countries, citizens can work to change laws they think are wrong.\n\nSo we have laws to keep society safe, fair, and peaceful, allowing millions of people to live together in order.",
+        summaryJa: "なぜ私たちには法律があるのかについて。世界のどの国でも、人々は法律の仕組みの下で暮らす。皆が従うと期待される公式の規則だ。どれほど速く運転してよいかの法律、盗みを禁じる法律、会社が労働者をどう扱わねばならないかの法律がある。私たちは法律に囲まれて暮らすが、なぜか立ち止まって尋ねたことはあるだろうか。なぜ社会は法律を必要とするのか。法律がまったくない町を想像しよう。道の規則がないので、運転は恐ろしく危険だろう。強い者が弱い者の持ち物をただ奪うのを、何も止めない。合意された規則がなければ、暮らしは混乱し、不公平で、しばしば恐ろしい。法律はこれを防ぐために存在する。法律はいくつかの重要な仕事をする。第一に、例えば暴力や盗みを罰して、人々を安全に保つ。第二に、富める者も貧しい者も、皆に当てはまる規則を定めて、暮らしを公平にする。第三に、対立を平和に解く助けになる。二人が争うとき、両者が戦う代わりに、裁判所へ行き、裁判官が法律に従って事を決められる。法律がうまく働くには、いくつかのことが重要だ。法律は明確であるべきで、人々が何を期待されるか分かるように。公平であるべきで、皆に等しく当てはまるように。そして執行されねばならない、たいてい警察と裁判所によって。人々は法律がどうあるべきか常に一致するわけではなく、多くの国で、市民は誤りと思う法律を変えようと働ける。私たちに法律があるのは、社会を安全・公平・平和に保ち、何百万もの人が秩序の中で共に暮らせるようにするためだ。",
+        quiz: [
+          { q: "What would life be like in a town with no laws?", options: ["Confusing, unfair, and often frightening", "Perfectly safe and fair", "Exactly the same as now"], answer: 0 },
+          { q: "How do laws help solve disagreements?", options: ["People can go to a court where a judge decides according to the law", "The stronger person always wins", "Disagreements are ignored"], answer: 0 },
+          { q: "What is important for laws to work well?", options: ["They should be clear, fair, and enforced", "They should be secret", "They should apply only to the poor"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1221-4",
+        title: "Toji: Japan's Winter Solstice Customs",
+        level: "★★☆",
+        genre: "日本",
+        text: "Around the twenty-first or twenty-second of December each year comes the shortest day of the year, when the hours of daylight are fewer than on any other day. In Japan, this day is called toji, the winter solstice, and it comes with warm and comforting customs designed to carry people healthily through the cold, dark days of winter.\n\nFrom toji onwards, the days slowly begin to grow longer again, so the winter solstice has long been seen as a hopeful turning point. To mark the day and to stay healthy, Japanese people enjoy a few special traditions.\n\nOne of the most beloved is the yuzu bath. Yuzu is a small, fragrant yellow citrus fruit. On the evening of toji, many people float whole yuzu fruits in a hot bath and soak in the lovely-smelling water. This warming, scented bath is said to protect the body from catching colds and to bring good luck.\n\nAnother custom is eating kabocha, a kind of winter squash or pumpkin. Kabocha can be stored for a long time and is full of goodness, which made it a valuable, healthy food in the depths of winter, long before modern shops. Eating it on toji is believed to bring health and good fortune.\n\nTogether, these simple customs are a gentle, cosy way to face the coldest part of the year.\n\nSo toji is more than just the shortest day. It is a warm Japanese tradition of baths, good food, and hope, welcoming the slow return of the light.",
+        summaryJa: "冬至、日本の冬至の習慣について。毎年十二月二十一日か二十二日ごろ、一年で最も短い日が来る。昼の時間が他のどの日より少ない日だ。日本でこの日を冬至といい、寒く暗い冬の日々を健やかに乗り切るための、温かく心地よい習慣を伴う。冬至から後、日はまたゆっくり長くなり始めるので、冬至は長く希望に満ちた転換点と見られてきた。この日を記し、健康を保つため、日本人はいくつかの特別な伝統を楽しむ。最も愛されるものの一つが柚子湯だ。柚子は小さく香り高い黄色い柑橘だ。冬至の夕べ、多くの人が丸ごとの柚子を熱い湯に浮かべ、良い香りの水に浸かる。この温め香る湯は、体を風邪から守り、幸運をもたらすと言われる。もう一つの習慣はかぼちゃ、一種の冬の瓜を食べることだ。かぼちゃは長く蓄えられ、滋養に満ちており、現代の店のずっと前、冬の深みで貴重で健康的な食べ物だった。冬至に食べることは健康と幸運をもたらすと信じられる。この単純な習慣は共に、一年で最も寒い時期に向き合う、やさしく心地よい方法だ。冬至は単に最も短い日以上だ。湯・良い食べ物・希望の温かい日本の伝統で、光のゆっくりした戻りを迎える。",
+        quiz: [
+          { q: "What is 'toji'?", options: ["The winter solstice, the shortest day of the year", "The longest day of summer", "A kind of New Year cake"], answer: 0 },
+          { q: "What is the 'yuzu bath' custom?", options: ["Floating fragrant yuzu citrus fruits in a hot bath for health and luck", "Washing with cold water only", "Drinking yuzu juice all day"], answer: 0 },
+          { q: "Why was kabocha a valuable food in deep winter?", options: ["It can be stored a long time and is full of goodness", "It only grows in winter snow", "It is very expensive"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1221-5",
+        title: "Why Do We Have Seasons?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Each year, the world moves through a cycle of seasons: the warmth of summer, the cool of autumn, the cold of winter, and the fresh growth of spring. Many people think that the seasons happen because the Earth moves closer to or further from the sun. This is a very common idea, but it is not true. The real reason is more surprising, and it is all about a tilt.\n\nThe Earth travels in a great circle around the sun, taking one year to go all the way round. But here is the key fact: the Earth is tilted. It does not sit perfectly upright as it spins; instead, it leans over at a gentle angle.\n\nBecause of this tilt, as the Earth journeys around the sun, different parts of the planet lean towards the sun at different times of the year. When your part of the world is tilted towards the sun, its light strikes you more directly, the days are longer, and you have warm summer. Six months later, when your part is tilted away from the sun, its light is weaker and more slanted, the days are shorter, and you have cold winter.\n\nThis is also why the seasons are opposite in the north and south of the world. When it is summer in the north, it is winter in the south, and the other way around.\n\nSo we have seasons not because of our distance from the sun, but because our tilted Earth leans towards it and away from it as it travels around, sharing out the sunlight through the year.",
+        summaryJa: "なぜ季節があるのかについて。毎年、世界は季節の巡りを進む。夏の暖かさ、秋の涼しさ、冬の寒さ、そして春の新しい芽吹きだ。多くの人は、季節が起こるのは地球が太陽に近づいたり遠ざかったりするからだと思っている。これはとてもよくある考えだが、本当ではない。本当の理由はもっと意外で、すべては傾きにまつわる。地球は太陽の周りを大きな円で進み、一周するのに一年かかる。だがここが鍵となる事実だ。地球は傾いている。回りながら完全にまっすぐ立ってはおらず、ゆるやかな角度で傾いている。この傾きのため、地球が太陽の周りを旅するにつれ、惑星の異なる部分が年の異なる時に太陽の方へ傾く。あなたの住む地域が太陽の方へ傾くと、その光がより直接当たり、日が長くなり、暖かい夏になる。六か月後、あなたの地域が太陽から離れる方へ傾くと、その光は弱くより斜めになり、日が短くなり、寒い冬になる。これはまた、世界の北と南で季節が逆な理由でもある。北が夏のとき、南は冬で、その逆もしかりだ。季節があるのは、太陽からの距離のためでなく、傾いた地球が周りを旅しながら太陽の方へ、また離れる方へ傾き、一年を通じて日光を配分するからだ。",
+        quiz: [
+          { q: "What is the real reason we have seasons?", options: ["The Earth is tilted as it travels around the sun", "The Earth moves closer to and further from the sun", "The sun turns off in winter"], answer: 0 },
+          { q: "What happens when your part of the world is tilted towards the sun?", options: ["Sunlight strikes more directly, days are longer, and it is summer", "It becomes cold winter", "The sun disappears"], answer: 0 },
+          { q: "Why are the seasons opposite in the north and south?", options: ["When one half leans towards the sun, the other leans away", "The south has no sun", "They are not actually opposite"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-20",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Where are tornadoes born?", options: ["Inside very large, powerful thunderstorms", "In clear blue skies", "Deep under the sea"], answer: 0 },
           { q: "What meeting of air helps create the storm?", options: ["Warm, wet air near the ground meeting cold, dry air higher up", "Two streams of equally warm air", "Air that never moves"], answer: 0 },
           { q: "Why does the spinning column spin faster as it is stretched?", options: ["Like a skater spinning faster when they pull their arms in", "Because it gets heavier", "Because the wind stops"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-14",
-    passages: [
-      {
-        id: "d1214-1",
-        title: "Why Is Saving Money Important?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "When people receive money, it can be very tempting to spend all of it straight away on things they want. Yet one of the wisest habits a person can build is to save some of their money regularly, instead of spending it all. But why is saving so important, and what makes it such a valuable habit?\n\nThe first and most important reason to save is to prepare for emergencies. Life is full of surprises, and not all of them are pleasant. A person might suddenly lose their job, face an unexpected medical bill, or need to repair a broken appliance. Someone who has saved money has a cushion to fall back on, and can handle such problems without panic or debt. Savings bring peace of mind.\n\nThe second reason is to reach future goals. Many of the things we want in life are expensive and cannot be bought with a single week's pay. By saving a little at a time, a person can slowly build up enough money for something big, such as a car, a holiday, an education, or one day a home.\n\nSaving also gives a person freedom and choice. With money set aside, you are not forced to accept any job or any situation out of desperation.\n\nThe secret to saving is to make it a regular habit, putting aside a small amount each time money comes in, before it can be spent.\n\nSo saving money is important because it protects us from life's surprises and brings our dreams within reach. A little saved regularly grows into real security.",
-        summaryJa: "なぜお金を貯めることが大切なのかについて。お金を受け取ると、欲しいものにすぐ全部使ってしまいたくなることがある。だが人が築ける最も賢い習慣の一つは、全部使う代わりに、定期的にいくらか貯めることだ。だがなぜ貯蓄はそれほど大切で、何がそれをそれほど価値ある習慣にするのか。貯める第一の最も重要な理由は、緊急事態に備えることだ。人生は驚きに満ち、すべてが心地よいわけではない。人は突然職を失い、予期せぬ医療費に直面し、壊れた電化製品を修理する必要があるかもしれない。お金を貯めた人は、頼れる備えがあり、慌てたり借金したりせずにそうした問題に対処できる。貯蓄は心の安らぎをもたらす。第二の理由は、将来の目標に達することだ。人生で欲しいものの多くは高価で、一週間の給料では買えない。少しずつ貯めることで、車・休暇・教育、いつかは家など、大きなもののための十分なお金をゆっくり築ける。貯蓄は人に自由と選択も与える。お金を取り分けていれば、追い詰められてどんな仕事やどんな状況も受け入れざるをえない、ということがない。貯蓄の秘訣は、それを定期的な習慣にすることだ。お金が入るたび、使われる前に少額を取り分ける。お金を貯めることが大切なのは、人生の驚きから守り、夢を手の届く所にもたらすからだ。定期的に少し貯めれば、本当の安心に育つ。",
-        quiz: [
-          { q: "What is the first and most important reason to save money?", options: ["To prepare for emergencies and unexpected costs", "To impress other people", "To make money disappear"], answer: 0 },
-          { q: "How can saving help a person reach a big, expensive goal?", options: ["By saving a little at a time until there is enough", "By buying it with a single week's pay", "By never wanting anything"], answer: 0 },
-          { q: "What is the secret to saving, according to the passage?", options: ["Make it a regular habit, putting a little aside each time money comes in", "Wait until the end of the year and save nothing before then", "Only save when all the money is already spent"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1214-2",
-        title: "How Does a Bicycle Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "A bicycle is one of the simplest and most brilliant machines ever invented. With no engine and no fuel, it lets a person travel far faster and more easily than they could on foot, using only the power of their own legs. But how does a bicycle turn a gentle push on the pedals into smooth, speedy movement?\n\nThe heart of a bicycle is the way it carries your effort to the wheels. When you push the pedals round, they turn a toothed wheel called a gear. Looped around this gear is a strong metal chain, which connects to a second, smaller gear attached to the back wheel. As the chain moves, it turns the back wheel, and the bicycle rolls forward. In this way, the strength of your legs is carried directly to the wheel.\n\nMost bicycles also have several gears of different sizes, and these are very clever. By changing gears, the rider can make pedaling easier or harder. A low gear makes it easy to climb a steep hill slowly, while a high gear lets the rider go very fast on flat ground. The rider chooses the best gear for the situation.\n\nThe round wheels are important too. Being round, they roll smoothly with very little effort, which is why a bicycle feels so much easier than walking.\n\nSo a bicycle works by using a chain and gears to carry the power of your legs to the wheels, turning simple pedaling into efficient, speedy travel. It is a masterpiece of simple engineering.",
-        summaryJa: "自転車はどう働くのかについて。自転車は、これまで発明された最も単純で見事な機械の一つだ。エンジンも燃料もなく、自分の脚の力だけで、人が徒歩よりずっと速く容易に移動できるようにする。だが自転車は、ペダルへのやさしい一押しを、どうやって滑らかで速い動きに変えるのか。自転車の心臓は、あなたの努力を車輪へ運ぶ仕方だ。ペダルを押して回すと、ギアと呼ばれる歯のついた輪を回す。このギアの周りには強い金属の鎖が巻かれ、後輪に取りつけられた二つ目の小さなギアにつながる。鎖が動くと後輪を回し、自転車は前へ転がる。こうして脚の力が直に車輪へ運ばれる。ほとんどの自転車は異なる大きさのいくつかのギアも持ち、これがとても巧妙だ。ギアを変えることで、乗り手はペダルを漕ぐのを楽にも大変にもできる。低いギアは急な坂をゆっくり楽に登れるようにし、高いギアは平らな地面で非常に速く進ませる。乗り手は状況に最適なギアを選ぶ。丸い車輪も重要だ。丸いのでほとんど力をかけず滑らかに転がり、だから自転車は歩くよりずっと楽に感じる。自転車は、鎖とギアを使って脚の力を車輪へ運び、単純なペダル漕ぎを効率的で速い移動に変えて働く。単純な工学の傑作だ。",
-        quiz: [
-          { q: "How is the power of your legs carried to the back wheel?", options: ["Through a chain looped around gears turned by the pedals", "By a hidden electric motor", "By the wind"], answer: 0 },
-          { q: "What is the advantage of having several gears?", options: ["The rider can make pedaling easier for hills or faster on flat ground", "The bicycle becomes much heavier", "The wheels stop turning"], answer: 0 },
-          { q: "Why do round wheels help?", options: ["Being round, they roll smoothly with very little effort", "They make the bike harder to move", "They stop the chain from working"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1214-3",
-        title: "Why Does the World Have So Many Languages?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "When travelling through different countries, one of the first things you notice is that people speak in many different ways. Across the world, there are not just a handful of languages, but thousands of them, each with its own words, sounds, and rules. Why does our single planet have such an astonishing variety of languages?\n\nThe main reason lies in history and distance. Long ago, before cars, planes, or the internet, groups of people lived far apart and had little contact with one another. Each group needed to communicate, so each developed its own way of speaking. Over many centuries, as these separate groups kept talking among themselves, their languages slowly grew and changed in different directions, until they became completely different tongues.\n\nThis is similar to how a single family, if its members move to different parts of the world, might slowly develop different habits over generations. Languages drift apart in the same way.\n\nEach language is far more than just a set of words. It carries the history, stories, jokes, and way of thinking of the people who speak it. When you learn a language, you also get a window into a whole culture.\n\nSadly, some languages are now in danger. As the world becomes more connected and a few large languages spread, many small languages, spoken by only a few people, are at risk of disappearing. Many people are working hard to protect them.\n\nSo the world has many languages because human groups grew apart over time, and each language is a precious treasure of human culture.",
-        summaryJa: "なぜ世界にはこれほど多くの言語があるのかについて。異なる国を旅すると、最初に気づくことの一つは、人々が多くの異なる話し方をすることだ。世界中で、言語はほんの一握りでなく何千もあり、それぞれ独自の言葉・音・規則を持つ。なぜ私たちの一つの惑星に、これほど驚くべき多様な言語があるのか。主な理由は歴史と距離にある。昔、車も飛行機もインターネットもない時代、人々の集団は遠く離れて暮らし、互いにほとんど接触がなかった。各集団は意思疎通が必要だったので、それぞれ独自の話し方を発達させた。幾世紀もかけ、この別々の集団が仲間内で話し続けるうち、言語はゆっくり育ち、異なる方向へ変わり、ついにまったく異なる言葉になった。これは、一つの家族の構成員が世界の異なる場所へ移れば、世代をかけてゆっくり異なる習慣を発達させうるのに似ている。言語も同じように離れていく。各言語は単なる言葉の集まりをはるかに超える。それを話す人々の歴史・物語・冗談・考え方を帯びる。言語を学ぶと、文化全体への窓も得る。悲しいことに、今危機にある言語もある。世界がよりつながり、いくつかの大きな言語が広がるにつれ、わずかな人しか話さない多くの小さな言語が消える危険にある。多くの人がそれを守ろうと懸命に働いている。世界に多くの言語があるのは、人間の集団が時とともに離れていったからで、各言語は人間の文化の貴重な宝だ。",
-        quiz: [
-          { q: "What is the main reason the world has so many languages?", options: ["Groups of people once lived far apart and each developed its own way of speaking", "One country invented all the languages", "Languages fell from the sky"], answer: 0 },
-          { q: "What does a language carry besides words?", options: ["The history, stories, and way of thinking of its people", "Only numbers", "Nothing at all"], answer: 0 },
-          { q: "Why are some small languages now in danger?", options: ["As the world connects and a few large languages spread, small ones risk disappearing", "Because they are too easy to learn", "Because no one ever spoke them"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1214-4",
-        title: "The Japanese Tea Ceremony",
-        level: "★★☆",
-        genre: "日本",
-        text: "In a quiet room, a host carefully prepares a bowl of green tea for a guest. Every movement is slow, graceful, and deliberate. This is the Japanese tea ceremony, a centuries-old tradition that turns the simple act of making tea into a beautiful and meaningful art.\n\nThe tea ceremony is built around the preparation and serving of matcha, a special powdered green tea. But it is about far more than just drinking tea. At its heart lie deep values: respect, calmness, and a careful attention to the present moment. The host spends a great deal of time and care preparing everything, from cleaning the room to choosing the bowls, all as a way of showing respect and hospitality to the guests.\n\nEvery part of the ceremony is done with purpose. The host follows a precise set of steps to prepare the tea, folding the cloth, warming the bowl, and whisking the matcha with graceful, practised movements. The guests, in turn, receive the tea politely, often turning the bowl in their hands and offering thanks before drinking.\n\nA famous idea connected to the tea ceremony is \"ichi-go ichi-e,\" which means \"one time, one meeting.\" It reminds everyone that this particular gathering, with these particular people, will never happen in exactly the same way again, and so it should be treasured.\n\nSo the Japanese tea ceremony is not just about tea. It is a quiet, graceful celebration of respect, mindfulness, and the simple beauty of sharing a moment with others.",
-        summaryJa: "日本の茶道について。静かな部屋で、主人が客のために一杯の緑茶を丁寧に点てる。あらゆる動きがゆっくり、優美で、意図的だ。これが日本の茶道で、茶を点てるという単純な行為を、美しく意味深い芸術に変える何世紀もの伝統だ。茶道は、抹茶という特別な粉末の緑茶を点て供することを中心に組み立てられる。だが単に茶を飲むことをはるかに超える。その中心には深い価値がある。敬意、静けさ、そして今この瞬間への入念な心配りだ。主人は、部屋を清めることから茶碗を選ぶことまで、すべてを多くの時間と心遣いで準備し、それらすべてが客への敬意ともてなしを示す方法だ。儀式のあらゆる部分が目的を持って行われる。主人は茶を点てる正確な一連の手順に従う。布をたたみ、茶碗を温め、優美で熟練した動きで抹茶を点てる。客は順に、礼儀正しく茶を受け取り、しばしば茶碗を手で回し、飲む前に感謝を示す。茶道に結びつく有名な考えが「一期一会」で、「一度、一つの出会い」を意味する。この特定の集まりが、この特定の人々と、二度とまったく同じようには起こらないと皆に思い出させ、だからこそ大切にすべきだと。日本の茶道は茶だけのことではない。敬意・心の集中・他者と一瞬を分かち合う単純な美しさの、静かで優美な祝いだ。",
-        quiz: [
-          { q: "What special kind of tea is the ceremony built around?", options: ["Matcha, a powdered green tea", "Black coffee", "Iced lemon tea"], answer: 0 },
-          { q: "What deep values lie at the heart of the tea ceremony?", options: ["Respect, calmness, and attention to the present moment", "Speed and competition", "Making as much money as possible"], answer: 0 },
-          { q: "What does the idea 'ichi-go ichi-e' remind people?", options: ["This gathering will never happen in exactly the same way again, so treasure it", "Tea should always be drunk quickly", "Every meeting is exactly the same"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1214-5",
-        title: "Why Do We Get Goosebumps?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Have you ever felt a cold wind and suddenly noticed tiny bumps rising all over your arms? Or felt your skin prickle during an exciting piece of music or a frightening moment in a film? These little bumps are called goosebumps, and although they seem strange, they have a fascinating explanation rooted deep in our history.\n\nGoosebumps appear when tiny muscles at the base of each of your body hairs tighten. When these little muscles pull, they make the hair stand up straight, and this pulls the skin into a small bump around each hair. You do not decide to do this; it happens automatically, usually when you are cold or feeling a strong emotion.\n\nBut why would our bodies do this? The answer comes from our distant ancestors, who were much hairier than we are today. For a furry animal, goosebumps are genuinely useful. When the animal is cold, its raised hairs trap a thick layer of warm air close to the skin, like a cozy blanket. And when the animal is frightened, its raised fur makes it look bigger and more threatening to an enemy. A frightened cat with its fur puffed up is a perfect example.\n\nHumans have lost most of that thick body hair, so for us goosebumps no longer do very much. They are a kind of leftover, a small echo of our animal past.\n\nSo goosebumps are caused by tiny muscles lifting our hairs, a once-useful reflex that remains with us as a curious reminder of where we came from.",
-        summaryJa: "なぜ鳥肌が立つのかについて。冷たい風を感じ、腕一面に小さな粒が突然現れるのに気づいたことはあるだろうか。わくわくする音楽や、映画の怖い場面で、肌がぞくぞくするのを感じたことは。この小さな粒を鳥肌といい、奇妙に見えるが、私たちの歴史の深くに根ざした興味深い説明がある。鳥肌は、体の各毛の付け根の小さな筋肉が縮むと現れる。この小さな筋肉が引くと、毛をまっすぐ立たせ、これが各毛の周りの皮膚を小さな粒に引き上げる。自分で決めてするのではない。自動的に起こり、たいてい寒いときや強い感情を感じているときだ。だがなぜ体はこれをするのか。答えは、今の私たちよりずっと毛深かった遠い祖先から来る。毛深い動物にとって、鳥肌は本当に役立つ。動物が寒いとき、立った毛が皮膚の近くに暖かい空気の厚い層を閉じ込め、心地よい毛布のようになる。そして動物が怖がっているとき、立った毛は敵に対し、より大きく脅威的に見せる。毛を膨らませた怖がる猫が完璧な例だ。人間はその厚い体毛の大半を失ったので、私たちにとって鳥肌はもうあまり役に立たない。一種の名残、私たちの動物の過去の小さなこだまだ。鳥肌は小さな筋肉が毛を持ち上げて起こる、かつて役立った反射で、どこから来たかの不思議な思い出として私たちに残っている。",
-        quiz: [
-          { q: "What happens in the skin to make goosebumps appear?", options: ["Tiny muscles at the base of each hair tighten and make the hair stand up", "The skin fills with water", "The bones move"], answer: 0 },
-          { q: "How were goosebumps useful for our hairier ancestors when cold?", options: ["Raised hairs trapped a layer of warm air close to the skin", "They made the animal invisible", "They cooled the animal down"], answer: 0 },
-          { q: "Why don't goosebumps do much for humans today?", options: ["We have lost most of our thick body hair, so it is a leftover reflex", "Our muscles are too strong", "We never feel cold"], answer: 0 }
         ]
       }
     ]
