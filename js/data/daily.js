@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-22",
+    passages: [
+      {
+        id: "d1222-1",
+        title: "What Does a Manager Do?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "In most companies, you will find people called managers. We know they are important, and often they are paid more than other workers, but what exactly do they do all day? A manager may not be the one who actually builds the product or serves the customer, so what is their real job?\n\nThe simplest answer is that a manager's job is to get good results through a team of people. A manager is responsible not just for their own work, but for the work of a whole group. To do this well, a good manager does several things.\n\nFirst, a manager plans. They decide what the team needs to achieve and work out the steps to get there. They set clear goals so that everyone knows where they are heading.\n\nSecond, a manager organises. They decide who will do what, making sure the right tasks are given to the right people, and that the team has the tools and time it needs.\n\nThird, a manager supports and guides the team. They help when someone is stuck, answer questions, remove problems that are blocking progress, and encourage people to do their best.\n\nFinally, a manager checks how things are going. They follow the team's progress, notice problems early, and make changes when needed to keep everything on track.\n\nA good manager makes the whole team work better, while a poor one can hold it back.\n\nSo a manager does not usually do the main work themselves. Instead, they plan, organise, support, and guide, helping a group of people achieve far more together.",
+        summaryJa: "管理職（マネージャー）は何をするのかについて。ほとんどの会社に、マネージャーと呼ばれる人がいる。重要だと知っており、しばしば他の労働者より多く払われるが、一日中正確に何をしているのか。マネージャーは実際に商品を作ったり客に接したりする人ではないかもしれない。では本当の仕事は何か。最も単純な答えは、マネージャーの仕事は人々のチームを通じて良い成果を上げることだ。マネージャーは自分の仕事だけでなく、集団全体の仕事に責任を負う。これをうまくやるため、良いマネージャーはいくつかのことをする。第一に、計画する。チームが何を達成する必要があるか決め、そこへ至る手順を練る。皆がどこへ向かうか分かるよう、明確な目標を定める。第二に、組織する。誰が何をするか決め、適切な仕事が適切な人に与えられ、チームが必要な道具と時間を持つようにする。第三に、チームを支え導く。誰かが行き詰まれば助け、質問に答え、進行を妨げる問題を取り除き、最善を尽くすよう励ます。最後に、物事の進み具合を確認する。チームの進捗を追い、問題を早く気づき、すべてを軌道に保つため必要なとき変更する。良いマネージャーはチーム全体をより良く働かせ、劣ったマネージャーはそれを妨げうる。マネージャーはたいてい主な仕事を自分ではしない。代わりに、計画し、組織し、支え、導き、人々の集団が共にはるかに多くを達成する助けになる。",
+        quiz: [
+          { q: "What is the simplest description of a manager's job?", options: ["To get good results through a team of people", "To do all the work completely alone", "To avoid the team entirely"], answer: 0 },
+          { q: "What does it mean that a manager 'organises'?", options: ["They decide who does what and make sure the team has what it needs", "They make the work secret", "They do nothing"], answer: 0 },
+          { q: "How does a good manager 'check how things are going'?", options: ["Following progress, noticing problems early, and making changes to stay on track", "Ignoring all problems", "Never looking at the work"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1222-2",
+        title: "How Does a Flush Toilet Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "The flush toilet is one of the most important inventions for public health in history, yet we use it every day without a second thought. With a single push of a handle, water rushes in, everything is swept away, and the bowl refills itself, ready for next time. It seems simple, but a surprisingly clever piece of design is hidden inside.\n\nThe secret of the toilet is a special curved pipe, shaped like a letter S or U, hidden just behind or below the bowl. This bend is the key to everything. Normally, this curved pipe holds a small amount of water, which sits in the bend and acts as a seal. This water seal is very important: it blocks unpleasant smells and gases from coming back up out of the pipes into the room.\n\nWhen you flush, a large amount of water is released quickly into the bowl. This sudden rush of water fills the curved pipe completely, with no air gaps. When the bend fills entirely with water, something clever happens: it creates a powerful pulling effect called a siphon, which sucks the contents of the bowl up and over the bend, and away down the pipe.\n\nOnce everything has been pulled through and the water runs low, air enters the bend again, the siphon stops, and the pulling ends. Fresh water then slowly refills the bowl, restoring the water seal, ready for next time.\n\nSo a flush toilet works thanks to a clever curved pipe and the power of a siphon, quietly keeping our homes clean and healthy.",
+        summaryJa: "水洗トイレはどう働くのかについて。水洗トイレは歴史上、公衆衛生のための最も重要な発明の一つだが、私たちは毎日何も考えず使う。取っ手を一度押すだけで、水が流れ込み、すべてが押し流され、便器がひとりでに満ち直し、次の用意が整う。単純に見えるが、意外に巧妙な設計が中に隠れている。トイレの秘密は、便器のすぐ後ろか下に隠れた、S字やU字の形をした特別な曲がった管だ。この曲がりがすべての鍵だ。普段、この曲がった管は少量の水を保ち、水は曲がりにたまって封をする働きをする。この水の封はとても重要だ。不快な匂いや気体が管から部屋へ戻ってくるのを遮る。流すと、大量の水が素早く便器に放たれる。この急な水の流れが曲がった管を、空気の隙間なく完全に満たす。曲がりが水で完全に満ちると、巧妙なことが起こる。サイフォンという強力な引く効果を生み、便器の中身を曲がりの上へ吸い上げ、管の下へ去らせる。すべてが引き抜かれ水が少なくなると、再び空気が曲がりに入り、サイフォンは止まり、引くのが終わる。それから新しい水がゆっくり便器を満たし直し、水の封を戻し、次の用意が整う。水洗トイレは、巧妙な曲がった管とサイフォンの力のおかげで働き、静かに家を清潔で健康に保つ。",
+        quiz: [
+          { q: "What is the secret of the toilet?", options: ["A special curved pipe, shaped like an S or U, behind or below the bowl", "A hidden electric motor", "A large magnet"], answer: 0 },
+          { q: "Why is the small amount of water sitting in the bend important?", options: ["It acts as a seal that blocks unpleasant smells and gases", "It makes the toilet heavier", "It has no purpose"], answer: 0 },
+          { q: "What happens when the bend fills completely with water during a flush?", options: ["It creates a siphon that sucks the contents up and over the bend", "It freezes solid", "Nothing happens at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1222-3",
+        title: "What Is a Census?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "How many people live in your country? How many children will need school places next year, and how many older people will need care? To run a country well, a government needs to know facts like these about its people. To gather them, countries carry out a huge and important count called a census.\n\nA census is an official count of all the people living in a country, usually carried out every few years, often every ten. But it is much more than just counting heads. During a census, the government also collects useful information about people, such as their age, their job, the size of their family, and where they live. To do this, households are usually asked to fill in a form with questions about everyone living there.\n\nWhy go to all this effort? The answer is planning. A government cannot plan well if it is guessing. By knowing how many people live in each area, and who they are, the government can make much better decisions. If a census shows that many young families live in one town, the government knows to build more schools there. If another area has many elderly people, more hospitals and care may be needed.\n\nThe information also helps decide how money and services should be shared out fairly across the country.\n\nA census is a big and expensive task, but the knowledge it provides is extremely valuable.\n\nSo a census is how a country takes a careful picture of its people, giving a government the facts it needs to plan wisely for everyone's future.",
+        summaryJa: "国勢調査（センサス）とは何かについて。あなたの国には何人住んでいるか。来年、何人の子どもが学校の席を必要とし、何人の高齢者が世話を必要とするか。国をうまく運営するには、政府は人々についてこうした事実を知る必要がある。それを集めるため、国々はセンサスと呼ばれる大きく重要な数え上げを行う。センサスとは、国に住むすべての人の公式の数え上げで、たいてい数年ごと、しばしば十年ごとに行われる。だが単に頭数を数える以上のものだ。センサスの間、政府は人々についての役立つ情報、例えば年齢・仕事・家族の人数・住む場所も集める。そのため、世帯はたいてい、そこに住む全員についての質問のある用紙に記入するよう求められる。なぜこれほどの労力をかけるのか。答えは計画だ。政府は当て推量では、うまく計画できない。各地域に何人住み、どんな人かを知ることで、政府はずっと良い決定ができる。センサスが、ある町に多くの若い家族が住むと示せば、政府はそこにもっと学校を建てるべきと分かる。別の地域に高齢者が多ければ、もっと病院や世話が必要かもしれない。この情報は、お金やサービスを国中で公平に配分する決定の助けにもなる。センサスは大きく費用のかかる務めだが、与える知識はきわめて価値がある。センサスは、国が人々の入念な姿を捉える方法で、政府に皆の未来のため賢く計画するのに必要な事実を与える。",
+        quiz: [
+          { q: "What is a census?", options: ["An official count of all the people living in a country", "A list of all the shops", "A type of national holiday"], answer: 0 },
+          { q: "Besides counting people, what information does a census collect?", options: ["Facts like age, job, family size, and where people live", "Only people's favourite colours", "Nothing else"], answer: 0 },
+          { q: "Why is census information so useful to a government?", options: ["It helps the government plan services like schools and hospitals wisely", "It is used only for decoration", "It makes planning impossible"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1222-4",
+        title: "Hanko: The Japanese Name Seal",
+        level: "★★☆",
+        genre: "日本",
+        text: "In most of the world, when you need to approve an important document, you sign your name with a pen. In Japan, however, there is another traditional way to make something official: pressing a personal stamp, carrying your name, onto the paper in red ink. This name stamp is called a hanko, and for a long time it has played the role that a signature plays elsewhere.\n\nA hanko is a small stick, often round, usually made of wood, stone, or plastic. On the flat end, the owner's name is carved in raised characters. To use it, the owner presses this end onto a small pad of red ink, and then onto the document, leaving a neat red print of their name. This red mark acts as proof that the person agrees to, or has checked, the document.\n\nHanko come in different types for different levels of importance. People use a simple, everyday hanko for small matters, such as receiving a parcel. For very important documents, such as buying a house, a person uses a special, officially registered hanko, which is carefully protected.\n\nBecause a hanko can stand for a person's agreement, owners must keep it safe, just as they would protect a key or a password.\n\nIn recent years, Japan has begun using signatures and digital methods more, especially for business, so the hanko is used a little less than before. Yet it remains an important and traditional part of life.\n\nSo a hanko is Japan's personal name stamp, a small carved seal that, pressed in red ink, carries the weight of a signature.",
+        summaryJa: "判子（はんこ）、日本の名前の印章について。世界の多くで、重要な文書を承認する必要があるとき、ペンで名前を署名する。だが日本では、何かを公式にするもう一つの伝統的な方法がある。自分の名前を持つ個人の印を、赤い朱肉で紙に押すことだ。この名前の印を判子といい、長い間、他の場所で署名が果たす役割を果たしてきた。判子は小さな棒で、しばしば丸く、たいてい木・石・樹脂でできている。平らな端に、持ち主の名前が浮き出た文字で彫られている。使うには、持ち主はこの端を小さな赤い朱肉の台に押し、それから文書に押し、名前のきれいな赤い印を残す。この赤い印は、その人が文書に同意した、または確認した証として働く。判子は重要度の違いに応じて異なる種類がある。人々は、小包を受け取るなど小さな事には単純で日常的な判子を使う。家を買うなどとても重要な文書には、公式に登録された特別な判子を使い、これは注意深く守られる。判子は人の同意を表しうるので、持ち主は鍵やパスワードを守るのと同じように、それを安全に保たねばならない。近年、日本は特に商いで、署名やデジタルの方法をより多く使い始め、判子は以前より少し使われなくなった。だが暮らしの重要で伝統的な部分であり続ける。判子は日本の個人の名前の印で、赤い朱肉で押され、署名の重みを帯びる小さく彫られた印章だ。",
+        quiz: [
+          { q: "What is a hanko?", options: ["A personal stamp carrying your name, pressed in red ink to make something official", "A kind of pen", "A type of food"], answer: 0 },
+          { q: "What does the red print of a hanko act as?", options: ["Proof that the person agrees to or has checked the document", "A decoration with no meaning", "A warning sign"], answer: 0 },
+          { q: "Why must owners keep an important hanko safe?", options: ["Because it can stand for the person's agreement, like a key or password", "Because it is made of gold", "Because it is very heavy"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1222-5",
+        title: "How Do Volcanoes Erupt?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "A volcano erupting is one of the most powerful and dramatic sights in all of nature. Glowing rivers of liquid rock pour down, while great clouds of ash shoot high into the sky. A volcano can seem like an angry mountain. But what is really happening deep inside the Earth to cause such an explosion?\n\nThe story begins far below the ground. Deep inside our planet, it is incredibly hot, hot enough to melt rock. This melted, liquid rock is called magma. Because this hot magma is lighter than the solid rock around it, it slowly rises upwards, collecting in large pools beneath the surface.\n\nAs more and more magma gathers, pressure builds up, rather like the pressure inside a fizzy drink that has been shaken. The magma also contains gases, which add to this pressure. The Earth's surface holds the magma down, but only up to a point.\n\nWhen the pressure becomes too great, the magma forces its way up through a weak point or crack in the Earth's surface, and the volcano erupts. The magma bursts out, and once it reaches the surface, we give it a new name: lava. Along with the lava, a volcano often throws out ash, rock, and gases.\n\nAfter the eruption, the pressure is released, and the volcano grows quiet again, sometimes for many years.\n\nSo a volcano erupts when hot, melted rock and gas, trapped under great pressure deep in the Earth, finally burst out through the surface, a dramatic reminder of the powerful heat hidden beneath our feet.",
+        summaryJa: "火山はどう噴火するのかについて。火山の噴火は、自然すべての中で最も強力で劇的な光景の一つだ。輝く液体の岩の川が流れ下り、灰の大きな雲が空高く噴き上がる。火山は怒った山のように見えうる。だがそんな爆発を起こすため、地球の奥深くで実際何が起きているのか。物語は地面のはるか下で始まる。私たちの惑星の奥深くは、信じがたく熱く、岩を溶かすほど熱い。この溶けた液体の岩をマグマという。この熱いマグマは周りの固い岩より軽いので、ゆっくり上へ上り、地表の下の大きな溜まりに集まる。ますます多くのマグマが集まるにつれ、圧力が高まる。振られた炭酸飲料の中の圧力のように。マグマは気体も含み、この圧力を加える。地球の表面はマグマを押さえるが、ある点までだ。圧力が大きくなりすぎると、マグマは地表の弱い点や割れ目を通って無理に上り、火山が噴火する。マグマが噴き出し、表面に達すると、新しい名を与える。溶岩だ。溶岩とともに、火山はしばしば灰・岩・気体を噴き出す。噴火の後、圧力が解放され、火山は再び静かになる、時には何年も。火山が噴火するのは、地球の奥深くで大きな圧力の下に閉じ込められた熱く溶けた岩と気体が、ついに表面を通って噴き出すときだ。足下に隠れた強力な熱の劇的な思い出させだ。",
+        quiz: [
+          { q: "What is magma?", options: ["Melted, liquid rock deep inside the Earth", "A kind of cold water", "A type of cloud"], answer: 0 },
+          { q: "Why does magma slowly rise upwards?", options: ["It is lighter than the solid rock around it", "It is pushed down by wind", "It is colder than the surface"], answer: 0 },
+          { q: "What do we call magma once it reaches the surface?", options: ["Lava", "Ice", "Sand"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-21",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Where do scientists believe the purring sound comes from?", options: ["Fast-vibrating muscles in the cat's voice box", "The cat's tail", "The cat's stomach only"], answer: 0 },
           { q: "Why can a purr seem almost continuous?", options: ["It is made both as the cat breathes in and as it breathes out", "The cat never stops to breathe", "It is a recording"], answer: 0 },
           { q: "Besides happiness, when else might a cat purr?", options: ["When it is frightened, unwell, or in pain, possibly to comfort itself", "Only when it is asleep", "Never for any other reason"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-15",
-    passages: [
-      {
-        id: "d1215-1",
-        title: "What Is a Contract?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "When two people or companies agree to do business together, how can each side be sure that the other will keep its word? A spoken promise is easily forgotten or denied. This is why, for anything important, people use a contract. A contract is one of the most important tools in all of business and law.\n\nA contract is a formal agreement between two or more parties that the law can enforce. In simple terms, it is a clear, usually written, record of what each side promises to do. For example, when you start a new job, you often sign a contract. It states what work you will do, how much you will be paid, and what hours you will work. Both you and your employer agree to it and sign it.\n\nWhy are contracts so useful? First, they make everything clear. Because the promises are written down, there can be no confusion later about who agreed to what. Second, they offer protection. If one side breaks its promise, the other side can point to the contract, and the law will usually support them.\n\nContracts are everywhere in business. They are used for buying and selling goods, renting a building, hiring workers, and providing services. Before signing, it is always wise to read a contract carefully and make sure you understand and agree with every part.\n\nSo a contract turns a simple promise into a serious, protected agreement. By writing down what each side will do, it builds the trust that allows business to work smoothly.",
-        summaryJa: "契約とは何かについて。二人の人や二つの会社が一緒に商いをすると合意するとき、各側はどうやって相手が約束を守ると確信できるのか。口頭の約束は簡単に忘れられたり否定されたりする。だから重要なことには、人々は契約を使う。契約は、商いと法のすべてで最も重要な道具の一つだ。契約とは、二つ以上の当事者の間の、法が強制できる正式な合意だ。簡単に言えば、各側が何をすると約束するかの、明確な、たいてい書面の記録だ。例えば、新しい仕事を始めるとき、しばしば契約に署名する。どんな仕事をするか、いくら払われるか、何時間働くかが書かれている。あなたと雇い主の双方が合意し署名する。なぜ契約はそれほど役立つのか。第一に、すべてを明確にする。約束が書き留められるので、誰が何に合意したか、後で混乱が起こりえない。第二に、保護を与える。一方が約束を破れば、他方は契約を指し示せ、法はたいていそれを支持する。契約は商いの至る所にある。品の売買、建物の賃借、労働者の雇用、サービスの提供に使われる。署名の前に、契約を注意深く読み、あらゆる部分を理解し同意していることを確かめるのが常に賢明だ。契約は単純な約束を、真剣で保護された合意に変える。各側が何をするか書き留めることで、商いが滑らかに働けるようにする信頼を築く。",
-        quiz: [
-          { q: "What is a contract?", options: ["A formal agreement between parties that the law can enforce", "A friendly spoken joke", "A kind of money"], answer: 0 },
-          { q: "What does a job contract usually state?", options: ["What work you will do, your pay, and your hours", "Your favourite colour", "The weather for the year"], answer: 0 },
-          { q: "What is one benefit of a contract if one side breaks its promise?", options: ["The other side can point to the contract and the law will usually support them", "Nothing can be done at all", "Both sides must start a new job"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1215-2",
-        title: "How Does a Loudspeaker Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "From the tiny speaker in your phone to the huge ones at a concert, loudspeakers fill our world with sound: music, voices, and every other noise our devices make. A speaker takes an invisible electrical signal and turns it into sound that we can hear. But how does it perform this clever trick?\n\nTo understand a speaker, we must first remember what sound really is. Sound is a vibration travelling through the air. When something vibrates quickly back and forth, it pushes the air around it, creating waves that travel to our ears, and we hear them as sound. So, to make sound, a speaker must make the air vibrate.\n\nInside a speaker is a part called the cone, usually a stiff paper or plastic circle. The job of the speaker is to make this cone move rapidly in and out. To do this, it uses two things that work closely together: an electromagnet and a permanent magnet.\n\nThe electrical signal from your device flows into a coil of wire behind the cone, turning it into a magnet. Because the signal is constantly changing, this magnet constantly pushes and pulls against a fixed magnet behind it. This makes the coil, and the cone attached to it, vibrate rapidly back and forth, exactly matching the signal.\n\nAs the cone vibrates, it pushes the air, creating the sound waves that we hear.\n\nSo a loudspeaker works by using electricity and magnets to make a cone vibrate, turning an electrical signal back into sound. It is, in a way, the exact opposite of a microphone.",
-        summaryJa: "スピーカーはどう働くのかについて。電話の小さなスピーカーから演奏会の巨大なものまで、スピーカーは私たちの世界を音で満たす。音楽・声・装置が出すあらゆる音だ。スピーカーは目に見えない電気信号を取り、私たちが聞ける音に変える。だがどうやってこの巧妙な技をするのか。スピーカーを理解するには、まず音とは本当は何かを思い出さねばならない。音は空気を伝わる振動だ。何かが速く前後に振動すると、周りの空気を押し、耳に届く波を作り、私たちはそれを音として聞く。だから音を作るには、スピーカーは空気を振動させねばならない。スピーカーの中にはコーンと呼ばれる部分があり、たいてい硬い紙か樹脂の円だ。スピーカーの仕事は、このコーンを速く出入りさせることだ。そのために、密に協力して働く二つのもの、電磁石と永久磁石を使う。装置からの電気信号がコーンの後ろの線のコイルに流れ込み、それを磁石に変える。信号は絶えず変わるので、この磁石は後ろの固定された磁石に対し絶えず押し引きする。これがコイルと、それに取りつけられたコーンを、信号にぴたりと合わせて速く前後に振動させる。コーンが振動すると空気を押し、私たちが聞く音の波を作る。スピーカーは電気と磁石を使ってコーンを振動させ、電気信号を音に戻して働く。いわばマイクのちょうど逆だ。",
-        quiz: [
-          { q: "What must a speaker do in order to make sound?", options: ["Make the air vibrate", "Make the air completely still", "Change the air's colour"], answer: 0 },
-          { q: "What is the 'cone' in a speaker?", options: ["A stiff paper or plastic circle that moves rapidly to push the air", "A small battery", "A kind of light"], answer: 0 },
-          { q: "A loudspeaker is described as the opposite of what device?", options: ["A microphone", "A refrigerator", "A clock"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1215-3",
-        title: "What Do Charities Do?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "In every country, and all across the world, there are people who are struggling: those who do not have enough food, who are sick without care, who have lost their homes in a disaster, or who face other serious hardships. Helping all of these people is a huge task. Alongside governments, a special kind of organisation works to meet these needs. These are called charities.\n\nA charity is an organisation set up to help others, rather than to make a profit. This is the key difference between a charity and an ordinary business. A business exists to earn money for its owners, but a charity exists only to do good, and any money it raises goes towards its cause.\n\nCharities help in a great many ways. Some provide food and shelter to the poor. Others fund medical research, care for sick people, protect animals, or rush aid to areas hit by earthquakes and floods. Many large charities work across borders, helping people in countries far from their own.\n\nWhere does a charity get the money to do all this? Charities rely mainly on the generosity of others. People give donations, large and small, and many kind people also give their time for free, working as volunteers.\n\nCharities play a vital role in the world. They reach people and problems that others may overlook, powered by human kindness and the simple wish to help.\n\nSo charities are organisations built not for profit, but for good, turning the generosity of many people into real help for those who need it most.",
-        summaryJa: "慈善団体は何をするのかについて。どの国にも、そして世界中に、苦しんでいる人々がいる。十分な食べ物がない人、手当てを受けられず病気の人、災害で家を失った人、その他の深刻な困難に直面する人だ。このすべての人を助けるのは巨大な務めだ。政府と並んで、特別な種類の組織がこの必要に応えようと働く。これを慈善団体という。慈善団体とは、利益を上げるためでなく、他者を助けるために設けられた組織だ。これが慈善団体と普通の商いの鍵となる違いだ。商いは持ち主のためにお金を稼ぐために存在するが、慈善団体は善をなすためだけに存在し、集めるお金はその大義のために使われる。慈善団体は実に多くの仕方で助ける。貧しい人に食べ物と住まいを与えるものもある。医学研究に資金を出し、病人を世話し、動物を守り、地震や洪水に襲われた地域に援助を急送するものもある。多くの大きな慈善団体は国境を越えて働き、自国から遠い国の人々を助ける。慈善団体はこのすべてをする資金をどこから得るのか。慈善団体は主に他者の寛大さに頼る。人々は大小の寄付をし、多くの親切な人は無償で時間も与え、ボランティアとして働く。慈善団体は世界で不可欠な役割を果たす。他が見落とすかもしれない人々や問題に届き、人間の親切と助けたいという単純な願いに動かされる。慈善団体は利益のためでなく善のために築かれた組織で、多くの人の寛大さを、最も必要とする人への本当の助けに変える。",
-        quiz: [
-          { q: "What is the key difference between a charity and an ordinary business?", options: ["A charity exists to do good, not to make a profit for owners", "A charity is always much bigger", "A charity sells more products"], answer: 0 },
-          { q: "What is one way charities help people?", options: ["Providing food and shelter, funding medical care, or sending disaster aid", "Charging the poor extra money", "Closing hospitals"], answer: 0 },
-          { q: "Where do charities mainly get their money?", options: ["From donations and the help of volunteers", "From selling weapons", "From a secret bank only they can use"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1215-4",
-        title: "Maneki-neko: The Beckoning Cat",
-        level: "★★☆",
-        genre: "日本",
-        text: "If you have ever visited a Japanese shop, restaurant, or home, you may have noticed a cheerful little figure sitting near the entrance: a small cat statue with one paw raised up high, as if waving. This charming figure is the maneki-neko, which means \"beckoning cat.\" It is one of Japan's most famous and best-loved good-luck symbols.\n\nThe raised paw is the key to its meaning. In Japan, people traditionally beckon, or call someone over, with the palm facing down and the fingers waving. The maneki-neko is making this very gesture. It is not waving goodbye; it is inviting good things to come closer. That is why it is so often placed in shops and restaurants, where it is believed to beckon in customers and good fortune.\n\nThere are small details that are said to change its meaning. A cat raising its left paw is thought to invite more customers and people, while one raising its right paw is believed to invite money and good luck. Some have a paw that moves back and forth, endlessly beckoning.\n\nThe cats come in different colours too. The classic calico, with its patches of white, black, and orange, is considered especially lucky, while other colours are linked to health, love, or safety.\n\nToday, the beckoning cat is loved around the world and has become a well-known symbol of Japan.\n\nSo the maneki-neko is a small statue with a big, warm wish. With its raised paw, it quietly invites happiness, good fortune, and friendly faces to come closer.",
-        summaryJa: "招き猫について。日本の店、飲食店、家を訪ねたことがあれば、入口近くに座る陽気な小さな像に気づいたかもしれない。片方の前足を高く上げ、まるで手を振るような小さな猫の置物だ。この魅力的な像が招き猫で、「招く猫」を意味する。日本の最も有名で愛される幸運の象徴の一つだ。上げた前足がその意味の鍵だ。日本では、人を伝統的に手招きする、つまり呼び寄せるとき、手のひらを下に向け指を振る。招き猫はまさにこの仕草をしている。さよならを振っているのでなく、良いものがより近く来るよう招いている。だから店や飲食店によく置かれ、客と幸運を招き入れると信じられる。意味を変えると言われる小さな細部がある。左の前足を上げる猫はより多くの客や人を招くと考えられ、右の前足を上げるものはお金と幸運を招くと信じられる。前後に動き、絶えず招き続ける前足を持つものもある。猫は異なる色もある。白・黒・橙のまだらの古典的な三毛は特に縁起が良いとされ、他の色は健康・愛・安全に結びつく。今日、招き猫は世界中で愛され、日本のよく知られた象徴になった。招き猫は大きく温かい願いを持つ小さな像だ。上げた前足で、幸せ・幸運・親しげな顔がより近く来るよう静かに招く。",
-        quiz: [
-          { q: "What does 'maneki-neko' mean?", options: ["Beckoning cat", "Sleeping dog", "Jumping fish"], answer: 0 },
-          { q: "What is the raised paw doing?", options: ["Beckoning — inviting good things and people to come closer", "Waving goodbye", "Pointing at the door"], answer: 0 },
-          { q: "What is a cat raising its right paw believed to invite?", options: ["Money and good luck", "Rain and storms", "More homework"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1215-5",
-        title: "How Do Tornadoes Form?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "A tornado is one of nature's most violent and dramatic events: a spinning column of air that reaches down from a storm cloud to the ground, strong enough to lift cars and tear roofs from houses. These powerful whirlwinds seem almost alive as they twist across the land. But how does the calm air around us turn into such a furious, spinning funnel?\n\nTornadoes are born inside very large, powerful thunderstorms. The key ingredient is a meeting of very different kinds of air. When warm, wet air near the ground meets cold, dry air higher up, the conditions become unstable. The warm air is lighter, so it rises quickly and powerfully through the cold air, creating a tall, strong storm.\n\nFor a tornado to form, the winds must also be blowing at different speeds and directions at different heights. This difference in the winds can start the air rolling and spinning, at first like an invisible tube lying on its side. The powerful rising air inside the storm can then tip this spinning tube upright and stretch it.\n\nAs the spinning column is stretched, it spins faster and faster, in the same way that a spinning skater spins faster when they pull their arms in. If this fast-spinning column reaches down and touches the ground, a tornado is born.\n\nTornadoes are still difficult for scientists to predict, and they can be very dangerous.\n\nSo a tornado forms when a powerful storm, the right mix of warm and cold air, and changing winds work together to create a fast, spinning funnel of air.",
-        summaryJa: "竜巻はどうできるのかについて。竜巻は自然の最も激しく劇的な出来事の一つだ。嵐の雲から地面まで伸びる回転する空気の柱で、車を持ち上げ家から屋根を引きはがすほど強い。この強力なつむじ風は、土地をねじれて横切るとき、ほとんど生きているように見える。だが周りの穏やかな空気は、どうやってそんな猛烈な回転する漏斗になるのか。竜巻はとても大きく強力な雷雨の中で生まれる。鍵となる要素は、まったく異なる種類の空気の出会いだ。地面近くの暖かく湿った空気が、より高い所の冷たく乾いた空気と出会うと、状態が不安定になる。暖かい空気は軽いので、冷たい空気の中を素早く力強く上り、高く強い嵐を作る。竜巻ができるには、風も異なる高さで異なる速さと向きに吹いていなければならない。この風の違いが、空気を転がし回転させ始める。初めは横たわった目に見えない管のように。それから嵐の中の強力な上昇する空気が、この回転する管を立てて引き伸ばせる。回転する柱が引き伸ばされると、ますます速く回る。回転するスケート選手が腕を引き寄せると速く回るのと同じだ。この速く回る柱が下に伸びて地面に触れると、竜巻が生まれる。竜巻は今も科学者には予測が難しく、とても危険でありうる。竜巻は、強力な嵐、暖かい空気と冷たい空気の適切な混合、そして変わる風が共に働いて、速く回転する空気の漏斗を作るときにできる。",
-        quiz: [
-          { q: "Where are tornadoes born?", options: ["Inside very large, powerful thunderstorms", "In clear blue skies", "Deep under the sea"], answer: 0 },
-          { q: "What meeting of air helps create the storm?", options: ["Warm, wet air near the ground meeting cold, dry air higher up", "Two streams of equally warm air", "Air that never moves"], answer: 0 },
-          { q: "Why does the spinning column spin faster as it is stretched?", options: ["Like a skater spinning faster when they pull their arms in", "Because it gets heavier", "Because the wind stops"], answer: 0 }
         ]
       }
     ]
