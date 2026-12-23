@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-23",
+    passages: [
+      {
+        id: "d1223-1",
+        title: "What Is an Entrepreneur?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Many of the companies we use every day, from small cafés to giant technology firms, began in the same way: with one person who had an idea and the courage to try it. That person is called an entrepreneur. An entrepreneur is someone who starts a new business, taking a risk in the hope of turning an idea into reality.\n\nWhat makes an entrepreneur different from an ordinary worker? Most workers are given a job by a company and are paid a regular wage. An entrepreneur, by contrast, creates the business itself. They spot a need or an opportunity, perhaps a product that does not yet exist, or a better way of doing something, and then they build a company to provide it.\n\nBeing an entrepreneur takes several qualities. It takes creativity, to come up with a good idea. It takes courage, because starting a business is risky: the entrepreneur may invest their own money and time, with no guarantee of success. And it takes determination, because new businesses often face many problems and early failures before they succeed.\n\nThe rewards can be great. A successful entrepreneur can build something they are proud of, be their own boss, create jobs for others, and sometimes earn a lot of money. But many new businesses do fail, so the risk is real.\n\nEntrepreneurs are very important for the world, because they bring new ideas, products, and jobs into the economy.\n\nSo an entrepreneur is a person who turns an idea into a business, bravely taking a risk to create something new.",
+        summaryJa: "起業家とは何かについて。私たちが毎日使う多くの会社は、小さな喫茶店から巨大な技術企業まで、同じように始まった。考えと、それを試す勇気を持った一人の人からだ。その人を起業家という。起業家とは、考えを現実に変えることを望んで危険を取り、新しい商いを始める人だ。何が起業家を普通の労働者と違えるのか。ほとんどの労働者は会社から仕事を与えられ、定期的な給料を払われる。対して起業家は、商いそのものを作り出す。必要や好機、おそらくまだ存在しない商品や、何かのより良いやり方を見つけ、それからそれを提供する会社を築く。起業家であることはいくつかの資質を要する。良い考えを思いつく創造性が要る。勇気が要る。商いを始めるのは危険だからだ。起業家は成功の保証なしに自分のお金と時間を投じるかもしれない。そして決意が要る。新しい商いは成功する前に、しばしば多くの問題や早い失敗に直面するからだ。報酬は大きくなりうる。成功した起業家は、誇れる何かを築き、自分の主人になり、他の人に仕事を作り、時には多くのお金を稼げる。だが多くの新しい商いは失敗するので、危険は本物だ。起業家は、新しい考え・商品・仕事を経済にもたらすので、世界にとってとても重要だ。起業家は、考えを商いに変える人で、新しい何かを作るため勇敢に危険を取る。",
+        quiz: [
+          { q: "What is an entrepreneur?", options: ["Someone who starts a new business, taking a risk to turn an idea into reality", "A worker who is given a job and a regular wage", "A person who never takes any risks"], answer: 0 },
+          { q: "What is one quality being an entrepreneur takes?", options: ["Courage, because starting a business is risky", "A dislike of all new ideas", "A promise of guaranteed success"], answer: 0 },
+          { q: "Why are entrepreneurs important for the world?", options: ["They bring new ideas, products, and jobs into the economy", "They stop all new businesses", "They remove jobs from the economy"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1223-2",
+        title: "How Does a Toaster Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Few kitchen machines are as simple and satisfying as the toaster. You drop in a slice of bread, push down the lever, and a short time later, warm, golden toast pops up, ready to eat. But what is happening inside that little metal box to turn soft bread into crisp toast?\n\nThe secret of the toaster is turning electricity into heat. Inside the toaster, you can often see rows of wires that glow bright orange when it is working. These are special heating wires. They are made of a particular metal that does not carry electricity easily. When electricity is forced through this metal, the metal resists it, and this resistance makes the wires become extremely hot, so hot that they glow and give off heat.\n\nThis heat is what toasts the bread. As the bread sits between the glowing wires, the heat slowly dries and cooks its surface, turning it brown and crisp. This browning is what gives toast its lovely colour, smell, and taste.\n\nA toaster also needs to know when to stop. Most toasters have a simple timer. When you push the lever down, it starts the timer and holds the bread in place. After the chosen time, the timer switches off the heat and releases the bread, which pops up with the help of a spring. A dial lets you choose a longer or shorter time, for lighter or darker toast.\n\nSo a toaster works by using electricity to make wires glow hot, gently cooking the bread, then popping it up at just the right moment.",
+        summaryJa: "トースターはどう働くのかについて。トースターほど単純で満足のいく台所の機械は少ない。パンを一切れ入れ、取っ手を押し下げると、少し後に、温かく黄金色のトーストが跳び上がり、食べる用意が整う。だが柔らかいパンをカリッとしたトーストに変えるため、あの小さな金属の箱の中では何が起きているのか。トースターの秘密は、電気を熱に変えることだ。トースターの中に、働いているとき明るい橙色に光る線の列がよく見える。これが特別な発熱線だ。電気を容易には通さない特定の金属でできている。電気がこの金属を無理に通されると、金属はそれに抵抗し、この抵抗が線を非常に熱くする。光って熱を放つほど熱く。この熱がパンをトーストする。パンが光る線の間にあると、熱がゆっくりその表面を乾かし焼き、茶色くカリッとさせる。この茶色づきが、トーストに素敵な色・匂い・味を与える。トースターはいつ止めるか知る必要もある。ほとんどのトースターには単純なタイマーがある。取っ手を押し下げると、タイマーが始まり、パンをその場に保つ。選んだ時間の後、タイマーが熱を切り、パンを放し、ばねの助けで跳び上がる。ダイヤルで、より薄いか濃いトーストのため、より長いか短い時間を選べる。トースターは、電気で線を熱く光らせ、パンをやさしく焼き、ちょうど良い瞬間に跳び上げて働く。",
+        quiz: [
+          { q: "What makes the toaster's heating wires become so hot?", options: ["The metal resists the electricity forced through it, creating heat", "They are filled with hot water", "They are heated by sunlight"], answer: 0 },
+          { q: "What toasts the bread?", options: ["The heat given off by the glowing wires", "A hidden flame of gas", "Cold air blown over it"], answer: 0 },
+          { q: "How does a toaster know when to stop?", options: ["A timer switches off the heat and releases the bread after the chosen time", "It never stops by itself", "It listens for a sound"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1223-3",
+        title: "What Is Tourism and Why Does It Matter?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Every year, hundreds of millions of people travel away from their homes to visit other places, often in other countries. They go to see famous sights, enjoy beautiful beaches, taste new foods, or simply to relax and explore. This huge global activity of people travelling for pleasure is called tourism, and it is one of the largest and most important activities in the world.\n\nTourism matters for several big reasons. The first is money. When tourists visit a place, they spend money on hotels, restaurants, transport, shops, and attractions. This spending creates many jobs for local people and brings wealth into the area. For some towns, regions, and even whole countries, tourism is one of the most important parts of their economy.\n\nThe second reason is cultural. When people travel to a different country, they meet people whose language, food, and customs are different from their own. This helps people from all over the world understand and appreciate one another. In this way, tourism can build friendship and understanding between cultures.\n\nHowever, tourism also brings challenges. Very large numbers of visitors can crowd popular places, raise prices for local people, and sometimes harm the environment or damage precious old sites. Because of this, many places now try to manage tourism carefully, welcoming visitors while protecting what makes the place special.\n\nSo tourism is the great worldwide movement of people travelling to enjoy other places. It brings money, jobs, and understanding between cultures, as long as it is managed with care for the places and people who host it.",
+        summaryJa: "観光とは何か、なぜ大切なのかについて。毎年、何億もの人が家を離れて他の場所、しばしば他の国を訪ねる。有名な名所を見に、美しい浜辺を楽しみに、新しい食べ物を味わいに、あるいは単にくつろぎ探検しに行く。この、人々が楽しみのために旅する巨大な世界的活動を観光といい、世界で最も大きく重要な活動の一つだ。観光はいくつかの大きな理由で大切だ。第一はお金だ。観光客が場所を訪ねると、ホテル・飲食店・交通・店・名所にお金を使う。この支出は地元の人に多くの仕事を作り、その地域に富をもたらす。ある町・地域・国全体にとって、観光は経済の最も重要な部分の一つだ。第二の理由は文化だ。人々が異なる国へ旅すると、言語・食・習慣が自分と異なる人に出会う。これは世界中の人が互いを理解し尊重する助けになる。こうして観光は文化の間に友情と理解を築きうる。だが観光は課題ももたらす。非常に多数の訪問者は人気の場所を混雑させ、地元の人のために値を上げ、時に環境を害したり貴重な古い遺跡を傷つけたりしうる。このため、多くの場所は今、観光を慎重に管理しようとし、訪問者を歓迎しつつ、その場所を特別にするものを守る。観光は、他の場所を楽しみに旅する人々の大きな世界的な動きだ。お金・仕事・文化間の理解をもたらす。迎える場所と人々への心遣いで管理される限りは。",
+        quiz: [
+          { q: "What is tourism?", options: ["People travelling for pleasure to visit other places", "A kind of factory work", "A way of farming"], answer: 0 },
+          { q: "What is one big reason tourism matters?", options: ["Tourists' spending creates jobs and brings wealth into an area", "It stops all travel", "It removes money from towns"], answer: 0 },
+          { q: "What is one challenge tourism can bring?", options: ["Crowds, higher prices for locals, and harm to the environment or old sites", "It always makes places emptier", "It has no downsides at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1223-4",
+        title: "Christmas in Japan",
+        level: "★★☆",
+        genre: "日本",
+        text: "In many countries, Christmas on the twenty-fifth of December is the biggest holiday of the year, a religious festival and a time for families to gather at home. In Japan, Christmas is also celebrated and much loved, but it looks quite different, and this difference is fascinating.\n\nFirst, Christmas is not a public holiday in Japan, and most people still go to work or school. For the great majority of Japanese people, it is not a religious occasion at all. Instead, it has become a bright, cheerful, and romantic event. Cities and shops fill with beautiful lights and decorations, called illuminations, which people go out especially to enjoy.\n\nInterestingly, Christmas in Japan is often seen as a time for couples and friends, a little like a romantic evening, rather than mainly a family day. Many couples go out together to see the lights and enjoy a special dinner.\n\nJapan has also developed its own special Christmas food customs. Famously, many families eat fried chicken on Christmas, often ordered in advance from fast-food shops, which become very busy. Another beloved tradition is the Christmas cake, a soft sponge cake covered in white cream and strawberries, which families enjoy together.\n\nThe family gathering that many other countries hold at Christmas happens a week later in Japan, at New Year, which is the truly important family holiday.\n\nSo Christmas in Japan is a wonderful example of how a custom can travel and change. It has become a uniquely Japanese season of lights, treats, and good cheer.",
+        summaryJa: "日本のクリスマスについて。多くの国で、十二月二十五日のクリスマスは一年で最大の祝日だ。宗教の祭りであり、家族が家に集まる時だ。日本でもクリスマスは祝われ大いに愛されるが、かなり違って見え、この違いが興味深い。まず、日本でクリスマスは祝日でなく、ほとんどの人はなお仕事や学校に行く。日本人の大多数にとって、まったく宗教の機会ではない。代わりに、明るく陽気でロマンチックな行事になった。都市や店が、イルミネーションと呼ばれる美しい光と飾りで満ち、人々はわざわざそれを楽しみに出かける。興味深いことに、日本のクリスマスはしばしば、主に家族の日というより、恋人や友人のための時、少しロマンチックな夕べのように見られる。多くの恋人が一緒に出かけ、光を見て特別な夕食を楽しむ。日本は独自の特別なクリスマスの食べ物の習慣も発達させた。有名なことに、多くの家族がクリスマスにフライドチキンを食べ、しばしばファストフード店に前もって注文し、店はとても忙しくなる。もう一つの愛される伝統はクリスマスケーキで、白いクリームと苺で覆われた柔らかいスポンジケーキを、家族で一緒に楽しむ。他の多くの国がクリスマスに行う家族の集まりは、日本では一週間後、新年に起こり、それが真に重要な家族の祝日だ。日本のクリスマスは、習慣がどう旅し変わりうるかの素晴らしい例だ。光・ごちそう・上機嫌の、独自に日本的な季節になった。",
+        quiz: [
+          { q: "How is Christmas different in Japan?", options: ["It is not a public or mainly religious holiday, but a cheerful, romantic event", "It is the most important family and religious day", "It is not celebrated at all"], answer: 0 },
+          { q: "What special Christmas foods are popular in Japan?", options: ["Fried chicken and a strawberry-and-cream Christmas cake", "Only plain rice", "Hot soup and nothing else"], answer: 0 },
+          { q: "When does the big family gathering happen in Japan?", options: ["A week later, at New Year", "In the middle of summer", "It never happens"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1223-5",
+        title: "What Causes a Rainbow?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "After a rain shower, when the sun comes out again, we are sometimes rewarded with one of nature's most beautiful sights: a rainbow, a great arch of colours stretching across the sky. For thousands of years, people have wondered at rainbows. But what actually causes these bands of colour to appear?\n\nTo understand rainbows, we first need to know a surprising fact about light. Although sunlight looks white or colourless, it is actually made up of all the colours mixed together: red, orange, yellow, green, blue, and violet. Usually these colours are hidden, blended into white light. A rainbow is what we see when they are separated and spread out.\n\nThe thing that separates them is water. A rainbow appears when the sun shines while rain is still falling, or when there are tiny water droplets in the air. When a ray of sunlight enters a raindrop, something clever happens. The light bends as it goes in, bounces off the inside back of the drop, and bends again as it comes out. As the light bends, the different colours bend by slightly different amounts, so they spread apart and separate.\n\nWhen millions of raindrops do this at once, each sending different colours to your eyes, you see the colours spread out in the sky as a rainbow. This is also why a rainbow only appears when the sun is behind you and the rain is in front.\n\nSo a rainbow is simply sunlight, split into all its hidden colours by countless tiny raindrops acting together.",
+        summaryJa: "虹は何が原因で起こるのかについて。にわか雨の後、太陽がまた出ると、時に自然の最も美しい光景の一つ、虹が褒美として与えられる。空を横切って伸びる色の大きな弧だ。何千年も、人々は虹を不思議に思ってきた。だが実際、何がこの色の帯を現れさせるのか。虹を理解するには、まず光についての意外な事実を知る必要がある。日光は白く無色に見えるが、実はすべての色が混ざってできている。赤・橙・黄・緑・青・紫だ。普段この色は隠れ、白い光に溶け込んでいる。虹は、それらが分けられ広げられたとき見えるものだ。それらを分けるものは水だ。虹は、雨がまだ降っている間に太陽が照るとき、または空気中に小さな水滴があるとき現れる。日光の光線が雨粒に入ると、巧妙なことが起こる。光は入るとき曲がり、粒の内側の後ろで跳ね返り、出るときまた曲がる。光が曲がるとき、異なる色がわずかに異なる量で曲がるので、離れて分かれる。何百万もの雨粒が一度にこれをし、各々が異なる色をあなたの目に送ると、空に色が広がって虹として見える。これはまた、虹が太陽が後ろにあり雨が前にあるときだけ現れる理由でもある。虹は単に、数えきれぬ小さな雨粒が共に働いて、すべての隠れた色に分けた日光だ。",
+        quiz: [
+          { q: "What surprising fact about light helps explain rainbows?", options: ["White sunlight is actually made of all the colours mixed together", "Light has no colours at all", "Light is a kind of water"], answer: 0 },
+          { q: "What separates the colours to make a rainbow?", options: ["Water droplets, which bend the light as it passes through them", "A painter in the sky", "The wind"], answer: 0 },
+          { q: "Why do the colours spread apart inside a raindrop?", options: ["Different colours bend by slightly different amounts", "They are pushed by the rain", "They are the same colour really"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-22",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What material does a spider use to make its web?", options: ["Silk, which it makes inside its own body", "Thin plastic from the ground", "Threads of metal"], answer: 0 },
           { q: "What is surprising about spider silk?", options: ["For its weight it is incredibly strong, yet it can also stretch", "It is extremely heavy and weak", "It melts in the morning dew"], answer: 0 },
           { q: "Which part of the web actually traps insects?", options: ["The spiral of silk covered in tiny drops of glue", "The dry outer frame only", "The dew on the web"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-16",
-    passages: [
-      {
-        id: "d1216-1",
-        title: "What Is Marketing?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Many people think that marketing simply means advertising, the posters and videos that try to sell us things. But advertising is only one small part of a much bigger and more interesting idea. Marketing is everything a company does to understand its customers and bring them the right products in the right way.\n\nAt the heart of good marketing is a simple question: what do people actually want and need? Before a company even makes a product, smart marketers study their customers carefully. They try to understand people's problems, wishes, and habits. A company that truly understands its customers can create products that people really want, instead of guessing and hoping.\n\nMarketing involves several important decisions, often working together. First, there is the product itself: what to make, and how to make it useful and appealing. Second, there is the price: setting it at a level that is fair to customers yet allows the company to survive. Third, there is the place: making sure the product is available where customers can easily buy it. And finally, there is promotion, which includes advertising, telling people the product exists and why they might like it.\n\nGood marketing benefits customers too, not just companies. When a business listens carefully to what people need, it creates better products and makes them easier to find.\n\nSo marketing is far more than just advertisements. It is the whole art of understanding customers and connecting them with products that genuinely improve their lives. At its best, it is really about listening to people.",
-        summaryJa: "マーケティングとは何かについて。多くの人は、マーケティングとは単に広告、私たちに物を売ろうとするポスターや動画のことだと思っている。だが広告は、はるかに大きくより面白い考えの小さな一部にすぎない。マーケティングとは、会社が客を理解し、適切な商品を適切な仕方で届けるために行うすべてだ。良いマーケティングの中心には単純な問いがある。人々は実際、何を望み必要とするのか。会社が商品を作る前にさえ、賢いマーケターは客を注意深く研究する。人々の問題・願い・習慣を理解しようとする。客を真に理解する会社は、当て推量で望むのでなく、人々が本当に欲しがる商品を作れる。マーケティングは、しばしば協働するいくつかの重要な決定を含む。第一に商品そのもの。何を作り、どう役立ち魅力的にするか。第二に価格。客に公平でありながら会社が生き延びられる水準に設定する。第三に場所。客が容易に買える所で商品が手に入るようにする。そして最後に販促で、広告を含み、商品が存在すること、なぜ気に入るかもしれないかを人々に伝える。良いマーケティングは会社だけでなく客にも利益になる。会社が人々の必要を注意深く聞けば、より良い商品を作り、見つけやすくする。マーケティングは広告をはるかに超える。客を理解し、彼らの暮らしを真に良くする商品と結びつける技全体だ。最良のとき、それは実は人々に耳を傾けることだ。",
-        quiz: [
-          { q: "According to the passage, what is marketing?", options: ["Everything a company does to understand customers and bring them the right products", "Only the posters and videos that sell things", "A way to avoid customers"], answer: 0 },
-          { q: "What question is at the heart of good marketing?", options: ["What do people actually want and need?", "How can we ignore our customers?", "How can we make the ugliest product?"], answer: 0 },
-          { q: "Besides the product, what are other marketing decisions mentioned?", options: ["Price, place, and promotion", "Only the colour of the logo", "The names of the staff"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1216-2",
-        title: "How Does a Ballpoint Pen Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "The ballpoint pen is one of the most common objects in the world. We use them every day to write notes, sign our names, and jot down ideas, almost without thinking. Yet inside this simple, cheap tool is a clever piece of design that solved a problem which had troubled writers for centuries.\n\nBefore the ballpoint, people often wrote with fountain pens, which used thin, wet ink. This ink could smudge easily, leak, and take time to dry. The ballpoint pen was invented to fix these problems, and the secret to how it works is hidden right in its name: a tiny ball.\n\nAt the very tip of the pen is a very small metal ball, usually made of hard metal, that fits perfectly into a socket but can still roll freely. Inside the pen is a narrow tube filled with thick, oily ink. The bottom of this ink supply rests against the top of the little ball.\n\nHere is the clever part. As you move the pen across the paper, the ball rolls. As it rolls, its top side is coated with ink from the tube above, and then, as the ball turns, it carries that ink down and lays it onto the paper. The rolling ball acts both as a tip that spreads the ink smoothly and as a plug that stops the rest of the ink from leaking out.\n\nSo a ballpoint pen works thanks to a tiny rolling ball that picks up thick ink and smoothly deposits it onto the page, a small, brilliant invention we use every day.",
-        summaryJa: "ボールペンはどう働くのかについて。ボールペンは世界で最も一般的な品の一つだ。毎日、ほとんど考えずに、メモを書き、名前を署名し、思いつきを書き留めるのに使う。だがこの単純で安い道具の中には、何世紀も書く人を悩ませた問題を解決した、巧妙な設計の一片がある。ボールペンの前、人々はしばしば万年筆で書き、薄く濡れたインクを使った。このインクは簡単ににじみ、漏れ、乾くのに時間がかかった。ボールペンはこの問題を直すために発明され、その働きの秘密はまさにその名に隠れている。小さなボールだ。ペンのまさに先端に、たいてい硬い金属でできたとても小さな金属のボールがあり、受け口にぴたりとはまるが、なお自由に転がれる。ペンの中には、濃く油っぽいインクで満たされた細い管がある。このインクの供給の底が、小さなボールの上部に当たっている。ここが巧妙だ。ペンを紙の上で動かすと、ボールが転がる。転がると、その上側が上の管からインクで覆われ、それからボールが回ると、そのインクを下へ運び紙に乗せる。転がるボールは、インクを滑らかに広げる先端としても、残りのインクが漏れ出るのを止める栓としても働く。ボールペンは、濃いインクを拾い紙に滑らかに置く小さな転がるボールのおかげで働く。毎日使う、小さく見事な発明だ。",
-        quiz: [
-          { q: "What is at the very tip of a ballpoint pen?", options: ["A tiny metal ball that can roll freely", "A small brush", "A drop of water"], answer: 0 },
-          { q: "What kind of ink does a ballpoint pen use?", options: ["Thick, oily ink", "Thin, wet ink like a fountain pen", "No ink at all"], answer: 0 },
-          { q: "What two jobs does the rolling ball do?", options: ["Spreads the ink smoothly and plugs the tube so ink does not leak", "Cuts the paper and makes noise", "Heats the ink and dries the page"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1216-3",
-        title: "How Do Countries Work Together in Space?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Space is vast, mysterious, and incredibly difficult and expensive to reach. Exploring it is one of the greatest challenges humans have ever taken on. Because it is so hard, space has become a surprising and inspiring example of countries from all over the world working together, rather than apart.\n\nOne of the most famous examples is a large space station that orbits high above the Earth. This remarkable laboratory was not built by a single country. Instead, several nations, which do not always agree on other matters, joined together to build and run it. Astronauts from many different countries live and work on it side by side, carrying out scientific experiments that benefit everyone.\n\nCountries have also agreed on important rules for space. Long ago, the nations of the world agreed that space does not belong to any single country. No nation can claim the Moon or a planet as its own. Space, they agreed, should be explored peacefully, for the good of all humankind.\n\nThis cooperation makes great sense. Sharing the enormous costs and risks allows countries to achieve things in space that would be too difficult for any one of them alone. By combining their best scientists, money, and ideas, nations can reach further than they ever could by themselves.\n\nOf course, countries also compete in space, and not everything is shared. But the spirit of cooperation remains strong.\n\nSo in the challenge of space, we see humanity at some of its best, different nations looking up at the same stars and choosing to reach them together.",
-        summaryJa: "国々は宇宙でどう協力するのかについて。宇宙は広大で、神秘的で、到達するのが信じがたく難しく費用がかかる。それを探ることは、人間が引き受けた最大の挑戦の一つだ。あまりに難しいので、宇宙は、世界中の国々が離れてでなく共に働く、意外で心を鼓舞する例になった。最も有名な例の一つは、地球のはるか上を回る大きな宇宙ステーションだ。この注目すべき実験室は、一国で造られたのではない。代わりに、他の事柄では常に一致するわけではないいくつもの国が、力を合わせて造り運営した。多くの異なる国からの宇宙飛行士が、並んでそこで暮らし働き、皆の利益になる科学実験を行う。国々は宇宙の重要な規則にも合意した。昔、世界の国々は、宇宙はどの一国にも属さないと合意した。どの国も月や惑星を自国のものと主張できない。宇宙は、全人類の善のために、平和に探られるべきだと合意した。この協力は大いに理にかなう。莫大な費用と危険を分かち合うことで、国々はどの一国だけでは難しすぎることを宇宙で達成できる。最良の科学者・お金・考えを合わせることで、国々は単独でなれるよりはるかに遠くへ届ける。もちろん、国々は宇宙で競いもし、すべてが共有されるわけではない。だが協力の精神は強いままだ。宇宙の挑戦に、私たちは人類の最良の姿の一端を見る。異なる国々が同じ星々を見上げ、共にそこへ届こうと選ぶ姿だ。",
-        quiz: [
-          { q: "Why has space become an example of countries working together?", options: ["It is so hard and expensive that sharing costs and risks makes sense", "It is very cheap and easy", "One country owns all of space"], answer: 0 },
-          { q: "What did nations long ago agree about space?", options: ["Space does not belong to any single country and should be explored peacefully", "The first country there owns the Moon", "No one may ever go to space"], answer: 0 },
-          { q: "What is one benefit of combining scientists, money, and ideas?", options: ["Nations can reach further than any one of them could alone", "It makes space travel impossible", "It keeps all the knowledge secret"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1216-4",
-        title: "Shodo: The Art of Japanese Calligraphy",
-        level: "★★☆",
-        genre: "日本",
-        text: "In most of the world, handwriting is simply a practical way to record words. But in Japan, writing can also be a respected and beautiful art form. This art of writing is called shodo, which means \"the way of writing,\" and it turns simple characters into works of graceful, living beauty.\n\nTo practise shodo, an artist uses a few traditional tools: a soft brush, a stick of black ink, a stone to grind the ink with water, and special paper. The writer dips the brush in ink and then, in one flowing motion, paints the characters onto the paper. Unlike typing or ordinary writing, each stroke must be made with care, confidence, and the right amount of ink and pressure.\n\nWhat makes shodo an art is that a single character can be written in countless different ways. The thickness of the lines, the speed of the brush, the balance of the shapes, all of these express the feeling and spirit of the writer at that moment. A master can make a character look powerful, gentle, or full of energy. Importantly, a stroke cannot be fixed or painted over, so each work captures a single, unrepeatable moment.\n\nShodo is still widely taught and practised in Japan. Many children learn it at school, and it is a popular tradition to write one's hopes for the new year in beautiful calligraphy.\n\nSo shodo is far more than neat handwriting. It is a quiet, disciplined art in which a brush, ink, and a calm mind turn simple words into something beautiful.",
-        summaryJa: "書道、日本の書の芸術について。世界の多くで、手書きは単に言葉を記録する実用的な方法だ。だが日本では、書くことは敬われる美しい芸術の形にもなりうる。この書く芸術を書道といい、「書く道」を意味し、単純な文字を優美で生き生きとした美の作品に変える。書道を行うには、芸術家はいくつかの伝統的な道具を使う。柔らかい筆、黒い墨の棒、水で墨をする硯、そして特別な紙だ。書き手は筆を墨に浸し、それから一つの流れる動きで、文字を紙に描く。打つことや普通の書くことと違い、各画は、心遣い・自信・適切な量の墨と筆圧で行われねばならない。書道を芸術にするのは、一つの文字が数えきれぬ異なる仕方で書けることだ。線の太さ、筆の速さ、形の均衡、これらすべてが、その瞬間の書き手の気持ちと精神を表す。達人は文字を、力強く、やさしく、あるいは活力に満ちて見せられる。重要なことに、画は直したり塗り重ねたりできないので、各作品は一つの、繰り返せない瞬間を捉える。書道は日本で今も広く教えられ行われる。多くの子どもが学校で学び、新年の願いを美しい書で書くのは人気の伝統だ。書道はきれいな手書きをはるかに超える。筆・墨・静かな心が単純な言葉を美しい何かに変える、静かで鍛錬された芸術だ。",
-        quiz: [
-          { q: "What does the word 'shodo' mean?", options: ["The way of writing", "The art of cooking", "The sound of music"], answer: 0 },
-          { q: "What makes shodo an art?", options: ["A single character can be written in countless ways that express the writer's spirit", "Every character must look exactly the same", "It uses a computer to print letters"], answer: 0 },
-          { q: "Why does each work capture a single, unrepeatable moment?", options: ["A stroke cannot be fixed or painted over", "The paper disappears at once", "The ink never dries"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1216-5",
-        title: "Why Do Cats Purr?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Anyone who has stroked a happy, relaxed cat knows the gentle, rumbling sound it makes: the purr. It is one of the most soothing sounds in the animal world, and we usually think of it as a clear sign that a cat is content. But how does a cat actually make this sound, and does purring really only mean happiness?\n\nFirst, how is a purr made? For a long time this was a mystery, but scientists now believe the sound comes from the cat's voice box, in the throat. Special muscles there vibrate very quickly, opening and closing the space through which the cat breathes. As air passes in and out over these fast-moving muscles, it creates the familiar rumbling sound, both as the cat breathes in and as it breathes out. That is why a purr can seem almost continuous.\n\nFor a long time, people assumed cats purr only when they are happy, and this is often true. A cat purring on your lap is usually a contented cat. But the full story is more surprising. Cats also sometimes purr when they are frightened, unwell, or in pain.\n\nWhy would they do this? Scientists think that purring may also be a way for a cat to calm and comfort itself during stressful times. Some even believe the gentle vibrations might help the cat's body to heal.\n\nSo a cat's purr is more complex than it seems. It is usually a sound of happiness, but it can also be a cat's own quiet way of soothing and healing itself.",
-        summaryJa: "なぜ猫はのどを鳴らすのかについて。幸せでくつろいだ猫をなでたことのある人なら、その出すやさしくゴロゴロ鳴る音を知っている。のどを鳴らす音だ。動物の世界で最も心を和ませる音の一つで、たいてい猫が満ち足りている明らかなしるしと考える。だが猫は実際どうやってこの音を出すのか、そしてのどを鳴らすのは本当に幸せだけを意味するのか。まず、のどの音はどう作られるのか。長い間これは謎だったが、科学者は今、音は猫の喉の声帯から来ると考える。そこの特別な筋肉が非常に速く振動し、猫が呼吸する空間を開いたり閉じたりする。この速く動く筋肉の上を空気が出入りすると、あの聞き慣れたゴロゴロ音を作る。猫が息を吸うときも吐くときもだ。だからのどの音はほとんど途切れないように思える。長い間、人々は猫は幸せなときだけのどを鳴らすと思い込み、これはしばしば本当だ。膝の上でのどを鳴らす猫はたいてい満ち足りた猫だ。だが全体の話はもっと意外だ。猫は怖がっているとき、具合が悪いとき、痛いときにも、時にのどを鳴らす。なぜそうするのか。科学者は、のどを鳴らすことは、つらい時に猫が自分を落ち着かせ慰める方法でもあるかもしれないと考える。やさしい振動が猫の体を癒す助けになるかもしれないと信じる人さえいる。猫ののどの音は見かけより複雑だ。たいてい幸せの音だが、猫自身が静かに自分を和らげ癒す方法でもありうる。",
-        quiz: [
-          { q: "Where do scientists believe the purring sound comes from?", options: ["Fast-vibrating muscles in the cat's voice box", "The cat's tail", "The cat's stomach only"], answer: 0 },
-          { q: "Why can a purr seem almost continuous?", options: ["It is made both as the cat breathes in and as it breathes out", "The cat never stops to breathe", "It is a recording"], answer: 0 },
-          { q: "Besides happiness, when else might a cat purr?", options: ["When it is frightened, unwell, or in pain, possibly to comfort itself", "Only when it is asleep", "Never for any other reason"], answer: 0 }
         ]
       }
     ]
