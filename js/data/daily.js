@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-24",
+    passages: [
+      {
+        id: "d1224-1",
+        title: "Why Do Businesses Ask for Feedback?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "After you buy something online, eat at a restaurant, or use a service, you have probably been asked a question: \"How did we do?\" Companies are constantly asking their customers for feedback, through surveys, review websites, star ratings, and comment forms. But why do businesses spend so much effort collecting the opinions of their customers?\n\nThe main reason is simple but powerful: feedback helps a company improve. A business cannot easily see its own faults from the inside. The customers, however, experience the product or service directly, so they often notice problems and good points that the company has missed. By listening carefully to feedback, a company can learn exactly what it is doing well and what it needs to fix.\n\nFor example, if many customers say that a website is confusing, or that a product breaks too easily, the company has been given valuable information. It can then make changes to solve the problem, leading to happier customers in the future.\n\nFeedback also helps a business in another way. When customers feel that a company truly listens to them, they feel valued and respected. This builds trust and loyalty, and people are more likely to keep buying from a company that cares about their opinion.\n\nOf course, not all feedback is useful, and companies must decide which suggestions to act on.\n\nSo businesses ask for feedback because their customers are a priceless source of honest information. By listening and acting on what they hear, companies can improve their products, win trust, and grow stronger over time.",
+        summaryJa: "なぜ企業は感想（フィードバック）を求めるのかについて。オンラインで何かを買い、飲食店で食べ、サービスを使った後、おそらく質問されたことがあるだろう。「いかがでしたか」と。会社は絶えず客に感想を求める。アンケート、評価サイト、星の評価、意見用紙を通じて。だがなぜ企業は、客の意見を集めるのにそれほど労力をかけるのか。主な理由は単純だが強力だ。感想は会社が改善する助けになる。商いは内側から自分の欠点を容易には見られない。だが客は商品やサービスを直に経験するので、会社が見落とした問題や良い点にしばしば気づく。感想を注意深く聞くことで、会社は何をうまくやっていて、何を直す必要があるか正確に学べる。例えば、多くの客がウェブサイトが分かりにくい、または商品が壊れやすすぎると言えば、会社は価値ある情報を与えられたのだ。それから問題を解く変更ができ、将来より幸せな客につながる。感想は別の仕方でも商いを助ける。客が、会社が本当に自分の声を聞くと感じると、大切にされ尊重されていると感じる。これは信頼と愛着を築き、人は自分の意見を気にかける会社から買い続けやすくなる。もちろん、すべての感想が役立つわけではなく、会社はどの提案に従うか決めねばならない。企業が感想を求めるのは、客が正直な情報の値のつけられない源だからだ。聞き、聞いたことに基づいて行動することで、会社は商品を改善し、信頼を得て、時とともにより強くなれる。",
+        quiz: [
+          { q: "What is the main reason businesses ask for feedback?", options: ["Feedback helps the company improve by showing what to fix", "To waste the customer's time", "To make products worse"], answer: 0 },
+          { q: "Why do customers often notice things the company has missed?", options: ["They experience the product or service directly", "They work inside the company", "They never use the product"], answer: 0 },
+          { q: "How does listening to feedback build trust?", options: ["Customers feel valued and respected, so they stay loyal", "It makes customers feel ignored", "It drives customers away"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1224-2",
+        title: "How Does a Remote Control Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "From across the room, you point a small handset at your television, press a button, and the channel changes. You never have to get up or connect any wires. This everyday magic is performed by a remote control. But how does pressing a button on a little device in your hand send a command all the way to the television?\n\nThe secret is a kind of invisible light. At the front of most remote controls is a tiny bulb that sends out infrared light. Infrared light is very similar to the ordinary light we see, but its colour is just beyond what human eyes can detect, so to us the bulb seems dark even when it is flashing.\n\nWhen you press a button, the remote does not just send one simple flash. Instead, it sends a quick, special pattern of flashes, almost like a code made of light. Each button has its own unique pattern. The pattern for \"channel up\" is different from the pattern for \"volume down,\" and so on.\n\nAt the front of the television is a small sensor that is designed to detect infrared light. When the flashing light from the remote reaches this sensor, the television reads the pattern, understands which button you pressed, and carries out the command.\n\nBecause infrared light travels in a straight line, a remote usually works best when pointed roughly towards the television, with nothing blocking the way.\n\nSo a remote control works by flashing a secret code of invisible light to a sensor on the television, letting you command your devices from across the room.",
+        summaryJa: "リモコンはどう働くのかについて。部屋の向こうから、小さな手持ちの機器をテレビに向け、ボタンを押すと、チャンネルが変わる。立ち上がる必要も線をつなぐ必要もない。この日常の魔法はリモコンが行う。だが手の中の小さな機器のボタンを押すことが、どうやって命令をはるばるテレビまで送るのか。秘密は一種の見えない光だ。ほとんどのリモコンの前面には、赤外線の光を送り出す小さな電球がある。赤外線の光は、私たちが見る普通の光にとてもよく似ているが、その色は人の目が捉えられる範囲のちょうど向こうにあるので、私たちには、点滅していても電球は暗く見える。ボタンを押すと、リモコンは単純な一つの閃光を送るのではない。代わりに、素早い特別な閃光の型を送る。ほとんど光でできた暗号のように。各ボタンに独自の型がある。「チャンネルを上げる」の型は「音量を下げる」の型と異なり、以下同様だ。テレビの前面には、赤外線の光を捉えるよう設計された小さなセンサーがある。リモコンからの点滅する光がこのセンサーに届くと、テレビは型を読み、どのボタンを押したか理解し、命令を実行する。赤外線の光はまっすぐ進むので、リモコンはたいてい、途中を遮るものなくテレビの方へおおよそ向けたときに最もよく働く。リモコンは、見えない光の秘密の暗号をテレビのセンサーに点滅して送り、部屋の向こうから機器を操作させて働く。",
+        quiz: [
+          { q: "What does a remote control send to the television?", options: ["Invisible infrared light", "A puff of air", "A sound too high to hear"], answer: 0 },
+          { q: "How does the remote tell the TV which button you pressed?", options: ["It sends a special pattern of flashes, like a code, unique to each button", "It sends the same flash for every button", "It shouts the command"], answer: 0 },
+          { q: "Why does a remote usually work best pointed at the TV?", options: ["Infrared light travels in a straight line and can be blocked", "The light is very heavy", "The TV can only hear from one side"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1224-3",
+        title: "Why Do So Many People Live in Cities?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "For most of human history, the majority of people lived in the countryside, in villages and on farms. But over the last century, a huge change has swept across the world. Today, more than half of all the people on Earth live in cities, and that share is still growing. This great movement of people into cities is one of the most important trends of our time. But why are so many people drawn to city life?\n\nThe main reason is opportunity. Cities are where jobs are concentrated. Factories, offices, shops, and services all gather in cities, offering many different ways to earn a living. A person looking for work, or for a better job, often has far more choices in a city than in a small rural village.\n\nCities also offer services and conveniences that are hard to find in the countryside. In a city, you may find large hospitals, universities, theatres, museums, and shops of every kind, often close together. For many people, especially the young, this access to education, healthcare, and culture is very attractive.\n\nHowever, this growth brings serious challenges. As cities become very crowded, problems can appear: expensive housing, heavy traffic, pollution, and the difficulty of providing enough services for everyone. City leaders must work hard to manage these problems.\n\nDespite the challenges, the pull of the city remains strong.\n\nSo people move to cities mainly for jobs, services, and opportunity. Understanding this great shift towards city living is key to understanding the modern world and planning for its future.",
+        summaryJa: "なぜこれほど多くの人が都市に住むのかについて。人類の歴史の大半で、大多数の人は田舎、村や農場で暮らした。だがこの一世紀で、巨大な変化が世界を席巻した。今日、地球上のすべての人の半分以上が都市に住み、その割合はなお増えている。この人々の都市への大きな移動は、現代の最も重要な傾向の一つだ。だがなぜこれほど多くの人が都市の暮らしに引き寄せられるのか。主な理由は好機だ。都市は仕事が集まる場所だ。工場・事務所・店・サービスがみな都市に集まり、生計を立てる多くの異なる方法を提供する。仕事を、またはより良い仕事を探す人は、小さな田舎の村より都市にずっと多くの選択肢を持つことが多い。都市は、田舎では見つけにくいサービスや便利さも提供する。都市では、大きな病院・大学・劇場・博物館・あらゆる種類の店が、しばしば近くに見つかる。多くの人、とりわけ若者にとって、教育・医療・文化へのこの近さはとても魅力的だ。だがこの成長は深刻な課題をもたらす。都市がとても混雑すると、問題が現れうる。高い住居、激しい交通、汚染、そして皆に十分なサービスを提供する難しさだ。都市の指導者はこの問題を管理しようと懸命に働かねばならない。課題にもかかわらず、都市の引力は強いままだ。人が都市へ移るのは主に仕事・サービス・好機のためだ。この都市の暮らしへの大きな移行を理解することは、現代世界を理解し、その未来を計画する鍵だ。",
+        quiz: [
+          { q: "What is the main reason so many people move to cities?", options: ["Opportunity, especially jobs concentrated in cities", "Cities are always quieter", "There is more farmland in cities"], answer: 0 },
+          { q: "What services are often easier to find in a city?", options: ["Large hospitals, universities, theatres, and museums", "Only farms", "Nothing at all"], answer: 0 },
+          { q: "What is one challenge of fast-growing, crowded cities?", options: ["Expensive housing, heavy traffic, and pollution", "Too few people", "Too much empty space"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1224-4",
+        title: "Osechi: Japanese New Year Food",
+        level: "★★☆",
+        genre: "日本",
+        text: "In Japan, the New Year is the most important holiday of the whole year, and it comes with a very special kind of food called osechi. Osechi is a beautiful collection of traditional dishes, carefully arranged in special stacked boxes, and eaten during the first few days of January. It is far more than just a festive meal; nearly every part of it carries a meaning.\n\nOne interesting feature of osechi is that it is prepared in advance, before the New Year arrives. Traditionally, this was so that the family, and especially those who cooked, could rest and avoid work during the first days of the year. Many osechi dishes are therefore cooked in ways, such as being sweetened or pickled, that help them last for several days without spoiling.\n\nThe most charming thing about osechi is that each dish is a kind of wish for the year ahead. The foods are chosen because their names, shapes, or colours are linked to good things. For example, black beans may represent health and hard work, while a certain fish roe, full of tiny eggs, represents a wish for many children and a thriving family. Other foods stand for long life, happiness, or wealth.\n\nThe dishes are packed into lovely lacquered boxes, stacked on top of one another, making a colourful and elegant display.\n\nSo osechi is far more than a New Year's meal. It is a beautiful tradition in which every dish carries a hope, allowing a family to quite literally eat their wishes for a happy new year.",
+        summaryJa: "おせち、日本の正月料理について。日本で、新年は一年全体で最も重要な祝日で、おせちという特別な料理を伴う。おせちは、伝統的な料理の美しい集まりで、特別な重ねた箱に丁寧に詰められ、一月の最初の数日に食べられる。単なる祝いの食事をはるかに超える。ほぼどの部分も意味を帯びる。おせちの面白い特徴の一つは、新年が来る前に、あらかじめ用意されることだ。伝統的に、これは家族、とりわけ料理する人が、年の最初の数日に休み、仕事を避けられるようにするためだった。だから多くのおせちの料理は、甘くされたり漬けられたりして、腐らず数日もつ仕方で調理される。おせちの最も魅力的なことは、各料理が来る年への一種の願いであることだ。食べ物は、その名・形・色が良いことに結びつくので選ばれる。例えば、黒豆は健康と勤勉を表すかもしれず、小さな卵でいっぱいのある魚卵は、多くの子と栄える家族への願いを表す。他の食べ物は長寿・幸せ・富を表す。料理は美しい漆の箱に詰められ、重ね合わされ、色とりどりで優雅な見栄えを作る。おせちは正月の食事をはるかに超える。どの料理も希望を帯びる美しい伝統で、家族が幸せな新年への願いを、文字通り食べられるようにする。",
+        quiz: [
+          { q: "What is osechi?", options: ["A collection of traditional dishes eaten during the first days of January", "A hot soup eaten in summer", "A kind of bread"], answer: 0 },
+          { q: "Why is osechi prepared in advance?", options: ["So the family can rest and avoid cooking during the first days of the year", "Because it must be eaten frozen", "Because shops are always open"], answer: 0 },
+          { q: "What is special about each osechi dish?", options: ["Each one carries a wish, linked to good things by its name, shape, or colour", "They all taste exactly the same", "They have no meaning at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1224-5",
+        title: "Why Do We Hiccup?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "You are sitting quietly when, suddenly, it happens: \"Hic!\" Your body makes a strange, sharp sound, completely without your permission, and then does it again, and again. These are hiccups, something everyone has experienced. They are harmless and usually stop by themselves, but they are also quite mysterious. So what exactly is happening in your body when you hiccup?\n\nThe answer involves an important muscle called the diaphragm. The diaphragm is a large, dome-shaped muscle that sits below your lungs, and it does the vital job of helping you breathe. Normally, it moves smoothly: it pulls down to draw air into your lungs, then relaxes to push air out. It usually works quietly and automatically, without you noticing.\n\nA hiccup happens when the diaphragm is suddenly irritated and gives a quick, sharp jerk, instead of its usual smooth movement. This sudden jerk pulls air into your throat very quickly. But at the same moment, a little flap at the top of your throat snaps shut to stop the rushing air. It is this sudden stopping of the air that makes the famous \"hic!\" sound.\n\nWhat causes the diaphragm to jerk like this? Often, it follows eating or drinking too quickly, swallowing air, or a sudden change such as excitement. The exact reason is not always clear.\n\nLuckily, hiccups almost always stop on their own after a short time.\n\nSo a hiccup is simply your breathing muscle giving a sudden jerk, pulling in air that is then snapped shut, making that familiar, surprising little sound.",
+        summaryJa: "なぜしゃっくりが出るのかについて。静かに座っていると、突然それが起こる。「ヒック！」。体が、あなたの許しなしに、奇妙で鋭い音を立て、それをまた、また繰り返す。これがしゃっくりで、誰もが経験したものだ。無害でたいていひとりでに止まるが、かなり謎めいてもいる。ではしゃっくりをするとき、体の中で正確に何が起きているのか。答えは、横隔膜という重要な筋肉にまつわる。横隔膜は、肺の下にある大きなドーム形の筋肉で、呼吸を助ける不可欠な仕事をする。普段は滑らかに動く。下へ引いて肺に空気を取り込み、それから緩めて空気を押し出す。たいてい静かに自動的に、気づかれず働く。しゃっくりは、横隔膜が突然刺激され、いつもの滑らかな動きの代わりに、素早く鋭くぴくっと動くときに起こる。この突然のぴくつきが、空気をとても速く喉へ引き込む。だが同じ瞬間、喉の上の小さな弁が、勢いよく流れる空気を止めようとぱっと閉じる。この空気の突然の停止が、あの有名な「ヒック！」の音を立てる。何が横隔膜をこうぴくつかせるのか。しばしば、速く食べたり飲んだりすること、空気を飲み込むこと、興奮のような突然の変化の後に続く。正確な理由は常に明らかではない。幸い、しゃっくりはほぼ必ず短い時間の後ひとりでに止まる。しゃっくりは単に、呼吸の筋肉が突然ぴくっと動き、取り込んだ空気がぱっと止められ、あのなじみの驚くような小さな音を立てることだ。",
+        quiz: [
+          { q: "Which muscle is involved in hiccups?", options: ["The diaphragm, which helps you breathe", "The heart", "A muscle in the foot"], answer: 0 },
+          { q: "What makes the famous 'hic!' sound?", options: ["A flap at the top of the throat snapping shut to stop the rushing air", "The lungs exploding", "The stomach growling"], answer: 0 },
+          { q: "What often causes the diaphragm to jerk?", options: ["Eating or drinking too quickly, swallowing air, or sudden excitement", "Sleeping for eight hours", "Sitting very still"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-23",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What amazing ability do some crows show in the wild?", options: ["Using tools, such as bending twigs into hooks to reach insects", "Flying to the Moon", "Speaking human languages"], answer: 0 },
           { q: "What have studies shown about crows' memories?", options: ["They can remember individual human faces for years", "They forget everything in a day", "They cannot see faces at all"], answer: 0 },
           { q: "What did crows show in problem-solving experiments?", options: ["A kind of planning and reasoning, completing puzzles with several steps", "That they cannot solve any problems", "That they only act by luck"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-17",
-    passages: [
-      {
-        id: "d1217-1",
-        title: "What Is Investing?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Most people know that it is wise to save money, to keep it safe for the future. But money that simply sits in a box does not grow; in fact, over many years, rising prices can slowly make it worth less. This is where another powerful idea comes in: investing. Investing is a way of making your money work for you, so that it can grow over time.\n\nWhen you invest, you use your money to buy something that you hope will become more valuable, or that will earn you more money, in the future. For example, a person might invest by buying a small share of a company. If the company does well and grows, the value of their share grows too, and they can later sell it for more than they paid.\n\nPeople invest in many different things, such as parts of companies, property, or even their own education and skills, which can help them earn more.\n\nHowever, investing is different from saving in one important way: it involves risk. While savings in a bank are usually very safe, an investment can go down in value as well as up. The company you invested in might do badly. This is the trade-off: investing offers the chance of greater growth, but with more risk.\n\nBecause of this, wise investors are careful. They learn before they invest, and they often spread their money across several different things, so that one failure does not cost them everything.\n\nSo investing is putting your money to work, accepting some risk in the hope of greater reward over time.",
-        summaryJa: "投資とは何かについて。ほとんどの人は、お金を貯めるのが賢いと知っている。将来のために安全に保つためだ。だが単に箱に入っているお金は増えない。実際、長い年月をかけ、物価の上昇がゆっくりその価値を下げうる。ここで別の強力な考えが登場する。投資だ。投資は、お金に自分のために働いてもらい、時とともに増やせるようにする方法だ。投資するとき、将来より価値が高くなる、あるいはより多くのお金を稼いでくれると期待するものを、お金を使って買う。例えば、会社の小さな持ち分を買って投資するかもしれない。会社がうまくいって成長すれば、持ち分の価値も増え、後で払ったより高く売れる。人々は、会社の一部、不動産、さらには自分の教育や技能など、多くの異なるものに投資する。技能は、より多く稼ぐ助けになりうる。だが投資は一つの重要な点で貯蓄と違う。危険を伴う。銀行の貯蓄はたいていとても安全だが、投資は価値が上がるだけでなく下がりもしうる。投資した会社がうまくいかないかもしれない。これが引き換えだ。投資はより大きな成長の機会を与えるが、より多くの危険を伴う。このため、賢い投資家は慎重だ。投資の前に学び、しばしばお金をいくつかの異なるものに分け、一つの失敗ですべてを失わないようにする。投資は、お金を働かせ、時とともにより大きな報酬を望んでいくらかの危険を受け入れることだ。",
-        quiz: [
-          { q: "What is investing?", options: ["Using your money to buy something you hope will grow in value over time", "Hiding money in a box forever", "Giving all your money away"], answer: 0 },
-          { q: "How is investing different from saving?", options: ["Investing involves risk; its value can go down as well as up", "Investing is always completely safe", "Saving can never keep money safe"], answer: 0 },
-          { q: "Why do wise investors often spread their money across several things?", options: ["So that one failure does not cost them everything", "To make investing more dangerous", "Because it is required by law"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1217-2",
-        title: "How Does GPS Know Where You Are?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "When you open a map on your phone, a little blue dot appears, showing almost exactly where you are standing on the Earth. Your phone can guide you through a strange city, turn by turn, without ever getting lost. This seemingly magical ability comes from a system called GPS. But how can a small phone know its position so precisely, anywhere in the world?\n\nThe answer lies far above your head. High up in space, a group of special satellites is constantly circling the Earth. Each of these satellites does one simple thing: it continuously sends out a radio signal, like a tiny voice announcing the exact time and its own position in space.\n\nYour phone listens for these signals. Because the satellites are so far away, the signals take a tiny amount of time to travel down to your phone. By measuring exactly how long each signal took to arrive, your phone can work out how far away each satellite is.\n\nHere is the clever part. Knowing the distance to just one satellite is not enough, but if your phone can hear signals from several satellites at once, it can combine all this information. By working out its distance from four or more satellites, your phone can calculate its one exact position on the Earth where all those distances agree.\n\nAll of this happens in an instant, again and again, which is how the blue dot can follow you as you move.\n\nSo GPS works by timing signals from satellites in space, letting your phone pinpoint exactly where you are.",
-        summaryJa: "GPSはどうやって現在地を知るのかについて。電話で地図を開くと、小さな青い点が現れ、地球上で自分が立っているほぼ正確な場所を示す。電話は、決して迷わず、見知らぬ街を曲がり角ごとに案内できる。この一見魔法のような能力は、GPSという仕組みから来る。だが小さな電話は、世界のどこでも、どうやってそれほど正確に位置を知れるのか。答えは頭上はるかにある。宇宙の高い所で、特別な衛星の一群が絶えず地球を回っている。この各衛星は一つの単純なことをする。絶えず電波の信号を送り出す。正確な時刻と宇宙での自らの位置を告げる小さな声のように。あなたの電話はこの信号を聴く。衛星はとても遠いので、信号が電話まで降りてくるのにわずかな時間がかかる。各信号が届くのにちょうどどれだけかかったか測ることで、電話は各衛星がどれだけ遠いか割り出せる。ここが巧妙だ。一つの衛星までの距離を知るだけでは足りないが、電話が一度に複数の衛星からの信号を聴ければ、このすべての情報を合わせられる。四つ以上の衛星からの距離を割り出すことで、電話は、そのすべての距離が一致する地球上の一つの正確な位置を計算できる。これらすべてが一瞬で、何度も起こり、だから青い点は動くあなたを追える。GPSは宇宙の衛星からの信号の時間を測って働き、電話に現在地を正確に突き止めさせる。",
-        quiz: [
-          { q: "What does each GPS satellite continuously do?", options: ["Send out a radio signal with the exact time and its position", "Take photographs of people", "Make phone calls"], answer: 0 },
-          { q: "How does your phone work out how far away a satellite is?", options: ["By measuring how long the signal took to arrive", "By guessing randomly", "By weighing the satellite"], answer: 0 },
-          { q: "Why does your phone need signals from several satellites?", options: ["To combine the distances and calculate its one exact position", "One satellite is too heavy", "To make the map colourful"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1217-3",
-        title: "Why Does Every Country Have a Flag?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "At sporting events, outside government buildings, and at great international meetings, you will always see them: flags. Every country in the world has its own flag, a piece of coloured cloth with a unique design. These simple objects are taken very seriously by nations. But why does every country feel the need to have one, and why do flags matter so much?\n\nA flag is, above all, a symbol. In a single, simple design, it is meant to stand for an entire nation: its people, its history, and the values it holds dear. The colours and shapes on a flag are rarely chosen by accident. They often represent important things, such as the land, the sea, peace, courage, or events from the country's past. In this way, a whole nation's story can be captured in one piece of cloth.\n\nFlags are also powerful because they are instantly recognisable. A flag allows a country to represent itself clearly to the rest of the world without any words, which is useful in a world of many languages. This is why, at the United Nations or the Olympic Games, each country is shown by its flag.\n\nPerhaps most importantly, a flag creates a feeling of belonging and unity. When people see their flag, it can remind them that they are part of something larger than themselves, sharing a home with millions of others.\n\nSo a flag is far more than coloured cloth. It is a nation's face to the world, and a powerful symbol of the shared identity of its people.",
-        summaryJa: "なぜどの国にも国旗があるのかについて。スポーツの催し、政府の建物の外、大きな国際会議で、必ずそれを目にする。旗だ。世界のどの国も、独自の意匠を持つ色のついた布、自国の旗を持つ。この単純な品は国々にとても真剣に扱われる。だがなぜどの国も一つ持つ必要を感じ、なぜ旗はそれほど大切なのか。旗は何より象徴だ。一つの単純な意匠で、国全体、つまりその人々・歴史・大切にする価値を表すことを意図する。旗の色や形は偶然に選ばれることはめったにない。しばしば重要なもの、例えば大地・海・平和・勇気・国の過去の出来事などを表す。こうして国全体の物語が一枚の布に捉えられる。旗は即座に見分けられるので強力でもある。旗は、言葉なしに、国が世界の他に自らをはっきり表せるようにし、多くの言語のある世界で役立つ。だから国際連合やオリンピックで、各国は旗で示される。おそらく最も重要なのは、旗が帰属と結束の感覚を作ることだ。人々は自分の旗を見ると、自分より大きな何かの一部であり、何百万もの他の人と故郷を分かち合っていると思い出せる。旗は色のついた布をはるかに超える。世界への国の顔であり、その人々の共有する独自性の強力な象徴だ。",
-        quiz: [
-          { q: "What is a flag, above all?", options: ["A symbol that stands for an entire nation, its people, history, and values", "A piece of clothing to wear", "A kind of map"], answer: 0 },
-          { q: "Why are the colours and shapes on a flag important?", options: ["They often represent things like the land, sea, peace, or the country's past", "They are always chosen by accident", "They mean nothing at all"], answer: 0 },
-          { q: "Why are flags useful at the United Nations or the Olympics?", options: ["Each country can represent itself clearly without words, in a world of many languages", "They keep the buildings warm", "They replace all the athletes"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1217-4",
-        title: "Bonsai: The Art of Miniature Trees",
-        level: "★★☆",
-        genre: "日本",
-        text: "Imagine a tree, perhaps a pine or a maple, perfectly formed with a thick trunk, spreading branches, and a graceful shape, yet small enough to sit on a table in a shallow pot. This is a bonsai, a living tree kept in miniature. It is one of Japan's most admired and patient art forms.\n\nThe word bonsai means, roughly, \"planted in a pot.\" The goal of bonsai is not to create a sickly, stunted plant, but a healthy, tiny tree that looks like a beautiful, full-grown tree in nature, only in miniature. A good bonsai can make you feel as if you are looking at a majestic old tree on a distant mountain, shrunk down to the size of your hands.\n\nCreating a bonsai takes great skill and, above all, patience. The artist carefully controls the tree's growth over many years. They trim the branches and leaves, and they may gently bend the trunk into a pleasing shape, all to guide the little tree as it grows. A single bonsai can be cared for over many decades.\n\nIn fact, some famous bonsai trees are hundreds of years old. They are passed down carefully from one generation to the next, like treasured family heirlooms, each keeper adding to a story far longer than their own life.\n\nSo a bonsai is a beautiful meeting of nature and human care. It teaches patience and a deep respect for living things, capturing the grandeur of a mighty tree in a small, peaceful form.",
-        summaryJa: "盆栽、小さな木の芸術について。木、おそらく松か楓を思い浮かべよう。太い幹、広がる枝、優美な形で完璧に整いながら、浅い鉢で卓に乗るほど小さい。これが盆栽、小さく保たれた生きた木だ。日本の最も称賛される忍耐強い芸術の形の一つだ。盆栽という語は、おおよそ「鉢に植えられた」を意味する。盆栽の目的は、病弱で発育の悪い植物を作ることでなく、自然の美しく成長しきった木のように見える、ただ小さいだけの、健康で小さな木を作ることだ。良い盆栽は、遠い山の雄大な老木を、手のひらの大きさに縮めて見ているように感じさせられる。盆栽を作るには大きな技と、何より忍耐が要る。芸術家は何年もかけて木の成長を注意深く制御する。枝や葉を刈り込み、幹をやさしく好ましい形に曲げるかもしれない。すべて、小さな木が育つのを導くためだ。一つの盆栽は何十年もかけて世話されうる。実際、有名な盆栽の木には数百年のものもある。大切な家宝のように、一世代から次へ注意深く受け継がれ、各世話人が自分の人生よりはるかに長い物語に加えていく。盆栽は自然と人間の心遣いの美しい出会いだ。忍耐と生き物への深い敬意を教え、力強い木の雄大さを小さく穏やかな形に捉える。",
-        quiz: [
-          { q: "What is a bonsai?", options: ["A healthy, living tree kept in miniature in a shallow pot", "A painting of a tree", "A sickly, dying plant"], answer: 0 },
-          { q: "What does creating a bonsai require, above all?", options: ["Great skill and patience over many years", "A single afternoon", "A very large garden"], answer: 0 },
-          { q: "What is said about some famous bonsai trees?", options: ["They are hundreds of years old and passed down through generations", "They are thrown away after a week", "They are made of plastic"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1217-5",
-        title: "How Do Spiders Make Their Webs?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "On a cool morning, you might spot a spider's web covered in dew, glittering like a tiny net of jewels. These delicate, beautiful structures are not just lovely to look at; they are clever traps, built by spiders to catch their food. But how does a small spider create such a complex and perfect web?\n\nThe secret is a remarkable material called silk, which the spider makes inside its own body. At the back of its body are special organs that produce liquid silk. As the spider pulls this liquid out through tiny openings, it hardens into a fine, solid thread. Spider silk is astonishing: for its weight, it is incredibly strong, stronger even than steel of the same thickness, and yet it can also stretch.\n\nTo build a typical round web, the spider works in careful stages. First, it makes a strong outer frame and lays down lines that reach into the centre like the spokes of a wheel. These first threads are dry and strong, acting as the web's skeleton.\n\nThen comes the clever final step. The spider adds a spiral of a different kind of silk, this one covered in tiny drops of glue. This sticky spiral is the actual trap. When an insect flies into the web, it gets caught on the sticky threads. The spider, which can walk carefully on its own dry threads, then rushes out to catch its meal.\n\nSo a spider makes its web from its own amazing silk, building a strong, sticky trap with great skill, one of nature's finest tiny engineers.",
-        summaryJa: "クモはどうやって巣を作るのかについて。涼しい朝、露に覆われ、小さな宝石の網のようにきらめくクモの巣を見つけるかもしれない。この繊細で美しい構造は、見て美しいだけでなく、クモが食べ物を捕るために作る巧妙なわなだ。だが小さなクモは、どうやってそんな複雑で完璧な巣を作るのか。秘密は、クモが自分の体の中で作る、絹という驚くべき材料だ。体の後ろに、液体の絹を作る特別な器官がある。クモがこの液体を小さな開口から引き出すと、細く固い糸に硬化する。クモの絹は驚異的だ。その重さに対し、信じがたく強く、同じ太さの鋼よりさえ強く、しかも伸びもする。典型的な丸い巣を作るため、クモは慎重な段階で働く。まず、強い外枠を作り、車輪の輻のように中心へ届く線を張る。この最初の糸は乾いて強く、巣の骨組みとして働く。それから巧妙な最後の段階が来る。クモは別の種類の絹の螺旋を加え、これは小さな糊の滴で覆われている。この粘つく螺旋が実際のわなだ。昆虫が巣に飛び込むと、粘つく糸に捕らえられる。自分の乾いた糸の上を注意深く歩けるクモは、それから急いで出て食事を捕らえる。クモは自分の驚くべき絹から巣を作り、大きな技で強く粘つくわなを築く。自然の最も優れた小さな技師の一つだ。",
-        quiz: [
-          { q: "What material does a spider use to make its web?", options: ["Silk, which it makes inside its own body", "Thin plastic from the ground", "Threads of metal"], answer: 0 },
-          { q: "What is surprising about spider silk?", options: ["For its weight it is incredibly strong, yet it can also stretch", "It is extremely heavy and weak", "It melts in the morning dew"], answer: 0 },
-          { q: "Which part of the web actually traps insects?", options: ["The spiral of silk covered in tiny drops of glue", "The dry outer frame only", "The dew on the web"], answer: 0 }
         ]
       }
     ]
