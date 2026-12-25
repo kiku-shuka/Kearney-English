@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-25",
+    passages: [
+      {
+        id: "d1225-1",
+        title: "What Is a Patent?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Imagine that you spend years, and a great deal of money, inventing a clever new machine. Then, the moment you start selling it, a large company simply copies your idea and sells its own version, without having done any of the hard work of inventing. This would feel deeply unfair, and it might stop people from inventing at all. To prevent this problem, we have an important idea called a patent.\n\nA patent is a special legal right, given by a government to an inventor, that protects a new invention. For a certain number of years, a patent gives the inventor the exclusive right to make and sell their invention. This means that during that time, no one else is allowed to copy it without the inventor's permission.\n\nWhy do governments offer patents? The main reason is to encourage invention. Inventing new things is difficult and often expensive. If inventors knew their ideas could be stolen instantly, many would not bother. A patent rewards the inventor by giving them a chance to earn money from their own hard work, which encourages people to keep inventing useful new things.\n\nA patent does not last forever, though. After the set period ends, the protection stops, and others are then free to use the idea. In this way, the invention eventually becomes available for everyone to build upon.\n\nSo a patent is a temporary reward for inventing something new. By protecting inventors for a time, it encourages the creativity and new ideas that help the whole world move forward.",
+        summaryJa: "特許とは何かについて。何年も、そして多額のお金をかけて、巧妙な新しい機械を発明すると想像しよう。そして売り始めた途端、大きな会社があなたの考えをただ真似て、発明の大変な仕事を何もせずに自社版を売る。これは深く不公平に感じられ、人々が発明すること自体をやめさせるかもしれない。この問題を防ぐため、特許という重要な考えがある。特許は、政府が発明者に与える特別な法的権利で、新しい発明を守る。一定の年数の間、特許は発明者に、発明を作り売る独占的な権利を与える。つまりその間、発明者の許しなく他の誰もそれを真似ることが許されない。なぜ政府は特許を与えるのか。主な理由は発明を促すためだ。新しいものを発明するのは難しく、しばしば費用がかかる。考えが即座に盗まれうると発明者が知っていれば、多くはわざわざしないだろう。特許は、自分の大変な働きからお金を稼ぐ機会を与えて発明者に報い、人々が役立つ新しいものを発明し続けるよう促す。だが特許は永遠には続かない。定められた期間が終わると、保護は止まり、他の人はそれから自由にその考えを使える。こうして発明はやがて、皆がそれを土台に築けるよう利用可能になる。特許は、新しい何かを発明したことへの一時的な報酬だ。発明者をしばらく守ることで、世界全体を前進させる創造性と新しい考えを促す。",
+        quiz: [
+          { q: "What is a patent?", options: ["A legal right that protects a new invention for a time", "A tax on inventors", "A tool for building machines"], answer: 0 },
+          { q: "Why do governments offer patents?", options: ["To encourage invention by rewarding the inventor", "To stop all new ideas", "To make inventing illegal"], answer: 0 },
+          { q: "What happens after a patent's set period ends?", options: ["The protection stops and others are free to use the idea", "The inventor owns it forever", "The invention is destroyed"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1225-2",
+        title: "How Does an Electric Fan Cool You Down?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "On a hot day, switching on an electric fan brings quick and welcome relief. A cool breeze washes over you, and you feel much more comfortable. We all know that fans cool us down, but here is a surprising fact: a fan does not actually make the air in a room any colder. So how does blowing ordinary, warm air on your skin manage to cool you?\n\nThe answer has to do with your body and with sweat. Even when you are not aware of it, your skin is usually a little damp with sweat, especially when it is hot. Your body produces this sweat on purpose, because when the water in sweat evaporates, turning from a liquid into a gas, it carries heat away from your skin. This natural process is one of the main ways your body keeps itself cool.\n\nHere is where the fan helps. When the air around you is still, a thin layer of warm, damp air tends to sit against your skin, which slows down evaporation. A fan blows this stale layer away and keeps fresh, moving air passing over your skin. This moving air makes your sweat evaporate much faster, and faster evaporation means your body loses heat more quickly. The result is that you feel cooler.\n\nThis is also why a fan feels useless in a very hot, sealed room if you are not sweating much, and why it does not cool an empty room.\n\nSo a fan does not chill the air; it cools you by speeding up the natural evaporation of your own sweat.",
+        summaryJa: "扇風機はどうやって涼しくするのかについて。暑い日、扇風機をつけると、素早くありがたい安らぎが来る。涼しいそよ風が体を洗い、ずっと快適に感じる。扇風機が涼しくするのは皆知っているが、意外な事実がある。扇風機は実は部屋の空気を少しも冷たくしない。では普通の暖かい空気を肌に吹きつけることが、どうして涼しくできるのか。答えは、体と汗にまつわる。気づいていなくても、肌はたいてい汗で少し湿っている、とりわけ暑いときは。体はわざとこの汗を出す。汗の水が蒸発し、液体から気体に変わるとき、肌から熱を運び去るからだ。この自然な過程は、体が自らを涼しく保つ主な方法の一つだ。ここで扇風機が助ける。周りの空気が動かないと、暖かく湿った薄い層が肌に当たってとどまりがちで、それが蒸発を遅らせる。扇風機はこの古い層を吹き払い、新鮮で動く空気を肌の上を通し続ける。この動く空気は汗をずっと速く蒸発させ、速い蒸発は体がより速く熱を失うことを意味する。結果として、より涼しく感じる。これはまた、あまり汗をかいていなければ、とても暑く閉め切った部屋で扇風機が役立たずに感じる理由であり、誰もいない部屋を冷やさない理由でもある。扇風機は空気を冷やさない。自分の汗の自然な蒸発を速めて、あなたを涼しくする。",
+        quiz: [
+          { q: "What surprising fact is true about an electric fan?", options: ["It does not actually make the air in a room any colder", "It freezes the air instantly", "It removes all the air"], answer: 0 },
+          { q: "How does sweat help cool your body?", options: ["When the water in sweat evaporates, it carries heat away from your skin", "It makes the skin hotter", "It blocks the air"], answer: 0 },
+          { q: "How does a fan help you feel cooler?", options: ["It blows away stale air so sweat evaporates faster, losing heat more quickly", "It lowers the room's temperature", "It adds water to your skin"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1225-3",
+        title: "How Do Countries Work Together to Forecast the Weather?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Every day, people around the world check the weather forecast to decide what to wear, whether to carry an umbrella, or whether it is safe to travel. These forecasts are remarkably useful, and they are the result of a huge, often invisible, example of international cooperation. For here is a simple truth: the weather does not respect borders.\n\nA storm forming over the ocean near one country may, a few days later, bring heavy rain to another country far away. Winds and weather systems travel across the whole planet, crossing from nation to nation. This means that no single country, looking only at its own skies, can accurately predict its own weather. To forecast well, a country needs information about the weather all around the globe.\n\nFor this reason, the countries of the world long ago agreed to work together. Across the planet, thousands of weather stations, along with ships, balloons, and satellites, constantly measure things like temperature, wind, and air pressure. Crucially, the nations of the world agree to share this information freely with one another, through a global cooperative system.\n\nThis shared ocean of data is then fed into powerful computers, which use it to predict how the weather will change. Because the data comes from everywhere, the forecasts can look far beyond any one country's borders.\n\nThis cooperation helps keep people safe, warning them of dangerous storms before they arrive.\n\nSo the weather forecast is a quiet daily miracle of global teamwork, in which nations share what they see in the sky, for the benefit of everyone on Earth.",
+        summaryJa: "国々はどうやって協力して天気を予報するのかについて。毎日、世界中の人が天気予報を確認して、何を着るか、傘を持つか、旅しても安全かを決める。この予報は著しく役立ち、巨大で、しばしば見えない国際協力の例の結果だ。単純な真実があるからだ。天気は国境を敬わない。一つの国の近くの海の上で生まれる嵐は、数日後、遠く離れた別の国に大雨をもたらすかもしれない。風や気象系は惑星全体を旅し、国から国へ越える。つまり、自国の空だけを見るどの一国も、自国の天気を正確には予測できない。うまく予報するには、国は地球中の天気の情報が要る。このため、世界の国々は昔、協力することに合意した。惑星中で、何千もの気象観測所が、船・気球・衛星とともに、気温・風・気圧などを絶えず測る。重要なことに、世界の国々はこの情報を、世界的な協力の仕組みを通じて、互いに自由に分かち合うことに合意する。この共有された情報の海は、それから強力な計算機に入れられ、天気がどう変わるか予測するのに使われる。情報がどこからも来るので、予報はどの一国の国境もはるかに越えて見通せる。この協力は、危険な嵐が来る前に警告し、人々を安全に保つ助けになる。天気予報は世界的な協働の静かな日々の奇跡で、国々が空に見るものを、地球上の皆の利益のために分かち合う。",
+        quiz: [
+          { q: "Why can't a single country accurately predict its own weather alone?", options: ["Weather systems travel across the planet, crossing borders", "The weather never changes", "Each country owns its own sky forever"], answer: 0 },
+          { q: "What do countries agree to do with their weather measurements?", options: ["Share the information freely with one another", "Keep it all secret", "Throw it away"], answer: 0 },
+          { q: "How does this cooperation help keep people safe?", options: ["It warns them of dangerous storms before they arrive", "It makes storms stronger", "It hides the forecast"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1225-4",
+        title: "Manga: Japanese Comics",
+        level: "★★☆",
+        genre: "日本",
+        text: "Walk into a bookshop in Japan, and you will likely find whole floors filled with them. Ride a train, and you may see adults and children alike absorbed in reading them. These are manga, the Japanese comics that have become one of the country's most famous and beloved cultural exports, now read and loved all over the world.\n\nSo what exactly is manga? At its simplest, manga means comics or graphic stories told through a series of drawn pictures, usually in black and white, combined with words. But to call manga \"just comics\" would miss how huge and important it is in Japan. There, manga is a major form of storytelling for people of every age.\n\nOne of the most striking things about manga is its incredible range. While comics in some countries are mainly about superheroes, manga covers almost every subject imaginable. There are manga about sports, romance, history, science, cooking, business, and daily life, written for small children, teenagers, and adults alike. Whatever a reader is interested in, there is probably a manga about it.\n\nManga stories often appear first in thick weekly or monthly magazines, a little at a time. The most popular stories are later collected into books, and the very biggest are turned into animated films and series, known as anime.\n\nDrawing manga is a respected and demanding art, and the best artists become famous.\n\nSo manga is far more than simple comics. It is a rich and varied art form, a huge part of Japanese culture, and a way of telling stories that has won fans across the entire world.",
+        summaryJa: "漫画、日本のコミックについて。日本の書店に入ると、漫画で満たされた丸ごとの階が見つかりそうだ。電車に乗ると、大人も子どもも同じように読みふけっているのを見るかもしれない。これが漫画、日本のコミックで、国の最も有名で愛される文化の輸出品の一つになり、今や世界中で読まれ愛される。では漫画とは正確には何か。最も単純には、漫画は、たいてい白黒の、一連の描かれた絵を言葉と組み合わせて語るコミックや絵物語を意味する。だが漫画を「単なるコミック」と呼ぶのは、それが日本でどれほど巨大で重要かを見落とす。そこで漫画は、あらゆる年齢の人のための主要な物語の形だ。漫画の最も印象的なことの一つは、その信じがたい幅だ。いくつかの国のコミックが主に超人についてなのに対し、漫画は想像できるほぼすべての主題を扱う。スポーツ・恋愛・歴史・科学・料理・商い・日常についての漫画があり、小さな子ども・十代・大人のために同じく書かれる。読者が何に興味があろうと、おそらくそれについての漫画がある。漫画の物語はしばしば、分厚い週刊や月刊の雑誌に、少しずつ最初に現れる。最も人気の物語は後に本にまとめられ、最大のものはアニメとして知られる動く映画や連作になる。漫画を描くことは敬われる厳しい芸術で、最良の作家は有名になる。漫画は単純なコミックをはるかに超える。豊かで多様な芸術の形、日本文化の巨大な一部、そして世界全体でファンを得た物語の語り方だ。",
+        quiz: [
+          { q: "What is manga?", options: ["Japanese comics or graphic stories told through drawn pictures and words", "A kind of Japanese food", "A traditional dance"], answer: 0 },
+          { q: "What is striking about the range of manga?", options: ["It covers almost every subject, for readers of every age", "It is only about superheroes", "It is only for small children"], answer: 0 },
+          { q: "What are the very biggest manga stories often turned into?", options: ["Animated films and series, known as anime", "Cooking pots", "Train tickets"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1225-5",
+        title: "How Do Our Bones Work?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Inside each of us is a hidden framework that holds our whole body together: the skeleton, made of more than two hundred bones. Bones give our bodies their shape, let us stand upright, and allow us to move. Many people imagine bones as dry, dead sticks, a little like the ones in a museum. But the truth is far more interesting: your bones are alive.\n\nLiving bone is a remarkable material. It needs to be strong enough to support your weight and protect your soft insides, yet light enough to let you move easily and not too heavy to carry. Bone achieves this clever balance by being solid and hard on the outside, but often light and sponge-like, full of tiny spaces, on the inside.\n\nBones do several vital jobs. First, they give the body a strong frame to hold its shape. Second, they protect the soft, important organs inside us: the skull guards the brain, and the ribs form a cage around the heart and lungs. Third, working together with our muscles, bones let us move; muscles pull on the bones to bend and straighten our body.\n\nBecause bone is alive, it can do something amazing: it can repair itself. If a bone breaks, the body slowly grows new bone to join the pieces back together, healing the break over several weeks.\n\nSo our bones are not dead sticks at all. They are a living, growing, self-repairing framework, strong yet light, that supports us, protects us, and lets us move through the world.",
+        summaryJa: "骨はどう働くのかについて。私たち一人一人の中に、体全体をまとめる隠れた骨組みがある。二百以上の骨からなる骨格だ。骨は体に形を与え、まっすぐ立たせ、動くことを可能にする。多くの人は骨を、博物館のもののような、乾いた死んだ棒と想像する。だが真実ははるかに面白い。あなたの骨は生きている。生きた骨は注目すべき材料だ。体重を支え、柔らかい内側を守るのに十分強く、しかし楽に動け、運ぶのに重すぎないほど軽くある必要がある。骨はこの巧妙な均衡を、外側は固く硬いが、内側はしばしば軽く、小さな空間でいっぱいの海綿のようであることで達成する。骨はいくつかの不可欠な仕事をする。第一に、体に形を保つ強い枠を与える。第二に、中の柔らかく重要な臓器を守る。頭蓋骨は脳を守り、肋骨は心臓と肺の周りに籠を作る。第三に、筋肉と共に働き、骨は動くことを可能にする。筋肉が骨を引いて体を曲げ伸ばす。骨は生きているので、驚くべきことができる。自らを修復できる。骨が折れると、体はゆっくり新しい骨を育てて破片をまたつなぎ合わせ、数週間かけて折れを治す。骨はまったく死んだ棒ではない。生きて育ち自ら修復する骨組みで、強いが軽く、私たちを支え、守り、世界を動き回らせる。",
+        quiz: [
+          { q: "What surprising truth does the passage share about bones?", options: ["Your bones are alive, not dry dead sticks", "Bones are made of plastic", "Bones never change at all"], answer: 0 },
+          { q: "How does bone manage to be both strong and light?", options: ["It is hard on the outside but often light and sponge-like inside", "It is hollow and empty", "It is made of heavy metal"], answer: 0 },
+          { q: "What amazing thing can living bone do if it breaks?", options: ["It can repair itself by growing new bone to join the pieces", "It stays broken forever", "It turns to dust"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-24",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What does short-term memory do?", options: ["Holds a small amount of information for just a short time", "Stores memories for a whole lifetime", "Controls the heartbeat"], answer: 0 },
           { q: "What helps move information into long-term memory?", options: ["Repetition — going over it again and again", "Forgetting it immediately", "Never thinking about it"], answer: 0 },
           { q: "Why is sleep important for memory?", options: ["The brain uses sleep to sort through the day and strengthen important memories", "Sleep erases all memories", "Sleep has no effect on memory"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-18",
-    passages: [
-      {
-        id: "d1218-1",
-        title: "What Is a Bank?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Almost everyone uses a bank, but few people stop to think about what a bank actually is and how it works. A bank is a business, but a very special one. Its main job is to look after people's money and to help money move safely around the economy.\n\nThe most familiar role of a bank is to keep our money safe. Instead of hiding cash at home, where it could be lost or stolen, people deposit their money in a bank. The bank keeps it secure, and the money can be taken out again whenever it is needed. Banks also make paying easy, through cards and electronic transfers, so we do not have to carry large amounts of cash.\n\nBut here is the clever part of how banks work. The bank does not simply lock all the deposited money away in a safe. Instead, it lends much of it out to other people and businesses who need it, for example, to buy a house or to start a company. These borrowers pay the money back over time, along with an extra charge called interest.\n\nThis lending is very useful for the whole economy, because it allows people and businesses to do things they could not afford all at once. The bank earns money from the interest on these loans, which is part of how it makes a profit.\n\nSo a bank is much more than a safe box for money. It keeps our money secure, makes payments easy, and, by carefully lending money to others, it helps the whole economy to grow.",
-        summaryJa: "銀行とは何かについて。ほぼ誰もが銀行を使うが、銀行が実際何で、どう働くか、立ち止まって考える人は少ない。銀行は商いだが、とても特別なものだ。その主な仕事は、人々のお金を世話し、お金が経済の中を安全に動くのを助けることだ。銀行の最もなじみのある役割は、私たちのお金を安全に保つことだ。失くしたり盗まれたりしうる家に現金を隠す代わりに、人々はお金を銀行に預ける。銀行はそれを安全に保ち、必要なときいつでもまた引き出せる。銀行はカードや電子送金で支払いも容易にし、大金を持ち歩かずに済む。だがここが銀行の働きの巧妙な部分だ。銀行は預けられたお金をすべて金庫にただしまい込むのではない。代わりに、その多くを、それを必要とする他の人や会社に貸し出す。例えば家を買ったり会社を始めたりするために。この借り手は、利子と呼ばれる追加の料金とともに、時をかけてお金を返す。この貸し出しは経済全体にとても役立つ。人や会社が一度には払えないことをできるようにするからだ。銀行はこの融資の利子からお金を稼ぎ、それが利益を上げる仕方の一部だ。銀行はお金の金庫をはるかに超える。私たちのお金を安全に保ち、支払いを容易にし、他者に注意深くお金を貸すことで、経済全体の成長を助ける。",
-        quiz: [
-          { q: "What is the most familiar role of a bank?", options: ["To keep people's money safe", "To sell food", "To build roads"], answer: 0 },
-          { q: "What does a bank do with much of the money people deposit?", options: ["It lends much of it to other people and businesses who need it", "It locks all of it away forever", "It burns it"], answer: 0 },
-          { q: "What is 'interest' in the passage?", options: ["An extra charge borrowers pay back along with the money they borrowed", "A kind of free gift", "The name of a bank"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1218-2",
-        title: "How Does a Mirror Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Every morning, millions of people look into a mirror to check their appearance. A mirror shows us a clear, detailed picture of ourselves and the world around us. It seems completely ordinary, yet a mirror is doing something quite clever with light. So how does a simple piece of glass show us such a perfect reflection?\n\nTo understand a mirror, we first need to know that we see things because of light. Light from the sun or a lamp bounces off the objects around us and travels into our eyes, and that is how we see them. Most everyday surfaces are slightly rough, so they scatter this light in all directions. That is why you cannot see your reflection in a normal wall or a piece of wood.\n\nA mirror is different because it is extremely smooth and shiny. A typical mirror is made of a sheet of very flat glass with a thin layer of shiny metal coated onto the back. When light hits this smooth surface, it does not scatter. Instead, it bounces back in a neat, organised way, keeping the same pattern it had when it arrived.\n\nBecause the light bounces back without being jumbled up, the pattern of light that entered your eyes forms a clear image. So when you look in a mirror, the light that left your face travels to the mirror and bounces straight back to your eyes, showing you a picture of yourself.\n\nSo a mirror works simply by being smooth enough to reflect light in an orderly way, turning bouncing light into a perfect image.",
-        summaryJa: "鏡はどう働くのかについて。毎朝、何百万もの人が身なりを確かめるため鏡をのぞく。鏡は、自分と周りの世界の、はっきりした詳細な絵を見せる。まったく普通に思えるが、鏡は光でかなり巧妙なことをしている。では単純なガラスの一片は、どうやってそんな完璧な反射を見せるのか。鏡を理解するには、まず、私たちが物を見るのは光のおかげだと知る必要がある。太陽やランプの光が周りの物に跳ね返り、目に入ってくる。そうして私たちはそれを見る。ほとんどの日常の表面はわずかに粗いので、この光をあらゆる方向に散らす。だから普通の壁や木の片には自分の姿が映らない。鏡は違う。非常に滑らかで光っているからだ。典型的な鏡は、とても平らなガラスの板の裏に、薄い光る金属の層が塗られてできている。光がこの滑らかな表面に当たると、散らない。代わりに、きちんと整った仕方で跳ね返り、届いたときと同じ型を保つ。光が乱されずに跳ね返るので、目に入った光の型がはっきりした像を結ぶ。だから鏡を見ると、顔を離れた光が鏡へ進み、まっすぐ目に跳ね返り、自分の絵を見せる。鏡は、光を整然と反射するほど滑らかであることで働き、跳ね返る光を完璧な像に変える。",
-        quiz: [
-          { q: "Why can't you see your reflection in a normal wall?", options: ["Its slightly rough surface scatters light in all directions", "Walls absorb all light", "Walls are too shiny"], answer: 0 },
-          { q: "What is a typical mirror made of?", options: ["Very flat glass with a thin layer of shiny metal on the back", "Solid wood", "Thick cloth"], answer: 0 },
-          { q: "What does a smooth mirror do to light that hits it?", options: ["It bounces the light back in a neat, organised way, keeping its pattern", "It jumbles the light up completely", "It makes the light disappear"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1218-3",
-        title: "Why Does the World Have Different Time Zones?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Imagine calling a friend in a faraway country, only to wake them in the middle of the night, because while it is afternoon for you, it is 3 a.m. for them. This happens because of time zones: different parts of the world keep different times. But why can the whole world not simply share one single time?\n\nThe reason lies in the turning of the Earth. Our planet is a giant ball that spins around once a day. Because of this, the sun can only shine on one half of the Earth at a time. When it is bright daytime where you live, it is dark night on the opposite side of the planet. It would make no sense for a clock to say 12 noon in a place where the sun is shining and also in a place where it is the middle of the night.\n\nSo, long ago, the world was divided into a series of time zones, like great stripes running from the North Pole to the South Pole. As you travel across them, the clock changes by about an hour in each zone. This clever system means that, almost everywhere, the clock roughly matches the sun: morning when the sun rises, noon when it is high, and night when it is dark.\n\nFor this to work, the countries of the world had to agree on the system together, deciding where the zones begin and end.\n\nSo the world has different time zones because the Earth is round and spinning, and keeping our clocks in step with the sun requires us all to share a clever, agreed plan.",
-        summaryJa: "なぜ世界には異なる時間帯があるのかについて。遠い国の友人に電話して、真夜中に起こしてしまうと想像しよう。あなたには午後でも、相手には午前3時だからだ。これは時間帯のために起こる。世界の異なる場所が異なる時刻を保つのだ。だがなぜ世界全体が単に一つの時刻を共有できないのか。理由は地球の回転にある。私たちの惑星は、一日に一度回る巨大な球だ。このため、太陽は一度に地球の半分しか照らせない。あなたの住む所が明るい昼のとき、惑星の反対側は暗い夜だ。太陽が照る場所と、真夜中の場所の両方で、時計が正午を指すのは筋が通らない。だから昔、世界は一連の時間帯に分けられた。北極から南極まで走る大きな縞のように。それらを越えて旅すると、時計は各帯で約一時間変わる。この巧妙な仕組みは、ほぼどこでも時計がおおよそ太陽と合うことを意味する。太陽が昇れば朝、高ければ正午、暗ければ夜だ。これが働くため、世界の国々は仕組みに共に合意し、帯がどこで始まり終わるか決めねばならなかった。世界に異なる時間帯があるのは、地球が丸く回っているからで、時計を太陽と歩調を合わせ続けるには、私たち皆が巧妙な、合意された計画を分かち合う必要がある。",
-        quiz: [
-          { q: "Why can't the whole world share one single time?", options: ["The spinning Earth means it is day on one side and night on the other", "Clocks are too expensive", "Everyone wants a different time"], answer: 0 },
-          { q: "What are time zones compared to in the passage?", options: ["Great stripes running from the North Pole to the South Pole", "Small circles around cities", "Lines under the sea"], answer: 0 },
-          { q: "What does the time-zone system achieve?", options: ["Almost everywhere, the clock roughly matches the sun", "It makes every place dark at once", "It stops the Earth from spinning"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1218-4",
-        title: "Ikebana: The Japanese Art of Flower Arranging",
-        level: "★★☆",
-        genre: "日本",
-        text: "In many parts of the world, arranging flowers means gathering a big, colourful bunch and placing them in a vase. In Japan, however, flower arranging has been raised to a thoughtful and disciplined art form, known as ikebana. The word can be translated as \"making flowers come alive,\" and that is exactly what this art tries to do.\n\nIkebana is very different from a simple bouquet. Rather than packing in as many flowers as possible, an ikebana arrangement often uses only a few carefully chosen stems, leaves, and branches. The aim is not to fill space, but to create a beautiful sense of balance, shape, and harmony.\n\nA key idea in ikebana is the importance of empty space. The spaces between the flowers and branches are considered just as important as the flowers themselves. This empty space gives the arrangement a feeling of calm and lets each part be truly seen. Lines, angles, and the natural shapes of the plants all play a vital role.\n\nCreating ikebana is a quiet, almost meditative activity. The arranger works slowly and with great care, paying close attention to each stem and to the arrangement as a whole. In this way, ikebana is not only about making something beautiful, but also about calming and focusing the mind.\n\nIkebana has been practised in Japan for centuries and is still loved and studied today.\n\nSo ikebana is far more than putting flowers in a vase. It is a peaceful art of balance and simplicity, finding deep beauty in just a few stems and the quiet space around them.",
-        summaryJa: "生け花、日本の花を生ける芸術について。世界の多くの地域で、花を生けるとは、大きく色とりどりの束を集めて花瓶に入れることを意味する。だが日本では、花を生けることは、生け花として知られる思慮深く鍛錬された芸術の形に高められてきた。この語は「花を生き生きとさせる」と訳せ、まさにこの芸術が試みることだ。生け花は単純な花束とはまるで違う。できるだけ多くの花を詰め込むのでなく、生け花の作品はしばしば、注意深く選ばれた数本の茎・葉・枝だけを使う。目的は空間を満たすことでなく、美しい均衡・形・調和の感覚を作ることだ。生け花の鍵となる考えは、空いた空間の重要性だ。花と枝の間の空間は、花そのものと同じくらい重要と考えられる。この空いた空間が作品に静けさの感覚を与え、各部分が真に見られるようにする。線、角度、植物の自然な形、すべてが不可欠な役割を果たす。生け花を作ることは、静かで、ほとんど瞑想的な活動だ。生ける人はゆっくり大きな心遣いで働き、各茎と作品全体に細やかに注意を払う。こうして生け花は、美しい何かを作るだけでなく、心を静め集中させることでもある。生け花は日本で何世紀も行われ、今も愛され学ばれている。生け花は花瓶に花を入れることをはるかに超える。均衡と簡素の平和な芸術で、ほんの数本の茎とその周りの静かな空間に深い美を見出す。",
-        quiz: [
-          { q: "How is ikebana different from a simple bouquet?", options: ["It often uses only a few carefully chosen stems to create balance and harmony", "It uses as many flowers as possible", "It uses no plants at all"], answer: 0 },
-          { q: "What is considered just as important as the flowers in ikebana?", options: ["The empty space between the flowers and branches", "The size of the room", "The price of the vase"], answer: 0 },
-          { q: "Besides making something beautiful, what else is ikebana about?", options: ["Calming and focusing the mind", "Working as fast as possible", "Making a loud display"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1218-5",
-        title: "How Clever Are Crows?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "When we think of clever animals, we often picture dolphins or chimpanzees. But some of the most intelligent creatures on Earth are birds, in particular the crow and its close relative, the raven. These common black birds, often ignored as they hop around our streets, have surprised scientists again and again with just how clever they can be.\n\nOne of the most amazing things about crows is their ability to use tools. In the wild, some crows bend twigs or pieces of wire into little hooks, which they use to pull insects out of narrow holes. Making and using a tool to solve a problem is a skill once thought to belong only to humans and a few apes.\n\nCrows also have excellent memories. Studies have shown that crows can remember the faces of individual humans for years, recognising a particular person who once treated them badly, or well. They can also remember places and events in great detail.\n\nOn top of this, crows are clever problem-solvers. In experiments, they have worked out how to complete puzzles with several steps to reach a reward, showing a kind of planning and reasoning that is rare in the animal world.\n\nCrows are also very social, living in groups and even seeming to share information with one another.\n\nSo the next time you see a crow watching you from a wall, remember that behind those dark eyes is one of nature's cleverest minds, a problem-solver, a tool-user, and a bird that may well remember your face.",
-        summaryJa: "カラスはどれほど賢いのかについて。賢い動物と考えるとき、私たちはよくイルカやチンパンジーを思い描く。だが地球で最も知能の高い生き物のいくつかは鳥、とりわけカラスとその近縁のワタリガラスだ。街を跳ね回るのをよく無視される、このありふれた黒い鳥は、どれほど賢くなれるかで、科学者を何度も驚かせてきた。カラスの最も驚くべきことの一つは、道具を使う能力だ。野生で、一部のカラスは小枝や針金を小さな鉤に曲げ、それで狭い穴から昆虫を引き出す。問題を解くため道具を作り使うことは、かつて人間と少数の類人猿だけのものと思われた技だ。カラスは優れた記憶力も持つ。研究は、カラスが個々の人間の顔を何年も覚え、かつて悪く、あるいはよく接した特定の人を見分けられると示した。場所や出来事も細部まで覚えられる。その上、カラスは賢い問題解決者だ。実験で、報酬に達するのに数段階ある難問を解く方法を見つけ出し、動物の世界で稀な、一種の計画と推論を示した。カラスはとても社会的でもあり、群れで暮らし、互いに情報を分かち合うようにさえ見える。次に塀からあなたを見ているカラスを見たら、あの暗い目の奥に、自然の最も賢い心の一つ、問題解決者、道具使い、そしてあなたの顔を覚えているかもしれない鳥がいると思い出そう。",
-        quiz: [
-          { q: "What amazing ability do some crows show in the wild?", options: ["Using tools, such as bending twigs into hooks to reach insects", "Flying to the Moon", "Speaking human languages"], answer: 0 },
-          { q: "What have studies shown about crows' memories?", options: ["They can remember individual human faces for years", "They forget everything in a day", "They cannot see faces at all"], answer: 0 },
-          { q: "What did crows show in problem-solving experiments?", options: ["A kind of planning and reasoning, completing puzzles with several steps", "That they cannot solve any problems", "That they only act by luck"], answer: 0 }
         ]
       }
     ]
