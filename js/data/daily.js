@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-26",
+    passages: [
+      {
+        id: "d1226-1",
+        title: "What Is Networking?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "When people talk about success at work, they often mention hard work, skill, and good ideas. But there is another, quieter factor that can be just as important: networking. In the world of business, networking means building and keeping up friendly relationships with other people in your field, such as colleagues, people in similar jobs, former classmates, and others you meet along the way.\n\nWhy does this matter so much? The simple answer is that opportunities often come through people. A huge number of jobs, for example, are found not by answering advertisements, but through someone a person already knows. If people in your network know you, trust you, and remember you, they may think of you when an opportunity appears, or introduce you to someone useful.\n\nNetworking is about far more than just finding a job, though. The people in your network can offer advice when you face a problem, share useful knowledge and news from your industry, and support you throughout your career. In return, you do the same for them. Good networking is not selfish; it works best when it is a two-way exchange, where people genuinely help one another.\n\nHow does a person build a network? Simply by meeting people and staying in touch: attending events, being helpful and friendly, keeping in contact, and showing real interest in others.\n\nSo networking is the valuable web of professional relationships a person builds over time. By connecting with others and helping one another, people open doors that hard work alone might never reach.",
+        summaryJa: "ネットワーキング（人脈作り）とは何かについて。仕事での成功について話すとき、人はよく努力・技能・良い考えを挙げる。だがもう一つの、より静かな、同じくらい重要でありうる要素がある。ネットワーキングだ。商いの世界で、ネットワーキングとは、同僚・似た仕事の人・昔の同級生・途中で出会う他の人など、自分の分野の他の人と、友好的な関係を築き保つことを意味する。なぜこれがそれほど大切なのか。単純な答えは、好機はしばしば人を通じて来るということだ。例えば膨大な数の仕事が、広告に応じてでなく、人がすでに知る誰かを通じて見つかる。あなたの人脈の人があなたを知り、信頼し、覚えていれば、好機が現れたときあなたを思い出したり、役立つ誰かに紹介したりするかもしれない。だがネットワーキングは単に仕事を見つけること以上のものだ。人脈の人は、問題に直面したとき助言を与え、業界の役立つ知識や知らせを分かち合い、経歴を通じて支えてくれる。見返りに、あなたも同じことを彼らにする。良いネットワーキングは利己的でない。人々が心から互いを助ける双方向の交換のとき、最もうまく働く。どうやって人脈を築くのか。単に人と出会い連絡を保つことで。行事に出て、役立ち友好的で、連絡を保ち、他者に真の関心を示す。ネットワーキングは、人が時をかけて築く職業的関係の価値ある網だ。他者とつながり互いを助けることで、努力だけでは決して届かないかもしれない扉を開く。",
+        quiz: [
+          { q: "What does networking mean in business?", options: ["Building and keeping up friendly relationships with others in your field", "Working completely alone", "Only using the internet"], answer: 0 },
+          { q: "Why does networking matter so much?", options: ["Opportunities, such as jobs, often come through people you know", "People never help each other", "It replaces all hard work"], answer: 0 },
+          { q: "When does good networking work best?", options: ["When it is a two-way exchange where people genuinely help one another", "When it is completely selfish", "When you ignore everyone"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1226-2",
+        title: "How Does a Gas Stove Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "In many kitchens around the world, meals are cooked over the steady blue flames of a gas stove. With a turn of a knob and a click, a ring of fire appears, ready to heat a pan in seconds. It seems simple, but a gas stove is a clever and carefully controlled way of using one of our oldest tools: fire.\n\nThe stove works by burning a special gas, which is piped into the home. When you turn the knob, you open a valve that lets this flammable gas flow out through a ring full of small holes, called the burner. On its own, this gas would just escape into the air and do nothing useful, so it needs to be lit.\n\nThat is the job of the clicking sound you hear. Modern gas stoves have a small igniter that makes a tiny electric spark. This spark sets the escaping gas alight, and it bursts into flame. Once lit, the flame keeps burning steadily as long as the gas keeps flowing.\n\nInterestingly, the burner is designed to mix the gas with air before it burns. This careful mixing is what makes the flame burn cleanly and turn that familiar hot blue colour, rather than a smoky yellow.\n\nOne big advantage of a gas stove is control. By turning the knob, you let out more or less gas, making the flame instantly bigger or smaller, which lets a cook adjust the heat very precisely.\n\nSo a gas stove works by safely releasing a gas, mixing it with air, and lighting it with a spark, giving us controllable fire for cooking.",
+        summaryJa: "ガスコンロはどう働くのかについて。世界中の多くの台所で、食事はガスコンロの安定した青い炎の上で調理される。つまみを回しカチッという音とともに、火の輪が現れ、数秒で鍋を熱する用意が整う。単純に見えるが、ガスコンロは、私たちの最も古い道具の一つ、火を使う巧妙で入念に制御された方法だ。コンロは、家に配管で送られる特別なガスを燃やして働く。つまみを回すと、弁を開き、この燃えやすいガスが、バーナーと呼ばれる小さな穴でいっぱいの輪を通って流れ出る。それだけでは、このガスはただ空気中へ逃げ、何も役立つことをしないので、火を点ける必要がある。それが、聞こえるカチッという音の仕事だ。現代のガスコンロには、小さな電気の火花を作る小さな点火装置がある。この火花が逃げるガスに火を点け、炎になって燃え上がる。いったん点くと、ガスが流れ続ける限り、炎は安定して燃え続ける。興味深いことに、バーナーは、燃える前にガスを空気と混ぜるよう設計されている。この入念な混合が、炎を煙っぽい黄色でなく、きれいに燃やし、あのなじみの熱い青色にする。ガスコンロの大きな利点の一つは制御だ。つまみを回すことで、より多くか少なくガスを出し、炎を即座に大きくも小さくもし、料理人が熱をとても正確に調整できる。ガスコンロは、ガスを安全に放ち、空気と混ぜ、火花で点けて働き、調理のための制御できる火を与える。",
+        quiz: [
+          { q: "What does turning the knob on a gas stove do?", options: ["It opens a valve that lets flammable gas flow out through the burner", "It pours water on the pan", "It turns on a light only"], answer: 0 },
+          { q: "What is the job of the clicking sound you hear?", options: ["A small igniter makes a spark that lights the escaping gas", "It warns of danger", "It plays music"], answer: 0 },
+          { q: "Why does the burner mix the gas with air?", options: ["So the flame burns cleanly and turns a hot blue colour", "To put out the flame", "To make the gas heavier"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1226-3",
+        title: "How Do Goods Travel Around the World?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Look at the objects around you, and many of them will have come from far away, perhaps made on the other side of the planet. Every day, an astonishing amount of goods, from clothes and toys to cars and food, travels across the world to reach us. But how does all this stuff actually move between distant countries, cheaply enough that we can afford it?\n\nThe surprising answer is that most of the world's goods travel by sea, on enormous ships. While aeroplanes are fast, they are expensive and small. Ships are slow, but they can carry a vast amount of goods at a very low cost per item, which makes them perfect for moving the bulk of world trade.\n\nThe real secret, though, is a simple invention: the shipping container. This is a huge, strong metal box, built to a standard size agreed all over the world. Goods are packed into these containers, which are then stacked by the thousand onto giant ships.\n\nBecause every container is the same standard size, it can be handled anywhere in the world in the same way. Special cranes lift the boxes on and off ships quickly, and the same box fits neatly onto a truck or a train for the journey over land. This smooth, standardised system saves enormous amounts of time and money.\n\nThis network of ships, containers, ports, trucks, and trains connects the whole world's economy.\n\nSo goods travel the world mainly in standard metal boxes on great ships, a quiet, clever system that puts products from everywhere into our hands.",
+        summaryJa: "品物はどうやって世界中を移動するのかについて。周りの品を見れば、多くは遠くから、おそらく惑星の反対側で作られて来たものだ。毎日、驚くべき量の品が、衣服や玩具から車や食べ物まで、世界中を旅して私たちに届く。だがこのすべてのものは実際、どうやって遠い国々の間を、買える安さで移動するのか。意外な答えは、世界の品の大半が海を、巨大な船で旅するということだ。飛行機は速いが、高く小さい。船は遅いが、一品あたり非常に低い費用で膨大な量の品を運べ、世界の貿易の大半を動かすのに完璧だ。だが本当の秘密は単純な発明だ。輸送コンテナだ。これは巨大で強い金属の箱で、世界中で合意された標準の大きさに作られる。品はこのコンテナに詰められ、それから巨大な船に何千と積み重ねられる。どのコンテナも同じ標準の大きさなので、世界のどこでも同じ仕方で扱える。特別なクレーンが箱を素早く船に積み下ろしし、同じ箱が陸の旅のためトラックや列車にきちんと収まる。この滑らかで標準化された仕組みは、膨大な時間とお金を節約する。この船・コンテナ・港・トラック・列車の網が、世界全体の経済をつなぐ。品が世界を旅するのは主に、大きな船の上の標準の金属の箱でだ。どこからの商品も私たちの手に届ける、静かで巧妙な仕組みだ。",
+        quiz: [
+          { q: "How do most of the world's goods travel between distant countries?", options: ["By sea, on enormous ships", "By aeroplane only", "On people's backs"], answer: 0 },
+          { q: "What is the key invention that makes this system work?", options: ["The shipping container, a standard-sized metal box", "A special kind of fuel", "A new type of road"], answer: 0 },
+          { q: "Why is it helpful that every container is the same standard size?", options: ["It can be handled the same way anywhere and fits trucks and trains", "It makes the goods heavier", "It can only be used in one country"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1226-4",
+        title: "Sumo: Japan's Traditional Sport",
+        level: "★★☆",
+        genre: "日本",
+        text: "Two enormous, powerful men, wearing only a thick belt, face each other inside a small circular ring. They crouch, stare, and then charge, crashing together with surprising speed. In just a few seconds, one of them is pushed out of the ring, and the match is over. This is sumo, the traditional national sport of Japan, which is far more than a simple wrestling match.\n\nThe rules of sumo are beautifully simple. Two wrestlers, called rikishi, meet in a round ring. The goal is to force your opponent either to step out of the ring, or to touch the ground with any part of his body other than the soles of his feet. The first to do so loses. Because of this, most matches are very short, often lasting only seconds, but they are full of power and skill.\n\nSumo is deeply connected to Japanese history and tradition, and it is full of ceremony. Before a match, the wrestlers perform rituals, such as throwing salt into the ring, which is believed to purify it. These customs are taken very seriously and are an important part of the sport.\n\nSumo wrestlers live a strict and disciplined life, training hard and following old traditions, even in how they eat and dress. The most successful wrestlers rise through ranks to become great champions, admired across the country.\n\nSo sumo is much more than two large men pushing each other. It is a living piece of Japanese history, blending raw power, great skill, and ancient, respectful ceremony.",
+        summaryJa: "相撲、日本の伝統的なスポーツについて。二人の巨大で力強い男が、厚い帯だけを身につけ、小さな丸い土俵の中で向き合う。かがみ、見つめ、それから突進し、驚く速さでぶつかり合う。ほんの数秒で、一人が土俵の外へ押し出され、取組が終わる。これが相撲、日本の伝統的な国技で、単純なレスリングの試合をはるかに超える。相撲の規則は美しく単純だ。力士と呼ばれる二人の取り手が丸い土俵で向き合う。目的は、相手を土俵の外へ出させるか、足の裏以外の体のどこかで地面に触れさせることだ。先にそうした方が負ける。このため、ほとんどの取組はとても短く、しばしば数秒しか続かないが、力と技に満ちている。相撲は日本の歴史と伝統に深く結びつき、儀式に満ちている。取組の前、力士は儀式を行う。土俵に塩をまくなど、それは土俵を清めると信じられる。この習慣はとても真剣に扱われ、スポーツの重要な部分だ。力士は厳格で規律正しい暮らしを送り、懸命に稽古し、食べ方や装いでさえ古い伝統に従う。最も成功した力士は番付を上がり、国中で称賛される偉大な横綱になる。相撲は二人の大きな男が押し合う以上のものだ。生の力・大きな技・古く敬意に満ちた儀式を融合した、日本の歴史の生きた一片だ。",
+        quiz: [
+          { q: "How does a wrestler win a sumo match?", options: ["By forcing the opponent out of the ring or to touch the ground (other than the soles of the feet)", "By scoring ten points", "By running the fastest"], answer: 0 },
+          { q: "What ritual do wrestlers perform before a match?", options: ["Throwing salt into the ring, believed to purify it", "Singing a long song", "Painting the ring"], answer: 0 },
+          { q: "What kind of life do sumo wrestlers live?", options: ["A strict and disciplined life, following old traditions", "A lazy life with no training", "A life with no rules at all"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1226-5",
+        title: "Why Do Onions Make Us Cry?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Cooking can be a great pleasure, but one task often brings tears to the eyes of even the happiest cook: chopping an onion. Within moments of cutting into one, your eyes begin to sting, water, and overflow with tears, as if you were terribly sad. Yet you feel perfectly fine. So why does this humble vegetable have such a strange power over us?\n\nThe answer is a clever defence that the onion uses to protect itself. An onion is a living thing that grows in the ground, and it does not want to be eaten by animals. Inside its cells, it holds certain special chemicals, kept safely apart so they do no harm. When you cut the onion, you break open these cells, and the chemicals suddenly mix together.\n\nThis mixing creates a new substance, which quickly turns into a gas and floats up into the air, straight towards your face. When this gas reaches your eyes, it mildly irritates them. Your eyes, sensing something unpleasant, react in the way they always do to protect themselves: they produce tears to wash the irritating substance away.\n\nSo the tears are not from sadness at all. They are simply your eyes cleaning themselves, exactly as they would if a speck of dust got in.\n\nThere are tricks to reduce the tears, such as chilling the onion first, which slows the gas, or cutting it under running water.\n\nSo onions make us cry because, when cut, they release a stinging gas, and our eyes kindly wash it away with tears, a surprising little chemical battle in the kitchen.",
+        summaryJa: "なぜ玉ねぎは私たちを泣かせるのかについて。料理は大きな喜びでありうるが、一つの作業は、最も幸せな料理人の目にさえしばしば涙をもたらす。玉ねぎを刻むことだ。切り込んで数瞬のうちに、目がちくちくし、潤み、まるでひどく悲しいかのように涙があふれる。だが気分はまったく大丈夫だ。ではなぜこの質素な野菜は、私たちにそんな奇妙な力を持つのか。答えは、玉ねぎが自らを守るのに使う巧妙な防御だ。玉ねぎは地中で育つ生き物で、動物に食べられたくない。その細胞の中に、特定の特別な化学物質を、害をなさないよう安全に離して保つ。玉ねぎを切ると、この細胞を破り開け、化学物質が突然混ざり合う。この混合が新しい物質を作り、素早く気体に変わって空気中へ、まっすぐあなたの顔へ向かって漂い上る。この気体が目に届くと、軽く刺激する。目は不快な何かを感じ、自らを守るためいつもする仕方で反応する。刺激する物質を洗い流すため涙を作る。だから涙はまったく悲しみからではない。単に目が自らを洗っているのだ。塵の粒が入ったときとまさに同じように。涙を減らす工夫がある。まず玉ねぎを冷やして気体を遅らせる、流れる水の下で切る、など。玉ねぎが私たちを泣かせるのは、切られると刺激する気体を放ち、目が親切に涙でそれを洗い流すからだ。台所の意外な小さな化学の戦いだ。",
+        quiz: [
+          { q: "Why does an onion release a stinging gas when cut?", options: ["Cutting breaks open its cells, mixing chemicals it uses to defend itself", "It is trying to make you happy", "It is already rotten"], answer: 0 },
+          { q: "Why do your eyes produce tears when the gas reaches them?", options: ["To wash away the irritating substance, protecting themselves", "Because you are sad", "To change their colour"], answer: 0 },
+          { q: "What is one trick to reduce the tears?", options: ["Chilling the onion first, which slows the gas", "Cutting it very fast with closed eyes", "Heating the onion until it burns"], answer: 0 }
+        ]
+      }
+    ]
+    },
+    {
     date: "2026-12-25",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is the secret that makes most bread rise?", options: ["A tiny living thing called yeast", "A kind of metal powder", "Cold water only"], answer: 0 },
           { q: "What does the yeast produce as it eats the sugars in the flour?", options: ["A gas called carbon dioxide", "Liquid oil", "Light"], answer: 0 },
           { q: "Why do bakers leave dough in a warm place before baking?", options: ["To give the yeast time to do its work and make gas", "To freeze the dough", "To remove all the air"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-19",
-    passages: [
-      {
-        id: "d1219-1",
-        title: "How Are People Paid? Salary and Wages",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "When people go to work, they expect to be paid. But did you know that there are different ways in which a person can be paid for their work? The two most common methods are called a wage and a salary. Though both mean money for work, they are organised quite differently, and understanding the difference is useful for anyone who works.\n\nA wage usually means being paid for each hour that you work. A worker paid a wage might earn, for example, a certain amount of money for every hour. If they work more hours, they earn more; if they work fewer, they earn less. Wages are common in jobs where the hours can change from week to week, such as in shops or restaurants.\n\nA salary is different. A salaried worker is paid a fixed amount for the year, usually divided into equal monthly payments. It does not matter if one week is a little busier than another; the payment stays the same. Salaries are common in office jobs and professional roles.\n\nEach way has its advantages. A salary gives a worker a steady, predictable income, which makes it easier to plan their spending. A wage can reward people directly for working extra hours.\n\nBesides their basic pay, workers may also receive other things, such as a bonus for good work, or paid holidays.\n\nSo a wage and a salary are two different ways of turning work into money. Knowing which one a job offers, and how it works, helps a worker understand exactly what they will earn.",
-        summaryJa: "人はどう給料を受け取るのか、給与と賃金について。人は働きに行くとき、給料を受け取ることを期待する。だが、働きに対して支払われる仕方に異なるものがあると知っていただろうか。最も一般的な二つの方法は、賃金と給与と呼ばれる。どちらも働きへのお金を意味するが、かなり違った仕組みで、違いを理解することは働く誰にとっても役立つ。賃金はたいてい、働いた各時間に対して支払われることを意味する。賃金で支払われる労働者は、例えば一時間ごとに一定の金額を稼ぐ。より多くの時間働けばより多く稼ぎ、少なければ少なく稼ぐ。賃金は、店や飲食店など、時間が週ごとに変わりうる仕事で一般的だ。給与は違う。給与制の労働者は年単位で固定された額を支払われ、たいてい等しい月々の支払いに分けられる。ある週が別の週より少し忙しくても関係ない。支払いは同じままだ。給与は事務仕事や専門職で一般的だ。どちらの仕方にも利点がある。給与は労働者に安定した予測できる収入を与え、支出を計画しやすくする。賃金は、余分に働くことに人に直に報いられる。基本の給料のほか、労働者は、良い働きへの賞与や有給休暇など、他のものも受け取るかもしれない。賃金と給与は、働きをお金に変える二つの異なる仕方だ。仕事がどちらを提供し、どう働くか知ることは、労働者が正確に何を稼ぐか理解する助けになる。",
-        quiz: [
-          { q: "What does being paid a 'wage' usually mean?", options: ["Being paid for each hour that you work", "Being paid the same fixed amount no matter the hours", "Being paid only once a year"], answer: 0 },
-          { q: "How is a 'salary' usually organised?", options: ["A fixed amount for the year, divided into equal monthly payments", "A different amount every single day", "Only paid when the worker asks"], answer: 0 },
-          { q: "What is one advantage of a salary?", options: ["It gives a steady, predictable income that is easier to plan around", "It changes wildly every week", "It can never be planned for"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1219-2",
-        title: "How Does an Escalator Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "In shopping centres, train stations, and airports, escalators carry streams of people smoothly up and down between floors, without anyone having to climb a single step. An escalator is simply a moving staircase. But how does a solid staircase move, and how do its steps magically appear at the bottom and flatten out at the top?\n\nThe heart of an escalator is a long loop of steps joined together, rather like a giant chain. This chain of steps runs in a continuous loop: the steps you stand on travel up (or down) on the side you can see, then, at the end, they turn and travel back on the hidden side, underneath, before coming around again. A powerful electric motor drives this loop, keeping the steps moving steadily.\n\nThe clever part is what happens at the top and bottom. If the steps stayed as steps all the way, it would be very difficult and dangerous to step on and off. To solve this, the steps are designed so that, as they reach the top or bottom, they slide together and flatten out, forming a smooth, flat surface like a moving walkway. This gives you a moment to step on or off safely before the steps rise up again.\n\nThe handrail moves too, at the same speed as the steps, so that you can hold on steadily as you ride.\n\nSo an escalator is a clever loop of moving steps, driven by a motor and flattening at each end, carrying us effortlessly from floor to floor.",
-        summaryJa: "エスカレーターはどう働くのかについて。商業施設、駅、空港で、エスカレーターは人の流れを階の間で滑らかに上下に運ぶ。誰も一段も登らずに。エスカレーターは単に動く階段だ。だが固い階段はどう動き、その段はどうやって魔法のように下に現れ、上で平らになるのか。エスカレーターの心臓は、つながれた段の長い輪で、巨大な鎖のようなものだ。この段の鎖は切れ目のない輪で動く。あなたが立つ段は、見える側を上へ（または下へ）進み、端で向きを変え、下の隠れた側を戻り、また回ってくる。強力な電動モーターがこの輪を動かし、段を着実に動かし続ける。巧妙な部分は、上と下で起こることだ。段が最後まで段のままなら、乗り降りは非常に難しく危険だろう。これを解くため、段は、上や下に達すると、互いに滑り合わさって平らになり、動く歩道のような滑らかで平らな面を作るよう設計されている。これが、段がまた立ち上がる前に、安全に乗り降りする一瞬を与える。手すりも動き、段と同じ速さで動くので、乗っている間しっかりつかまれる。エスカレーターは、モーターで動かされ各端で平らになる、動く段の巧妙な輪で、私たちを楽々と階から階へ運ぶ。",
-        quiz: [
-          { q: "What is at the heart of an escalator?", options: ["A long loop of steps joined together, driven by a motor", "A pool of water", "A large magnet"], answer: 0 },
-          { q: "What happens to the steps at the top and bottom?", options: ["They slide together and flatten out to form a smooth surface", "They disappear completely", "They stack up into a pile"], answer: 0 },
-          { q: "What does the handrail do?", options: ["It moves at the same speed as the steps so you can hold on steadily", "It stays completely still", "It moves much faster than the steps"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1219-3",
-        title: "Why Do Countries Have Governments?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Every country in the world has a government. We hear about governments in the news every day, but have you ever stopped to ask why they exist at all? Why does a nation of millions of people need a group of leaders to run it? The answer becomes clear when we imagine what life might be like with no government at all.\n\nWhen many millions of people live together in one country, countless problems and needs arise that no single person or family can solve alone. Who will build and repair the roads that everyone uses? Who will run schools and hospitals? Who will make sure the water is safe to drink? Who will protect people from crime, or help them after a disaster? A government exists to take care of these shared needs.\n\nTo do this, a government does a few key things. First, it makes laws, the rules that everyone must follow so that people can live together safely and fairly. Second, it provides public services, such as roads, schools, and safety, which are paid for through taxes. Third, it settles disagreements and keeps order, so that problems are solved peacefully rather than through fighting.\n\nGovernments come in many forms, and countries choose their leaders in different ways. People do not always agree with their government's decisions, and debating those decisions is a normal part of public life.\n\nSo a country has a government to manage the needs that a huge group of people share. It is how millions of strangers can live together in a single, organised society.",
-        summaryJa: "なぜ国には政府があるのかについて。世界のどの国にも政府がある。毎日ニュースで政府のことを聞くが、なぜそれが存在するのか、立ち止まって尋ねたことはあるだろうか。なぜ何百万もの人の国を運営するのに、指導者の集団が要るのか。政府がまったくない暮らしがどんなものか想像すると、答えははっきりする。何百万もの人が一つの国で共に暮らすと、一人の人や一家では解けない、数えきれぬ問題や必要が生じる。皆が使う道路を誰が造り直すのか。学校や病院を誰が運営するのか。水が安全に飲めるよう誰が確かめるのか。犯罪から人を守り、災害の後に助けるのは誰か。政府はこの共有の必要を世話するために存在する。そのため、政府はいくつかの鍵となることをする。第一に法律、つまり人々が安全に公平に共に暮らせるよう皆が従わねばならない規則を作る。第二に、道路・学校・安全などの公共サービスを提供し、これは税金で賄われる。第三に、対立を収め秩序を保ち、問題が争いでなく平和に解かれるようにする。政府は多くの形をとり、国々は様々な仕方で指導者を選ぶ。人々は政府の決定に常に賛成するわけではなく、その決定を論じることは公共の暮らしの普通の一部だ。国に政府があるのは、巨大な人の集団が共有する必要を管理するためだ。何百万もの見知らぬ者同士が、一つの組織された社会で共に暮らせる仕組みだ。",
-        quiz: [
-          { q: "Why does a country need a government?", options: ["To take care of shared needs that no single person can solve alone", "Because governments are fun to watch", "To make life more difficult"], answer: 0 },
-          { q: "What is one key thing a government does?", options: ["Makes laws so people can live together safely and fairly", "Builds nothing and makes no rules", "Keeps all services secret"], answer: 0 },
-          { q: "How are public services such as roads and schools paid for?", options: ["Through taxes", "They are always free to provide", "By selling the roads"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1219-4",
-        title: "Tatami: The Traditional Japanese Floor",
-        level: "★★☆",
-        genre: "日本",
-        text: "When you step into a traditional Japanese room, you may notice that the floor is not made of wood or carpet, but of large, firm mats with a soft, grassy smell. These are tatami mats, and for many centuries they have been the traditional flooring of Japanese homes. To this day, many houses keep at least one tatami room.\n\nA tatami mat is made from natural materials. Traditionally, it has a thick, firm core, which is then covered with a woven surface made from a kind of soft rush grass. This gives the mat its gentle green colour when new, its pleasant natural smell, and a surface that is firm but softer than a wooden floor. The edges are usually finished with a band of cloth.\n\nTatami mats come in a standard rectangular shape and size, and this has led to an interesting custom. In Japan, the size of a room is often measured not in metres, but by the number of tatami mats that would fit inside it. People might speak of a \"six-mat room,\" and everyone understands roughly how big that is.\n\nLiving with tatami shapes how a room is used. People usually remove their shoes and may sit or even sleep directly on the mats, so the floor is kept very clean.\n\nSo tatami is far more than simple flooring. With its natural materials, calm colour, and gentle smell, it is a quiet, comfortable foundation of the traditional Japanese home, shaping the very feel of the rooms we live in.",
-        summaryJa: "畳、日本の伝統的な床について。伝統的な日本の部屋に足を踏み入れると、床が木やカーペットでなく、柔らかな草の匂いのする大きくしっかりした敷物でできていることに気づくかもしれない。これが畳で、何世紀もの間、日本の家の伝統的な床だった。今日でも、多くの家は少なくとも一つの畳の部屋を保つ。畳は自然の材料から作られる。伝統的に、厚くしっかりした芯があり、それが一種の柔らかいイグサから作られた織りの表面で覆われる。これが新しいときの優しい緑の色、心地よい自然な匂い、そして木の床より柔らかいがしっかりした面を与える。縁はたいてい布の帯で仕上げられる。畳は標準の長方形の形と大きさで作られ、これが面白い習慣を生んだ。日本では、部屋の広さがしばしばメートルでなく、中に収まる畳の枚数で測られる。人々は「六畳間」と言い、皆それがおおよそどれくらいの広さか分かる。畳とともに暮らすことは、部屋の使い方を形づくる。人々はたいてい靴を脱ぎ、畳に直に座ったり眠ったりさえするので、床はとても清潔に保たれる。畳は単純な床をはるかに超える。自然の材料、穏やかな色、優しい匂いで、伝統的な日本の家の静かで心地よい土台であり、私たちが暮らす部屋の感じそのものを形づくる。",
-        quiz: [
-          { q: "What is a tatami mat's surface traditionally made from?", options: ["A woven covering made from a kind of soft rush grass", "Plastic sheets", "Thin metal"], answer: 0 },
-          { q: "How is the size of a room often measured in Japan?", options: ["By the number of tatami mats that would fit inside it", "By its weight", "By how many windows it has"], answer: 0 },
-          { q: "How does living with tatami shape how a room is used?", options: ["People remove their shoes and may sit or sleep on the mats, keeping the floor clean", "People wear heavy boots indoors", "People never enter the room"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1219-5",
-        title: "How Does Our Memory Work?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Think of your favourite song, the face of a friend, or what you ate for breakfast. In an instant, your mind can bring back all of these. This amazing ability to store and recall information is called memory, and it is one of the most important things the human brain does. But how does our memory actually work?\n\nScientists often describe memory as having different stages. First, there is short-term memory. This holds a small amount of information for just a short time, perhaps a few seconds, such as a phone number you are about to dial. Short-term memory is like a small desk: useful, but with very limited space, and things on it are quickly cleared away.\n\nIf a piece of information is important, or if we go over it again and again, it can pass into long-term memory. This is the brain's vast, lasting store, where memories can stay for years or even a whole lifetime. Here the brain keeps everything from facts and skills to the events of our lives.\n\nHow do we move things into long-term memory? Repetition helps a great deal; this is why practising something again and again helps you remember it. Sleep is also very important, as the brain uses sleep to sort through the day and strengthen important memories.\n\nMemory is not perfect, however. We forget things, and our memories can even change over time.\n\nSo memory is the brain's remarkable system for storing and recalling our experiences, a living library that holds who we are and everything we have learned.",
-        summaryJa: "記憶はどう働くのかについて。好きな歌、友人の顔、朝食に食べたものを思い浮かべよう。一瞬で、心はこれらすべてを呼び戻せる。情報を蓄え呼び出すこの驚くべき能力を記憶といい、人間の脳がする最も重要なことの一つだ。だが記憶は実際どう働くのか。科学者はしばしば記憶を異なる段階があるものとして説明する。まず、短期記憶がある。これは少量の情報をほんの短い間、おそらく数秒だけ保つ。今まさにかけようとする電話番号などだ。短期記憶は小さな机のようだ。役立つが、場所がとても限られ、その上のものは素早く片づけられる。情報が重要であれば、あるいは何度も繰り返せば、長期記憶に移れる。これは脳の広大で持続する蓄えで、記憶は何年も、あるいは一生さえとどまれる。ここで脳は、事実や技能から人生の出来事まで、すべてを保つ。どうやって長期記憶に移すのか。繰り返しが大いに助ける。だから何かを何度も練習すると覚える助けになる。睡眠もとても重要で、脳は睡眠を使ってその日を整理し、重要な記憶を強める。だが記憶は完璧ではない。私たちは物事を忘れ、記憶は時とともに変わりさえする。記憶は、経験を蓄え呼び出す脳の注目すべき仕組みで、私たちが誰か、学んだすべてを保つ、生きた図書館だ。",
-        quiz: [
-          { q: "What does short-term memory do?", options: ["Holds a small amount of information for just a short time", "Stores memories for a whole lifetime", "Controls the heartbeat"], answer: 0 },
-          { q: "What helps move information into long-term memory?", options: ["Repetition — going over it again and again", "Forgetting it immediately", "Never thinking about it"], answer: 0 },
-          { q: "Why is sleep important for memory?", options: ["The brain uses sleep to sort through the day and strengthen important memories", "Sleep erases all memories", "Sleep has no effect on memory"], answer: 0 }
         ]
       }
     ]
