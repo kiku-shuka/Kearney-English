@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-27",
+    passages: [
+      {
+        id: "d1227-1",
+        title: "What Is a Budget?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "A budget is a simple plan for money. It shows how much money you expect to receive and how much you plan to spend over a period of time, such as a month or a year. Both families and companies use budgets to stay in control of their money.\n\nImagine a family that earns a certain amount each month. With a budget, they decide in advance how much to spend on food, rent, travel, and other needs. They may also set aside some money as savings for the future. When they write these numbers down, it becomes easier to see whether they are spending too much.\n\nCompanies use budgets in a similar way, but the numbers are much larger. A business must pay for materials, salaries, electricity, and many other costs. At the same time, it hopes to earn money by selling products or services. A good budget helps managers decide where to spend carefully and where they can invest more.\n\nThe end of the year is a common time to prepare a budget. People look back at what they spent and think about their goals for the coming year. A budget is not a strict rule that can never change. Instead, it is a guide. If something unexpected happens, such as a repair or a new chance to grow, the plan can be adjusted.\n\nIn short, a budget helps both people and companies spend wisely and feel more prepared for whatever comes next.",
+        summaryJa: "予算とは、一定期間に入ってくるお金と使う予定のお金を書き出した簡単な計画です。家庭も会社も予算を使ってお金を管理します。家庭は食費や家賃などの使い道を前もって決め、将来のために貯金もします。会社はもっと大きな金額を扱い、材料費や給料などの費用と売上を見比べます。年末は一年を振り返り、翌年の予算を立てるよい時期です。予算は変えられない厳しい決まりではなく、状況に応じて調整できる指針です。",
+        quiz: [
+          { q: "What does a budget show?", options: ["A plan of money coming in and money to be spent", "Only the money a company loses", "A list of past holidays"], answer: 0 },
+          { q: "Why is the end of the year a common time to make a budget?", options: ["Because money stops being used in winter", "Because people review the year and plan for the next one", "Because budgets are illegal in summer"], answer: 1 },
+          { q: "According to the passage, a budget is...", options: ["a strict rule that can never change", "a guide that can be adjusted when needed", "only useful for very large companies"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1227-2",
+        title: "What Is a Computer Chip?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "A computer chip is a tiny piece of technology that acts like the brain of many machines. It is also called a semiconductor. Although a chip is often smaller than a fingernail, it can contain millions or even billions of very small parts that work together.\n\nChips are made mostly from silicon, a material found in ordinary sand. In special clean factories, engineers build thin layers on the silicon to create tiny electronic switches. Each switch can turn on or off very quickly. By turning on and off in patterns, these switches store information and carry out instructions.\n\nToday, computer chips are everywhere. They are inside phones, laptops, cars, washing machines, and even some toys. A modern smartphone holds several chips that help it take photos, connect to the internet, and run many programs at the same time. In recent years, powerful new chips have also been built to support artificial intelligence, which needs to process huge amounts of data.\n\nMaking chips is difficult and expensive. The factories must be extremely clean, because even a tiny speck of dust can damage the delicate parts. Only a small number of companies in the world can produce the most advanced chips, so these businesses are very important to the global economy.\n\nAs our machines become smarter, the demand for chips keeps growing. This small invention has quietly become one of the most important technologies of modern life.",
+        summaryJa: "コンピューターチップは多くの機械の「頭脳」のように働く小さな部品で、半導体とも呼ばれます。爪より小さいのに、中には何百万もの小さな部品が入っています。主に砂に含まれるケイ素から作られ、とても清潔な工場で作られます。電気のスイッチが高速でオンとオフを繰り返し、情報を記録して命令を実行します。チップはスマホや車、洗濯機などあらゆる機械に入っており、近年は人工知能のための高性能なチップも作られています。製造は難しく高価で、最先端のチップを作れる会社は世界に少数しかないため、世界経済にとって重要です。",
+        quiz: [
+          { q: "What is a computer chip also called?", options: ["A semiconductor", "A battery", "A screen"], answer: 0 },
+          { q: "What material are chips mostly made from?", options: ["Gold from the sea", "Silicon, found in sand", "Plastic bottles"], answer: 1 },
+          { q: "Why must chip factories be extremely clean?", options: ["Because workers dislike dust", "Because even tiny dust can damage the delicate parts", "Because the law bans windows"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1227-3",
+        title: "Why Does the New Year Begin at Different Times Around the World?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Every year, people around the world welcome the New Year with celebrations. Yet the New Year does not arrive everywhere at the same moment. In fact, it can be the first of January in one country while it is still the evening of the thirty-first in another. The reason is the system of time zones.\n\nThe Earth turns once every twenty-four hours, so different parts of the planet face the sun at different times. To manage this, the world is divided into time zones, each roughly one hour apart. Countries near the International Date Line, such as those in the Pacific Ocean, are among the first to enter the New Year. Hours later, the celebrations move westward across Asia, Europe, Africa, and finally the Americas.\n\nThis means that television viewers can watch midnight fireworks happen in city after city throughout the day. When people in Tokyo are already enjoying the first of January, people in London still have several hours to wait, and those in New York even longer.\n\nTime zones were agreed upon internationally so that trade, travel, and communication could run smoothly across borders. Without them, it would be very confusing to arrange a phone call or a flight between distant countries.\n\nThe New Year is a good reminder that our planet is both connected and diverse. People everywhere share the same hope for a fresh start, even though the clock reaches midnight at a different moment for each of them.",
+        summaryJa: "世界中の人が新年を祝いますが、新年が訪れる瞬間は場所によって違います。地球は24時間で一回転し、場所ごとに太陽に向く時間が違うため、世界は約1時間ごとの時間帯（タイムゾーン）に分けられています。日付変更線に近い太平洋の国々が最初に新年を迎え、その後アジア、ヨーロッパ、アフリカ、南北アメリカへと西へ祝いが移っていきます。時間帯は、貿易や旅行、通信を国をまたいで円滑に行うために国際的に決められました。新年は、地球がつながりつつも多様であることを思い出させてくれます。",
+        quiz: [
+          { q: "Why does the New Year begin at different times around the world?", options: ["Because of different time zones as the Earth turns", "Because some countries have no calendars", "Because the sun stops moving at midnight"], answer: 0 },
+          { q: "Which places are among the first to enter the New Year?", options: ["Countries in the Americas", "Countries near the International Date Line in the Pacific", "Countries with no coastline"], answer: 1 },
+          { q: "Why were time zones agreed upon internationally?", options: ["To make trade, travel, and communication run smoothly", "To stop people from celebrating", "To make all clocks show the same number"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1227-4",
+        title: "Omisoka: Japanese New Year's Eve",
+        level: "★★☆",
+        genre: "日本",
+        text: "Omisoka is the Japanese name for the last day of the year, the thirty-first of December. It is one of the most important days in Japan, because people prepare to welcome the New Year, which is the biggest holiday of the year.\n\nOn Omisoka, many families finish cleaning their homes. This custom is called osoji, a big clean-up that removes the dust and troubles of the old year. People want to start the new year with a fresh and tidy house. Some families also decorate their doors with special ornaments made of pine and rope.\n\nIn the evening, it is common to eat toshikoshi soba, long buckwheat noodles. The long shape of the noodles is said to represent a long and healthy life. Because the noodles are easy to cut, they are also believed to help people let go of the hard times of the past year.\n\nLate at night, many temples ring their large bells 108 times. This event is called joya no kane. The 108 rings are said to represent human weaknesses, and the sound is meant to clear them away before the new year begins.\n\nSome people stay awake to watch the first sunrise of the new year on the morning of the first of January. Others visit a shrine or temple soon after midnight. Omisoka is a quiet and thoughtful day, a time to look back on the past year with family and to feel ready for a fresh start.",
+        summaryJa: "大晦日は一年の最後の日、12月31日を指す日本語です。日本では一年で最大の祝日であるお正月を迎える準備をする、とても大切な日です。多くの家庭は「大掃除」をして、古い年のほこりや厄を払い、きれいな状態で新年を始めようとします。夜には細長いそば（年越しそば）を食べ、長い形は長寿を、切れやすさは過去の苦労を断ち切ることを表すとされます。深夜には多くの寺が鐘を108回鳴らす「除夜の鐘」を行い、人間の煩悩を払うといわれます。大晦日は家族と一年を振り返り、新しい始まりに備える静かな日です。",
+        quiz: [
+          { q: "What is Omisoka?", options: ["The last day of the year, December 31", "The first day of spring", "A summer festival"], answer: 0 },
+          { q: "Why do people eat toshikoshi soba?", options: ["Because noodles are cheap in winter", "Because the long noodles represent a long, healthy life", "Because soba cannot be eaten at other times"], answer: 1 },
+          { q: "What is joya no kane?", options: ["A dance performed at noon", "Ringing temple bells 108 times late at night", "A special New Year food"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1227-5",
+        title: "How Do Some Animals Change Colour?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Some animals have the amazing ability to change the colour of their skin. The most famous example is the chameleon, a type of lizard. Many people think chameleons change colour only to hide, but that is not the whole story. They also change colour to show their mood and to communicate with other chameleons.\n\nHow is this possible? The skin of these animals contains special cells that hold colour. Inside the cells are tiny structures that can move closer together or further apart. When the structures change position, they reflect light in different ways, and the animal appears to be a different colour. This can happen surprisingly quickly.\n\nColour change is useful for several reasons. It can help an animal stay cool or warm, because darker colours absorb more heat from the sun. It can also help an animal send a message, such as a warning to a rival or a signal to a possible mate.\n\nChameleons are not the only animals with this skill. Octopuses and some squid are experts too. They can match the colour and even the pattern of the rocks and sand around them, which helps them hide from larger animals that might eat them.\n\nScientists study these animals to understand how their skin works. Some hope to use the same ideas to create new materials, such as clothing or screens that can change colour. Nature, it seems, still has many clever tricks to teach us.",
+        summaryJa: "一部の動物は皮膚の色を変えることができます。最も有名なのはカメレオンというトカゲの仲間です。多くの人は隠れるためだけに色を変えると思っていますが、気分を示したり仲間と意思を伝え合ったりするためにも色を変えます。皮膚には色を持つ特別な細胞があり、その中の小さな構造が動いて光の反射が変わることで色が変わって見えます。色の変化は体温の調整や、ライバルへの警告・求愛の合図にも役立ちます。タコや一部のイカも周りの岩や砂の色や模様に合わせて隠れるのが得意です。科学者はこの仕組みを研究し、色が変わる服や画面などの新しい素材作りに生かそうとしています。",
+        quiz: [
+          { q: "Besides hiding, why do chameleons change colour?", options: ["To show mood and communicate", "To become invisible forever", "To grow larger"], answer: 0 },
+          { q: "How does the skin change colour?", options: ["Tiny structures in special cells move and reflect light differently", "The animal paints itself", "The skin falls off and grows back"], answer: 0 },
+          { q: "Which other animals are experts at changing colour?", options: ["Octopuses and some squid", "Elephants and horses", "Eagles and owls"], answer: 0 }
+        ]
+      }
+    ]
+  },
+    {
     date: "2026-12-26",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is the real reason we have seasons?", options: ["The Earth is tilted as it travels around the sun", "The Earth moves closer to and further from the sun", "The sun turns off in winter"], answer: 0 },
           { q: "What happens when your part of the world is tilted towards the sun?", options: ["Sunlight strikes more directly, days are longer, and it is summer", "It becomes cold winter", "The sun disappears"], answer: 0 },
           { q: "Why are the seasons opposite in the north and south?", options: ["When one half leans towards the sun, the other leans away", "The south has no sun", "They are not actually opposite"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-20",
-    passages: [
-      {
-        id: "d1220-1",
-        title: "Why Do Deadlines Matter?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "A deadline is a fixed time by which a piece of work must be finished. In school, at work, and in everyday life, we meet deadlines all the time. Many people see deadlines as stressful enemies, but in truth, deadlines are extremely useful tools. So why do they matter so much, and how can we meet them well?\n\nThe first reason deadlines matter is that they help people work together. In most companies, one person's work depends on another's. If a designer is late finishing a drawing, the person who must build from it cannot start. A shared deadline keeps everyone moving in step, like musicians keeping the same beat.\n\nDeadlines also help us keep our promises. When a company tells a customer their order will arrive on Friday, that is a kind of deadline. Meeting it builds trust; missing it disappoints people and can damage the company's good name.\n\nThere is a psychological reason too. A clear deadline helps us focus and actually get things done. Without one, a task can drift on forever, always left for \"later.\" A deadline turns a vague wish into a real plan.\n\nHow can we meet deadlines well? The secret is usually to start early and to break a big job into smaller steps, finishing a little at a time rather than rushing everything at the last minute.\n\nSo deadlines are not just pressure. They help teams work together, keep promises to others, and turn our good intentions into finished work. Used wisely, a deadline is a friend, not an enemy.",
-        summaryJa: "なぜ締め切りは大切なのかについて。締め切りとは、仕事を終えねばならない決まった時刻だ。学校でも職場でも日常でも、私たちは絶えず締め切りに向き合う。多くの人は締め切りをストレスの多い敵と見るが、実は締め切りはきわめて役立つ道具だ。ではなぜそれほど大切で、どうすればうまく守れるのか。締め切りが大切な第一の理由は、人々が共に働くのを助けることだ。ほとんどの会社で、一人の仕事は別の人の仕事に依存する。設計者が図面を仕上げるのが遅れれば、それをもとに作る人は始められない。共有の締め切りは、同じ拍子を保つ音楽家のように、皆を歩調を合わせて動かし続ける。締め切りは約束を守る助けにもなる。会社が客に注文は金曜に届くと伝えれば、それは一種の締め切りだ。守れば信頼を築き、破れば人を失望させ、会社の評判を損ないうる。心理的な理由もある。明確な締め切りは、集中し実際に物事を片づける助けになる。それがないと、仕事はいつまでも漂い、常に「後で」に回される。締め切りは漠然とした願いを本当の計画に変える。どうすればうまく守れるのか。秘訣はたいてい、早く始め、大きな仕事を小さな段階に分け、最後の最後に慌てるのでなく、少しずつ仕上げることだ。締め切りは単なる圧力ではない。チームが共に働き、他者への約束を守り、良い意図を仕上がった仕事に変える助けになる。賢く使えば、締め切りは敵でなく友だ。",
-        quiz: [
-          { q: "Why do deadlines help people work together?", options: ["One person's work often depends on another's, so a shared deadline keeps everyone in step", "They let everyone work completely alone", "They stop all work"], answer: 0 },
-          { q: "How does meeting a deadline affect trust?", options: ["Meeting it builds trust; missing it disappoints people", "Missing it builds trust", "It has no effect on trust"], answer: 0 },
-          { q: "What is the secret to meeting deadlines well?", options: ["Start early and break a big job into smaller steps", "Leave everything to the last minute", "Never make a plan"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1220-2",
-        title: "How Is Paper Made?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "We use paper every day, for books, notes, boxes, and countless other things, yet we rarely think about where it comes from or how it is made. The paper you are reading began its life as something that looks completely different: usually a tree. So how is a solid, woody tree turned into a thin, smooth, white sheet of paper?\n\nThe secret ingredient in paper is tiny threads called fibres, which are found inside wood. To make paper, these fibres must first be separated from the wood and from one another. In a paper mill, wood is cut into small chips and then broken down, by crushing and with the help of water and chemicals, into a soft, wet, mushy mixture. This grey or brown mixture of loose fibres and water is called pulp.\n\nThe pulp is then cleaned and, if white paper is wanted, treated to make it paler. Next comes the key step. The watery pulp is spread out in a very thin, even layer onto a moving screen or mesh. As it travels along, most of the water drains away or is pressed out, leaving behind a thin mat of tangled fibres.\n\nFinally, this damp sheet is pressed and dried, often passing over heated rollers. As it dries, the fibres bond tightly together, forming a strong, smooth sheet: paper.\n\nToday, a great deal of paper is also made by recycling old paper back into pulp.\n\nSo paper is really a thin, dried mat of wood fibres, a simple but clever way to turn trees into the pages of our lives.",
-        summaryJa: "紙はどう作られるのかについて。私たちは毎日、本・メモ・箱その他数えきれぬものに紙を使うが、それがどこから来てどう作られるか、めったに考えない。あなたが読んでいる紙は、まったく違って見えるもの、たいてい木として生を始めた。では固い木質の木が、どうやって薄く滑らかな白い紙の一枚になるのか。紙の秘密の材料は、木の中にある繊維と呼ばれる小さな糸だ。紙を作るには、この繊維をまず木から、そして互いから分けねばならない。製紙工場で、木は小さな片に切られ、それから砕くことと水や薬品の助けで分解され、柔らかく濡れたどろどろの混合物になる。このゆるい繊維と水の灰色か茶色の混合物をパルプという。パルプはそれから洗われ、白い紙が望まれれば、淡くする処理をされる。次に鍵となる段階が来る。水っぽいパルプが、動く網やメッシュの上に、とても薄く均一な層に広げられる。進むにつれ、水の大半が排出されるか押し出され、絡み合った繊維の薄いマットが残る。最後に、この湿った紙は押され乾かされ、しばしば熱したローラーの上を通る。乾くにつれ、繊維はしっかり結びつき、強く滑らかな一枚、紙になる。今日、多くの紙は古紙をパルプに戻して再生することでも作られる。紙は実は、木の繊維の薄く乾いたマットで、木を私たちの暮らしのページに変える、単純だが巧妙な方法だ。",
-        quiz: [
-          { q: "What is the secret ingredient in paper?", options: ["Tiny threads called fibres, found inside wood", "Small stones", "Drops of oil"], answer: 0 },
-          { q: "What is 'pulp'?", options: ["A soft, wet mixture of loose fibres and water", "A kind of dry powder", "A finished sheet of paper"], answer: 0 },
-          { q: "What happens as the damp sheet is pressed and dried?", options: ["The fibres bond tightly together, forming a strong, smooth sheet", "The fibres melt into liquid", "It turns back into a tree"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1220-3",
-        title: "What Is a Capital City?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Almost every country has one city that holds a special importance above all the others: its capital city. Tokyo, London, Washington, Cairo, these names are known around the world. But what exactly makes a city a capital, and why does every nation need one?\n\nA capital city is the city chosen as the official centre of a country's government. It is the place where the most important decisions for the whole nation are made. Usually, the capital is home to the country's leaders, its parliament or other law-making body, and the main offices of the government. It is, in a sense, the beating heart of the nation's public life.\n\nBecause the capital is so important, it often hosts other key things too. The embassies of foreign countries are usually found there, so that other nations can deal directly with the government. National museums, important ceremonies, and official events are also often held in the capital.\n\nInterestingly, a capital is not always the largest or most famous city in a country. Sometimes a smaller, more central city is chosen as the capital, while a bigger city remains the centre of business or culture. A few countries have even built brand-new cities especially to serve as their capital.\n\nChoosing or moving a capital is a serious decision, because it shapes where power and attention are focused in a country.\n\nSo a capital city is the official home of a nation's government, the place where a country is run. It is a powerful symbol of the nation and the centre of its shared public life.",
-        summaryJa: "首都とは何かについて。ほぼどの国にも、他のすべてより特別な重要性を持つ一つの都市がある。首都だ。東京、ロンドン、ワシントン、カイロ、この名は世界中で知られる。だが正確には何が都市を首都にし、なぜどの国も一つ必要とするのか。首都とは、国の政府の公式の中心として選ばれた都市だ。国全体のための最も重要な決定がなされる場所だ。たいてい首都は、国の指導者、議会やその他の立法機関、政府の主な役所の本拠だ。いわば、国の公共の暮らしの脈打つ心臓だ。首都はとても重要なので、しばしば他の鍵となるものも置く。外国の大使館はたいていそこにあり、他の国々が政府と直に取引できる。国立博物館、重要な式典、公式行事もしばしば首都で行われる。興味深いことに、首都は国で常に最大の、または最も有名な都市とは限らない。時にはより小さくより中心的な都市が首都に選ばれ、より大きな都市が商いや文化の中心のままであることもある。首都として役立てるため、特に真新しい都市を建てた国さえいくつかある。首都を選ぶ、あるいは移すことは重大な決定だ。国で権力と注目がどこに集まるかを形づくるからだ。首都は国の政府の公式の本拠で、国が運営される場所だ。国の強力な象徴であり、共有の公共の暮らしの中心だ。",
-        quiz: [
-          { q: "What is a capital city?", options: ["The city chosen as the official centre of a country's government", "Always the largest city in a country", "A city with no people"], answer: 0 },
-          { q: "What is often found in a capital besides the government?", options: ["The embassies of foreign countries", "All the country's farms", "The only shops in the country"], answer: 0 },
-          { q: "Is the capital always the biggest city?", options: ["No; sometimes a smaller or more central city is chosen as the capital", "Yes, always", "Only if it has a river"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1220-4",
-        title: "The Kimono: Japan's Traditional Dress",
-        level: "★★☆",
-        genre: "日本",
-        text: "When people around the world picture traditional Japan, one beautiful image often comes to mind: a person wearing a kimono, a long, graceful robe wrapped elegantly around the body. The kimono is Japan's traditional dress, and although it is worn less often in everyday life today, it remains a deeply loved symbol of Japanese culture.\n\nThe word kimono originally meant simply \"a thing to wear.\" A kimono is a long robe with wide sleeves, which is wrapped around the body, with the left side folded over the right. It is not fastened with buttons or zips. Instead, it is held in place by a wide, decorative sash called an obi, which is tied around the waist, often in a beautiful knot at the back.\n\nKimonos are famous for their stunning fabrics and designs. They are often decorated with lovely patterns taken from nature, such as flowers, birds, or waves. Traditionally, the colours and patterns were chosen to match the season or the occasion, with cherry blossoms for spring, for example.\n\nToday, most people in Japan wear modern, Western-style clothes for daily life. The kimono is now usually saved for special occasions: weddings, festivals, tea ceremonies, and celebrations such as the coming-of-age day for young adults.\n\nPutting on a formal kimono correctly is a real skill, and some people need help to do it well.\n\nSo the kimono is far more than just clothing. It is a wearable piece of art and a graceful, living link to Japan's long cultural history.",
-        summaryJa: "着物、日本の伝統的な衣装について。世界中の人が伝統的な日本を思い描くとき、しばしば一つの美しい像が心に浮かぶ。着物を着た人、体に優雅に巻かれた長く優美な衣だ。着物は日本の伝統的な衣装で、今日では日常であまり着られなくなったが、深く愛される日本文化の象徴であり続ける。着物という語は元来、単に「着るもの」を意味した。着物は幅広い袖を持つ長い衣で、体に巻かれ、左側を右の上に重ねる。ボタンやファスナーで留めない。代わりに、帯という幅広い飾りの帯で留められ、腰に巻かれ、しばしば背中で美しい結び目になる。着物は見事な生地と意匠で有名だ。しばしば自然から取られた美しい模様、花・鳥・波などで飾られる。伝統的に、色や模様は季節や場に合わせて選ばれ、例えば春には桜だ。今日、日本のほとんどの人は日常に現代的な洋服を着る。着物は今、たいてい特別な場に取っておかれる。結婚式、祭り、茶会、そして若者の成人の日のような祝いだ。正式な着物を正しく着るのは本当の技で、うまく着るのに助けが要る人もいる。着物は単なる衣服をはるかに超える。着られる芸術作品であり、日本の長い文化の歴史への優美で生きたつながりだ。",
-        quiz: [
-          { q: "How is a kimono held in place?", options: ["By a wide, decorative sash called an obi, tied around the waist", "By buttons and zips", "By a belt of metal"], answer: 0 },
-          { q: "What were the colours and patterns traditionally chosen to match?", options: ["The season or the occasion", "The person's age only", "The day of the week"], answer: 0 },
-          { q: "When do most people in Japan wear kimonos today?", options: ["For special occasions such as weddings, festivals, and celebrations", "Every single day for work", "Only while sleeping"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1220-5",
-        title: "Why Does Bread Rise?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "A loaf of bread is a small, everyday miracle. It begins as a flat, heavy lump of dough, made mostly from flour and water, yet it comes out of the oven light, soft, and full of tiny holes. Something has made it puff up and grow. So what is the secret that makes bread rise?\n\nThe answer, in most bread, is a tiny living thing called yeast. Yeast is a microscopic organism, far too small to see, but it is alive, and like all living things, it needs to eat. When yeast is mixed into dough, it begins to feed on the natural sugars found in the flour.\n\nAs the yeast eats, it produces a gas called carbon dioxide, the same gas we breathe out. This gas cannot escape easily from the thick, stretchy dough. Instead, it gets trapped inside, forming thousands of tiny bubbles. As more and more gas is made, these bubbles grow, and the whole lump of dough slowly swells and rises, like a balloon being gently blown up from the inside.\n\nThis is why bakers leave their dough in a warm place for a while before baking: they are giving the yeast time to do its work.\n\nThen, in the heat of the oven, the dough is baked firm, trapping all those airy bubbles in place forever. That is what gives good bread its light, soft texture.\n\nSo bread rises thanks to tiny living yeast, which fills the dough with gas, turning a heavy lump into a light and delicious loaf.",
-        summaryJa: "なぜパンは膨らむのかについて。一斤のパンは小さな日常の奇跡だ。主に小麦粉と水から作られた平たく重い生地の塊として始まるのに、軽く柔らかく小さな穴でいっぱいになってオーブンから出てくる。何かがそれを膨らませ大きくした。ではパンを膨らませる秘密は何か。ほとんどのパンで、答えは酵母という小さな生き物だ。酵母は顕微鏡でしか見えない微生物で、見るにはあまりに小さいが生きており、すべての生き物と同じく食べる必要がある。酵母が生地に混ぜられると、小麦粉にある天然の糖を食べ始める。酵母は食べるにつれ、二酸化炭素という気体を作る。私たちが吐き出すのと同じ気体だ。この気体は、厚く伸びる生地から容易には逃げられない。代わりに中に閉じ込められ、何千もの小さな泡を作る。ますます多くの気体が作られるにつれ、この泡は育ち、生地の塊全体がゆっくり膨らみ上がる。内側からそっと膨らまされる風船のように。だからパン職人は焼く前にしばらく生地を暖かい場所に置く。酵母に仕事をする時間を与えているのだ。それからオーブンの熱で、生地はしっかり焼かれ、その空気を含んだ泡すべてを永遠にその場に閉じ込める。それが良いパンに軽く柔らかな食感を与える。パンが膨らむのは小さな生きた酵母のおかげで、酵母が生地を気体で満たし、重い塊を軽くおいしい一斤に変える。",
-        quiz: [
-          { q: "What is the secret that makes most bread rise?", options: ["A tiny living thing called yeast", "A kind of metal powder", "Cold water only"], answer: 0 },
-          { q: "What does the yeast produce as it eats the sugars in the flour?", options: ["A gas called carbon dioxide", "Liquid oil", "Light"], answer: 0 },
-          { q: "Why do bakers leave dough in a warm place before baking?", options: ["To give the yeast time to do its work and make gas", "To freeze the dough", "To remove all the air"], answer: 0 }
         ]
       }
     ]
