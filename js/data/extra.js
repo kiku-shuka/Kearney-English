@@ -295,7 +295,19 @@ KE_DATA.extraSentences = [
   { id: "w2651-s09", ja: "ご都合のよい時間はいつでしょうか。", en: "When would be a good time for you?", note: "日程調整の定番" },
   { id: "w2651-s10", ja: "こちらの不手際でした。申し訳ありません。", en: "That was our mistake. I'm sorry.", note: "率直に非を認める表現" },
   { id: "w2651-s11", ja: "前向きに検討いたします。", en: "I'll give it serious thought.", note: "give it serious thought = 真剣に検討する" },
-  { id: "w2651-s12", ja: "良い週末をお過ごしください。", en: "Have a good weekend.", note: "週末前の別れの挨拶" }
+  { id: "w2651-s12", ja: "良い週末をお過ごしください。", en: "Have a good weekend.", note: "週末前の別れの挨拶" },
+  { id: "w2652-s01", ja: "本年は大変お世話になりました。", en: "Thank you very much for everything this year.", note: "年末の定番の挨拶" },
+  { id: "w2652-s02", ja: "来年もどうぞよろしくお願いします。", en: "I look forward to working with you next year too.", note: "look forward to ...ing = 楽しみにする" },
+  { id: "w2652-s03", ja: "年明けに改めてご連絡します。", en: "I'll contact you again early in the new year.", note: "early in the new year = 年明け早々に" },
+  { id: "w2652-s04", ja: "年内に仕上げるようにします。", en: "I'll try to finish it before the end of the year.", note: "before the end of the year = 年内に" },
+  { id: "w2652-s05", ja: "休暇中は連絡が取りにくくなります。", en: "I'll be hard to reach during the holidays.", note: "hard to reach = 連絡が取りにくい" },
+  { id: "w2652-s06", ja: "今年の目標はおおむね達成できました。", en: "We mostly achieved our goals this year.", note: "mostly = おおむね" },
+  { id: "w2652-s07", ja: "来期の計画を立て始めましょう。", en: "Let's start planning for next term.", note: "next term = 来期" },
+  { id: "w2652-s08", ja: "反省点を次に生かしましょう。", en: "Let's learn from this and do better next time.", note: "learn from = 〜から学ぶ・教訓にする" },
+  { id: "w2652-s09", ja: "ご多忙のところ恐れ入ります。", en: "I'm sorry to bother you when you're so busy.", note: "丁寧な前置き" },
+  { id: "w2652-s10", ja: "こちらで一旦まとめます。", en: "I'll pull this together on my end.", note: "pull together = まとめる / on my end = こちら側で" },
+  { id: "w2652-s11", ja: "認識に齟齬がないか確認させてください。", en: "Let me make sure we're not misunderstanding each other.", note: "make sure = 確かめる" },
+  { id: "w2652-s12", ja: "それでは、良いお年を。", en: "Well then, have a happy new year.", note: "年末の別れの挨拶" }
 ];
 
 /* 型・表現の追加（phrases.js の items と同スキーマ: {id, en, ja, tip}） */
@@ -395,7 +407,15 @@ KE_DATA.extraPhrases = [
   { id: "w2650-p05", en: "That's a fair point.", ja: "それはもっともな指摘です。", tip: "相手の意見を認める一言" },
   { id: "w2650-p06", en: "Let me loop in my manager.", ja: "上司にも共有しておきます。", tip: "loop in = 関係者を話に加える" },
   { id: "w2650-p07", en: "We're on the same page, then.", ja: "では、認識は一致していますね。", tip: "on the same page = 認識が一致している" },
-  { id: "w2650-p08", en: "Let's call it a day.", ja: "今日はこれで終わりにしましょう。", tip: "call it a day = 仕事を切り上げる" }
+  { id: "w2650-p08", en: "Let's call it a day.", ja: "今日はこれで終わりにしましょう。", tip: "call it a day = 仕事を切り上げる" },
+  { id: "w2652-p01", en: "Let's aim to wrap this up by Friday.", ja: "金曜までにこれを片づけることを目指しましょう。", tip: "wrap up = 終わらせる・片づける" },
+  { id: "w2652-p02", en: "Correct me if I'm wrong.", ja: "間違っていたら指摘してください。", tip: "確認・訂正を促す前置き" },
+  { id: "w2652-p03", en: "I'll leave that up to you.", ja: "それはあなたにお任せします。", tip: "leave ... up to you = 〜に任せる" },
+  { id: "w2652-p04", en: "Let's keep this between us for now.", ja: "今のところ、これは内密にしておきましょう。", tip: "between us = ここだけの話" },
+  { id: "w2652-p05", en: "That's easier said than done.", ja: "言うは易く行うは難し、ですね。", tip: "ことわざ的な定番表現" },
+  { id: "w2652-p06", en: "Let me sleep on it.", ja: "一晩考えさせてください。", tip: "sleep on it = 即決せず一晩考える" },
+  { id: "w2652-p07", en: "We're almost there.", ja: "もう少しで完成です。", tip: "almost there = 目標まであと少し" },
+  { id: "w2652-p08", en: "Let's pick up where we left off.", ja: "前回の続きから始めましょう。", tip: "pick up where we left off = 中断した所から再開する" }
 ];
 
 /* シャドーイングの追加スクリプト（shadowing.js と同スキーマ） */
@@ -831,6 +851,24 @@ KE_DATA.extraShadowing = [
       { s: "A", en: "That sounds fair. Thank you very much.", ja: "それなら納得です。ありがとうございます。" },
       { s: "B", en: "Great. I'll email you the details to confirm.", ja: "いいですね。確認のため詳細をメールします。" }
     ]
+  },
+  {
+    id: "w2652-sh1",
+    title: "仕事納めの日の挨拶",
+    level: "★★☆",
+    description: "年内最後の勤務日に、同僚同士で一年の労をねぎらい、新年の挨拶を交わす場面。",
+    lines: [
+      { s: "A", en: "Well, that's the last task done. We made it to the end of the year!", ja: "さて、最後の仕事も終わりました。無事に年末までたどり着きましたね！" },
+      { s: "B", en: "We did. Thank you so much for all your help this year.", ja: "そうですね。今年は本当にいろいろ助けていただきありがとうございました。" },
+      { s: "A", en: "Not at all. I couldn't have managed without you.", ja: "とんでもない。あなたなしではやりきれませんでした。" },
+      { s: "B", en: "Do you have any plans for the holidays?", ja: "休暇中の予定はありますか？" },
+      { s: "A", en: "I'm going back to my hometown to see my family. How about you?", ja: "実家に帰って家族に会います。あなたは？" },
+      { s: "B", en: "I'm just going to relax at home and catch up on some rest.", ja: "家でゆっくりして、休息を取り戻すつもりです。" },
+      { s: "A", en: "That sounds wonderful. You've earned it.", ja: "それは素敵ですね。その資格がありますよ。" },
+      { s: "B", en: "Thanks. Let's both come back refreshed next year.", ja: "ありがとう。来年はお互い元気になって戻りましょう。" },
+      { s: "A", en: "Agreed. Please take care and have a happy new year.", ja: "そうしましょう。どうぞお気をつけて、良いお年を。" },
+      { s: "B", en: "You too. See you next year!", ja: "そちらも。また来年！" }
+    ]
   }
 ];
 
@@ -1123,6 +1161,18 @@ KE_DATA.extraPrep = [
   {
     id: "w2651-t03", ja: "都市にはもっと公園や緑地を作るべきだと思いますか？", en: "Should cities create more parks and green spaces?",
     sample: { point: "Yes, I strongly believe that cities should create more parks and green spaces.", reason: "The main reason is that green spaces improve people's health and happiness, clean the air, and give city residents a place to relax and exercise.", example: "For example, a crowded neighbourhood with a new park gives families somewhere to play and older people somewhere to walk, making the whole area more pleasant.", point2: "So although land in cities is limited and expensive, investing in parks brings great benefits to everyone who lives there." }
+  },
+  {
+    id: "w2652-t01", ja: "新年の目標（抱負）を立てることには意味があると思いますか？", en: "Do you think it is worth making New Year's resolutions?",
+    sample: { point: "Yes, I think making New Year's resolutions is worthwhile, as long as we keep them realistic.", reason: "The main reason is that a resolution gives us a clear goal and a fresh start, which can motivate us to change a habit or try something new.", example: "For example, someone who resolves to exercise twice a week is more likely to begin than someone with no plan at all, especially if they start small.", point2: "So even if we do not keep every promise, setting resolutions helps us think about the kind of person we want to become." }
+  },
+  {
+    id: "w2652-t02", ja: "多くの情報がインターネットにある今でも、本を読むことは大切だと思いますか？", en: "Is reading books still important now that so much information is online?",
+    sample: { point: "Yes, I believe reading books is still important even though so much information is available online.", reason: "The main reason is that books usually offer deeper, more carefully checked content, and reading them helps us concentrate for a long time.", example: "For example, a full book on history can explain causes and background that a short web article simply leaves out, giving us a much clearer picture.", point2: "So while the internet is useful for quick facts, books remain valuable for serious learning and deep thinking." }
+  },
+  {
+    id: "w2652-t03", ja: "人々は地域社会を助けるためにボランティアをすべきだと思いますか？", en: "Should people do volunteer work to help their community?",
+    sample: { point: "Yes, I think people should do volunteer work to help their community when they can.", reason: "The main reason is that volunteering supports people in need and also builds stronger, friendlier connections among neighbours.", example: "For example, someone who helps at a local food bank or cleans a park not only improves the area but also meets others who care about the same things.", point2: "So although our time is limited, giving even a little to the community benefits both others and ourselves." }
   }
 ];
 
