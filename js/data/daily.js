@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-28",
+    passages: [
+      {
+        id: "d1228-1",
+        title: "What Is a Brand?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "A brand is more than just a name or a logo. It is the whole image that people have in their minds when they think of a company or a product. A strong brand helps customers recognise a business quickly and decide whether they trust it.\n\nThink about a drink, a pair of shoes, or a phone. Often, people can name the maker just by looking at the colours, the shape, or a small symbol. This is the power of a brand. Companies spend a lot of time and money choosing a name, designing a logo, and deciding how they want to be seen.\n\nA good brand also makes a promise. For example, a brand might promise that its products are safe, cheap, or of high quality. If the company keeps this promise, customers come back again and tell their friends. If it breaks the promise, people lose trust and may choose a different company.\n\nBrands are useful for customers too. When you are busy, a familiar brand saves time, because you already know what to expect. You do not have to study every product carefully before buying.\n\nBuilding a brand takes many years, but it can be damaged very quickly by a single mistake. For this reason, companies try hard to protect their reputation. In today's world, where people share opinions online in seconds, a brand's good name is one of its most valuable things.",
+        summaryJa: "ブランドとは、単なる名前やロゴ以上のものです。会社や商品を思い浮かべたときに人々の心に浮かぶイメージ全体を指します。強いブランドは、消費者がすぐにその会社を見分け、信頼できるかを判断するのに役立ちます。色や形、小さな記号だけで作り手が分かることもあり、企業は名前やロゴ、見せ方に多くの時間とお金をかけます。ブランドは「安全」「安い」「高品質」などの約束でもあり、約束を守れば顧客は戻り、破れば信頼を失います。信頼できるブランドは買い物の時間も節約します。ブランドを育てるには長い年月がかかりますが、一度の失敗で素早く傷つくため、企業は評判を守ろうとします。",
+        quiz: [
+          { q: "What is a brand?", options: ["The whole image people have of a company or product", "Only the price of a product", "A government tax on shops"], answer: 0 },
+          { q: "Why do familiar brands help customers?", options: ["They make products free", "They save time because customers know what to expect", "They stop all shopping"], answer: 1 },
+          { q: "According to the passage, a brand's reputation can be...", options: ["built in a single day", "damaged quickly by one mistake", "never changed once it is made"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1228-2",
+        title: "How Does Wi-Fi Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Wi-Fi lets our phones, computers, and other devices connect to the internet without any cables. Many homes, cafes, and offices use it every day, but how does it actually work?\n\nWi-Fi uses radio waves, the same kind of invisible waves that carry music to a radio. A small device called a router is connected to the internet, usually through a cable that comes into the building. The router changes the internet signal into radio waves and sends them through the air. Your phone or computer has a small part inside that can receive these waves and turn them back into useful information, such as a web page or a video.\n\nThe waves travel in all directions, but they become weaker as they move further away. Thick walls and other objects can also block them. This is why the internet may feel slow in a far room of a house, and faster when you sit near the router.\n\nMany devices can share the same Wi-Fi at the same time. The router manages all of them, sending and receiving data very quickly, so each user feels as if they have their own connection.\n\nBecause Wi-Fi signals travel through the air, they could be seen by other people nearby. For this reason, most networks use a password and special codes to keep the information private. Today, Wi-Fi is so common that many people forget it is there, until it suddenly stops working.",
+        summaryJa: "Wi-Fiは、スマホやパソコンなどの機器をケーブルなしでインターネットにつなぐ仕組みです。ラジオと同じ電波を使います。ルーターという機器がケーブルでインターネットにつながり、その信号を電波に変えて空中に送ります。機器の中の小さな部品がこの電波を受け取り、ウェブページや動画などの情報に戻します。電波は遠くなるほど弱まり、厚い壁などで遮られるため、ルーターから遠い部屋では遅く感じます。多くの機器が同時に同じWi-Fiを共有でき、ルーターがデータを素早くやり取りして管理します。電波は空中を伝わるため、情報を守るためにパスワードや暗号が使われます。",
+        quiz: [
+          { q: "What does Wi-Fi use to send information through the air?", options: ["Radio waves", "Water pipes", "Electric cables to each phone"], answer: 0 },
+          { q: "Why might the internet feel slow in a far room?", options: ["Because the waves become weaker and can be blocked", "Because routers only work at night", "Because phones turn off far away"], answer: 0 },
+          { q: "Why do most Wi-Fi networks use a password?", options: ["To make the signal travel further", "To keep the information private from others nearby", "To save electricity"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1228-3",
+        title: "Why Do Countries Have Borders?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "A border is the line that separates one country from another. On a map, borders look like clear lines, but in the real world they can be rivers, mountains, fences, or simply an imaginary line across open land. Almost every country in the world has borders, and they play an important role in how the world is organised.\n\nBorders decide where one government's rules end and another's begin. Inside its borders, a country makes its own laws, collects its own taxes, and runs its own schools and hospitals. When you cross a border, you may enter a place with a different language, a different currency, and different customs.\n\nMany borders were decided long ago, sometimes by natural features like a large river, and sometimes by agreements between leaders after wars or discussions. Because of this history, a few borders are still the subject of disagreement today, while most are peaceful and accepted by both sides.\n\nTo cross a border, travellers usually need a passport and sometimes special permission called a visa. Officers may check who is entering and what goods they are carrying. This helps countries stay safe and control trade.\n\nAt the same time, neighbouring countries often cooperate across their borders. They may trade goods, share rivers, or work together to protect the environment. In some regions, countries have even agreed to let people and goods cross easily, almost as if the border were not there. Borders, then, both divide the world and connect it.",
+        summaryJa: "国境とは、ある国と別の国を分ける線のことです。地図でははっきりした線に見えますが、実際には川や山、柵、あるいは平地を横切る想像上の線であることもあります。国境は、どこまでが一つの政府の規則で、どこからが別の政府の規則かを決めます。国境の内側では、その国が独自の法律を作り、税を集め、学校や病院を運営します。多くの国境は昔、自然の地形や指導者同士の合意によって決められました。国境を越えるには通常パスポートやビザが必要で、係官が出入りや荷物を確認します。一方で、隣り合う国々は貿易や川の共有、環境保護などで協力することも多く、国境は世界を分けると同時につないでもいます。",
+        quiz: [
+          { q: "What is a border?", options: ["The line that separates one country from another", "A type of national holiday", "A map with no countries"], answer: 0 },
+          { q: "What do travellers usually need to cross a border?", options: ["A passport and sometimes a visa", "Nothing at all, anywhere", "Only a bicycle"], answer: 0 },
+          { q: "According to the passage, neighbouring countries often...", options: ["refuse to speak to each other", "cooperate on trade, rivers, or the environment", "share the same government"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1228-4",
+        title: "Hatsumode: Japan's First Shrine Visit of the New Year",
+        level: "★★☆",
+        genre: "日本",
+        text: "Hatsumode is the Japanese custom of visiting a shrine or temple for the first time in the new year. It is one of the most popular traditions in Japan, and millions of people take part during the first few days of January.\n\nMany people go to hatsumode on the first, second, or third of January, often with family or friends. Famous shrines and temples can become very crowded, with long lines of visitors waiting patiently in the cold winter air. Some people also enjoy the food stalls that appear nearby, selling warm snacks and sweet drinks.\n\nAt the shrine, visitors usually make a small offering of money and then pray quietly. People often wish for good health, success in study or work, and happiness for their families in the coming year. It is a calm and hopeful moment at the start of a fresh year.\n\nMany visitors also buy a paper fortune called omikuji. The paper tells them whether their luck this year will be good or bad. If the fortune is not good, people often tie the paper to a special place at the shrine, hoping to leave the bad luck behind.\n\nSome people buy a small lucky charm called omamori to carry with them or give to someone they care about. Hatsumode is more than a religious act. For many, it is a warm way to begin the new year, to spend time with loved ones, and to think about their hopes for the months ahead.",
+        summaryJa: "初詣は、新年に初めて神社や寺にお参りする日本の習慣です。日本で最も人気のある伝統の一つで、1月の最初の数日間に何百万もの人が参加します。多くの人は1月1日から3日に、家族や友人と出かけます。有名な神社や寺はとても混雑し、寒い中を人々が並んで待ちます。近くの屋台で温かい食べ物や甘い飲み物を楽しむ人もいます。参拝者は少額のお賽銭をして静かに祈り、健康や仕事・勉強の成功、家族の幸せを願います。おみくじを引いて運勢を占い、悪い運なら紙を所定の場所に結んで置いていく人も多いです。お守りを買って持ち歩いたり贈ったりもします。初詣は新年を温かく迎える大切なひとときです。",
+        quiz: [
+          { q: "What is hatsumode?", options: ["The first shrine or temple visit of the new year", "A summer fireworks festival", "A type of New Year food"], answer: 0 },
+          { q: "What is omikuji?", options: ["A paper fortune telling your luck", "A warm winter drink", "A kind of boat"], answer: 0 },
+          { q: "What do people often do if their omikuji fortune is bad?", options: ["Eat it for good luck", "Tie the paper at the shrine to leave bad luck behind", "Hide it at home forever"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1228-5",
+        title: "Why Do We Dream?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Almost everyone dreams, even if we do not always remember it in the morning. Dreams are the stories and images that appear in our minds while we sleep. Some dreams feel happy and strange, while others can feel frightening. For a long time, people have wondered why we dream at all.\n\nScientists know that most dreaming happens during a stage of sleep when our brains are very active. During this time, our eyes move quickly behind our closed eyelids, even though the rest of the body stays still. This stage returns several times during the night.\n\nThere are many ideas about why we dream. One popular idea is that dreaming helps the brain sort and store memories from the day. While we sleep, the brain may be deciding what to keep and what to forget. Another idea is that dreams let us practise dealing with feelings, such as fear or worry, in a safe way.\n\nDreams often mix real events with imagination. You might dream about a place you visited, but with strange changes, such as flying or meeting someone from long ago. This may be why dreams can feel both familiar and impossible at the same time.\n\nScientists still do not fully understand dreams, and much remains a mystery. What is clear is that sleep and dreaming are important for a healthy mind. When people do not sleep well, they often feel tired, forgetful, and less able to think clearly the next day.",
+        summaryJa: "ほとんどの人は、たとえ朝に覚えていなくても夢を見ます。夢は、眠っている間に心に現れる物語やイメージです。楽しく不思議な夢もあれば、怖い夢もあります。科学者は、夢の多くが脳が活発に働く睡眠の段階で起こることを知っています。この段階では、まぶたの奥で目が素早く動き、夜に何度か繰り返されます。なぜ夢を見るかには諸説あり、脳がその日の記憶を整理して保存するのを助けるという考えや、恐れや不安などの感情に安全に対処する練習になるという考えがあります。夢は現実と想像を混ぜ合わせ、見覚えがあるのに起こりえない感じがすることがあります。夢には謎が多いですが、睡眠と夢は健康な心に大切で、よく眠れないと翌日疲れて考えにくくなります。",
+        quiz: [
+          { q: "When does most dreaming happen?", options: ["During a stage of sleep when the brain is very active", "Only when we are awake", "Only in the afternoon"], answer: 0 },
+          { q: "What is one popular idea about why we dream?", options: ["Dreaming helps the brain sort and store memories", "Dreaming makes us taller", "Dreaming stops the heart"], answer: 0 },
+          { q: "What happens when people do not sleep well?", options: ["They feel tired and find it harder to think clearly", "They never dream again", "They become much stronger"], answer: 0 }
+        ]
+      }
+    ]
+  },
+    {
     date: "2026-12-27",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What is magma?", options: ["Melted, liquid rock deep inside the Earth", "A kind of cold water", "A type of cloud"], answer: 0 },
           { q: "Why does magma slowly rise upwards?", options: ["It is lighter than the solid rock around it", "It is pushed down by wind", "It is colder than the surface"], answer: 0 },
           { q: "What do we call magma once it reaches the surface?", options: ["Lava", "Ice", "Sand"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-21",
-    passages: [
-      {
-        id: "d1221-1",
-        title: "What Is Quality Control?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "When you buy a new product, such as a phone, a toy, or a packet of food, you usually expect it to work properly and to be safe. You trust that it is not broken or faulty. The reason you can usually trust this is because of an important process in business called quality control.\n\nQuality control, often shortened to QC, is the work a company does to make sure its products or services meet a certain standard before they reach the customer. In short, it is the process of checking the work to catch problems before anyone buys it.\n\nHow does it work? Imagine a factory making thousands of toys. If a mistake happens in the process, some toys might come out broken or dangerous. To prevent faulty toys from being sold, the company employs quality control. Workers or machines inspect the products, checking that each one is made correctly, is complete, and is safe. Products that fail the check are removed, repaired, or thrown away.\n\nWhy does this matter so much? First, it keeps customers safe and happy. A customer who receives a faulty product will be disappointed and may never buy from that company again. Second, it protects the company's reputation. A business known for high quality earns trust, while one known for faults loses it.\n\nGood quality control is not only about catching mistakes, but also about finding why they happened, so they can be prevented in future.\n\nSo quality control is the careful checking that stands between a company's work and its customers, making sure that what we buy is reliable and safe.",
-        summaryJa: "品質管理とは何かについて。新しい商品、電話や玩具や食品の袋などを買うとき、たいていきちんと動き安全であることを期待する。壊れていたり欠陥があったりしないと信頼する。たいていこれを信頼できる理由は、品質管理と呼ばれる商いの重要な過程のおかげだ。品質管理、しばしばQCと略されるものは、商品やサービスが客に届く前に一定の基準を満たすよう、会社がする働きだ。要するに、誰かが買う前に問題を捕らえるため、仕事を確認する過程だ。どう働くのか。何千もの玩具を作る工場を想像しよう。過程で間違いが起これば、一部の玩具は壊れたり危険だったりして出てくるかもしれない。欠陥のある玩具が売られるのを防ぐため、会社は品質管理を行う。作業員や機械が商品を検査し、各々が正しく作られ、完全で、安全かを確かめる。確認に通らない商品は、取り除かれ、修理され、または捨てられる。なぜこれがそれほど大切なのか。第一に、客を安全で満足に保つ。欠陥品を受け取った客は失望し、二度とその会社から買わないかもしれない。第二に、会社の評判を守る。高品質で知られる商いは信頼を得て、欠陥で知られるものは失う。良い品質管理は間違いを捕らえるだけでなく、なぜ起きたか見つけ、将来防げるようにすることでもある。品質管理は、会社の仕事と客の間に立つ入念な確認で、私たちが買うものが信頼でき安全であることを確かめる。",
-        quiz: [
-          { q: "What is quality control?", options: ["Checking products meet a standard before they reach the customer", "A way to sell broken products", "A kind of advertising"], answer: 0 },
-          { q: "What happens to products that fail the quality check?", options: ["They are removed, repaired, or thrown away", "They are always sold anyway", "They are given extra decoration"], answer: 0 },
-          { q: "Why does quality control matter for a company?", options: ["It keeps customers safe and happy and protects the company's reputation", "It makes products more dangerous", "It has no effect on customers"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1221-2",
-        title: "How Does a Bridge Stay Up?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "A bridge is a wonderful solution to a simple problem: how to cross a gap, such as a river or a valley, without going all the way around. Some bridges are so long and carry such heavy loads, like trains and lorries, that it seems almost impossible they do not collapse. So how does a bridge hold up all that weight and stay standing?\n\nThe challenge for any bridge is to deal with weight, or load. A bridge must hold up two things: its own heavy weight, and the weight of everything that crosses it. All of this weight pushes down, pulled by gravity. The job of the bridge is to carry this load safely down into strong supports and, finally, into the solid ground.\n\nEngineers have invented clever designs to do this. The simplest is the beam bridge: a flat beam resting on supports at each end, good for short distances. For longer gaps, an arch bridge is often used. Its curved shape is very strong, cleverly sending the weight outwards and down along the curve to the ground at each end.\n\nFor the very longest bridges, engineers often use a suspension bridge. Here, the road hangs from huge, strong cables, which are held up by tall towers. The cables carry the weight to the towers, which pass it down to the ground.\n\nEvery design is really a way of guiding the force of the weight safely into the ground.\n\nSo a bridge stays up by carefully carrying its load, through beams, arches, or cables, down into supports strong enough to hold it all.",
-        summaryJa: "橋はどうやって立っているのかについて。橋は単純な問題への素晴らしい解決だ。川や谷のような隙間を、ぐるりと回らずにどう渡るか。とても長く、列車やトラックのような重い荷を運ぶ橋もあり、崩れないのがほとんど不可能に思える。では橋はどうやってそのすべての重さを支え、立ち続けるのか。どの橋にとっても課題は、重さ、つまり荷重を扱うことだ。橋は二つを支えねばならない。自らの重い重さと、渡るすべてのものの重さだ。このすべての重さが、重力に引かれて下に押す。橋の仕事は、この荷重を強い支えへ、そして最後に固い地面へ安全に運び下ろすことだ。技術者はこれをする巧妙な設計を発明した。最も単純なのは桁橋、両端の支えに載る平らな桁で、短い距離に向く。より長い隙間には、しばしばアーチ橋が使われる。その曲がった形はとても強く、巧妙に重さを曲線に沿って外へ、そして両端で地面へ下ろす。最も長い橋には、技術者はしばしば吊り橋を使う。ここでは道が巨大で強いケーブルからつり下げられ、ケーブルは高い塔で支えられる。ケーブルは重さを塔へ運び、塔はそれを地面へ下ろす。どの設計も実は、重さの力を安全に地面へ導く方法だ。橋は、桁・アーチ・ケーブルを通じて荷重を注意深く運び、それをすべて支えられるほど強い支えへ下ろして立っている。",
-        quiz: [
-          { q: "What two things must a bridge hold up?", options: ["Its own weight and the weight of everything that crosses it", "Only the wind", "Nothing at all"], answer: 0 },
-          { q: "How does an arch bridge carry weight?", options: ["Its curved shape sends the weight outwards and down to the ground at each end", "It floats on water", "It pushes the weight upward"], answer: 0 },
-          { q: "In a suspension bridge, what holds up the road?", options: ["Huge strong cables held up by tall towers", "A single thin rope", "Nothing; it floats"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1221-3",
-        title: "Why Do We Have Laws?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "In every country in the world, people live under a system of laws: official rules that everyone is expected to follow. There are laws about how fast you may drive, laws against stealing, and laws about how businesses must treat their workers. We live surrounded by laws, but have you ever stopped to ask why? Why does a society need laws at all?\n\nImagine a town with no laws whatsoever. There would be no rules of the road, so driving would be terrifyingly dangerous. Nothing would stop a stronger person from simply taking a weaker person's belongings. With no agreed rules, life would be confusing, unfair, and often frightening. Laws exist to prevent this.\n\nLaws do several important jobs. First, they keep people safe, for example, by punishing violence and theft. Second, they make life fair, by setting rules that apply to everyone, rich or poor. Third, they help solve disagreements peacefully. When two people have a dispute, they can go to a court, where a judge decides the matter according to the law, instead of the two sides fighting.\n\nFor laws to work well, a few things are important. The laws should be clear, so people know what is expected. They should be fair, applying equally to everyone. And they must be enforced, usually by the police and the courts.\n\nPeople do not always agree about what the laws should be, and in many countries, citizens can work to change laws they think are wrong.\n\nSo we have laws to keep society safe, fair, and peaceful, allowing millions of people to live together in order.",
-        summaryJa: "なぜ私たちには法律があるのかについて。世界のどの国でも、人々は法律の仕組みの下で暮らす。皆が従うと期待される公式の規則だ。どれほど速く運転してよいかの法律、盗みを禁じる法律、会社が労働者をどう扱わねばならないかの法律がある。私たちは法律に囲まれて暮らすが、なぜか立ち止まって尋ねたことはあるだろうか。なぜ社会は法律を必要とするのか。法律がまったくない町を想像しよう。道の規則がないので、運転は恐ろしく危険だろう。強い者が弱い者の持ち物をただ奪うのを、何も止めない。合意された規則がなければ、暮らしは混乱し、不公平で、しばしば恐ろしい。法律はこれを防ぐために存在する。法律はいくつかの重要な仕事をする。第一に、例えば暴力や盗みを罰して、人々を安全に保つ。第二に、富める者も貧しい者も、皆に当てはまる規則を定めて、暮らしを公平にする。第三に、対立を平和に解く助けになる。二人が争うとき、両者が戦う代わりに、裁判所へ行き、裁判官が法律に従って事を決められる。法律がうまく働くには、いくつかのことが重要だ。法律は明確であるべきで、人々が何を期待されるか分かるように。公平であるべきで、皆に等しく当てはまるように。そして執行されねばならない、たいてい警察と裁判所によって。人々は法律がどうあるべきか常に一致するわけではなく、多くの国で、市民は誤りと思う法律を変えようと働ける。私たちに法律があるのは、社会を安全・公平・平和に保ち、何百万もの人が秩序の中で共に暮らせるようにするためだ。",
-        quiz: [
-          { q: "What would life be like in a town with no laws?", options: ["Confusing, unfair, and often frightening", "Perfectly safe and fair", "Exactly the same as now"], answer: 0 },
-          { q: "How do laws help solve disagreements?", options: ["People can go to a court where a judge decides according to the law", "The stronger person always wins", "Disagreements are ignored"], answer: 0 },
-          { q: "What is important for laws to work well?", options: ["They should be clear, fair, and enforced", "They should be secret", "They should apply only to the poor"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1221-4",
-        title: "Toji: Japan's Winter Solstice Customs",
-        level: "★★☆",
-        genre: "日本",
-        text: "Around the twenty-first or twenty-second of December each year comes the shortest day of the year, when the hours of daylight are fewer than on any other day. In Japan, this day is called toji, the winter solstice, and it comes with warm and comforting customs designed to carry people healthily through the cold, dark days of winter.\n\nFrom toji onwards, the days slowly begin to grow longer again, so the winter solstice has long been seen as a hopeful turning point. To mark the day and to stay healthy, Japanese people enjoy a few special traditions.\n\nOne of the most beloved is the yuzu bath. Yuzu is a small, fragrant yellow citrus fruit. On the evening of toji, many people float whole yuzu fruits in a hot bath and soak in the lovely-smelling water. This warming, scented bath is said to protect the body from catching colds and to bring good luck.\n\nAnother custom is eating kabocha, a kind of winter squash or pumpkin. Kabocha can be stored for a long time and is full of goodness, which made it a valuable, healthy food in the depths of winter, long before modern shops. Eating it on toji is believed to bring health and good fortune.\n\nTogether, these simple customs are a gentle, cosy way to face the coldest part of the year.\n\nSo toji is more than just the shortest day. It is a warm Japanese tradition of baths, good food, and hope, welcoming the slow return of the light.",
-        summaryJa: "冬至、日本の冬至の習慣について。毎年十二月二十一日か二十二日ごろ、一年で最も短い日が来る。昼の時間が他のどの日より少ない日だ。日本でこの日を冬至といい、寒く暗い冬の日々を健やかに乗り切るための、温かく心地よい習慣を伴う。冬至から後、日はまたゆっくり長くなり始めるので、冬至は長く希望に満ちた転換点と見られてきた。この日を記し、健康を保つため、日本人はいくつかの特別な伝統を楽しむ。最も愛されるものの一つが柚子湯だ。柚子は小さく香り高い黄色い柑橘だ。冬至の夕べ、多くの人が丸ごとの柚子を熱い湯に浮かべ、良い香りの水に浸かる。この温め香る湯は、体を風邪から守り、幸運をもたらすと言われる。もう一つの習慣はかぼちゃ、一種の冬の瓜を食べることだ。かぼちゃは長く蓄えられ、滋養に満ちており、現代の店のずっと前、冬の深みで貴重で健康的な食べ物だった。冬至に食べることは健康と幸運をもたらすと信じられる。この単純な習慣は共に、一年で最も寒い時期に向き合う、やさしく心地よい方法だ。冬至は単に最も短い日以上だ。湯・良い食べ物・希望の温かい日本の伝統で、光のゆっくりした戻りを迎える。",
-        quiz: [
-          { q: "What is 'toji'?", options: ["The winter solstice, the shortest day of the year", "The longest day of summer", "A kind of New Year cake"], answer: 0 },
-          { q: "What is the 'yuzu bath' custom?", options: ["Floating fragrant yuzu citrus fruits in a hot bath for health and luck", "Washing with cold water only", "Drinking yuzu juice all day"], answer: 0 },
-          { q: "Why was kabocha a valuable food in deep winter?", options: ["It can be stored a long time and is full of goodness", "It only grows in winter snow", "It is very expensive"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1221-5",
-        title: "Why Do We Have Seasons?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Each year, the world moves through a cycle of seasons: the warmth of summer, the cool of autumn, the cold of winter, and the fresh growth of spring. Many people think that the seasons happen because the Earth moves closer to or further from the sun. This is a very common idea, but it is not true. The real reason is more surprising, and it is all about a tilt.\n\nThe Earth travels in a great circle around the sun, taking one year to go all the way round. But here is the key fact: the Earth is tilted. It does not sit perfectly upright as it spins; instead, it leans over at a gentle angle.\n\nBecause of this tilt, as the Earth journeys around the sun, different parts of the planet lean towards the sun at different times of the year. When your part of the world is tilted towards the sun, its light strikes you more directly, the days are longer, and you have warm summer. Six months later, when your part is tilted away from the sun, its light is weaker and more slanted, the days are shorter, and you have cold winter.\n\nThis is also why the seasons are opposite in the north and south of the world. When it is summer in the north, it is winter in the south, and the other way around.\n\nSo we have seasons not because of our distance from the sun, but because our tilted Earth leans towards it and away from it as it travels around, sharing out the sunlight through the year.",
-        summaryJa: "なぜ季節があるのかについて。毎年、世界は季節の巡りを進む。夏の暖かさ、秋の涼しさ、冬の寒さ、そして春の新しい芽吹きだ。多くの人は、季節が起こるのは地球が太陽に近づいたり遠ざかったりするからだと思っている。これはとてもよくある考えだが、本当ではない。本当の理由はもっと意外で、すべては傾きにまつわる。地球は太陽の周りを大きな円で進み、一周するのに一年かかる。だがここが鍵となる事実だ。地球は傾いている。回りながら完全にまっすぐ立ってはおらず、ゆるやかな角度で傾いている。この傾きのため、地球が太陽の周りを旅するにつれ、惑星の異なる部分が年の異なる時に太陽の方へ傾く。あなたの住む地域が太陽の方へ傾くと、その光がより直接当たり、日が長くなり、暖かい夏になる。六か月後、あなたの地域が太陽から離れる方へ傾くと、その光は弱くより斜めになり、日が短くなり、寒い冬になる。これはまた、世界の北と南で季節が逆な理由でもある。北が夏のとき、南は冬で、その逆もしかりだ。季節があるのは、太陽からの距離のためでなく、傾いた地球が周りを旅しながら太陽の方へ、また離れる方へ傾き、一年を通じて日光を配分するからだ。",
-        quiz: [
-          { q: "What is the real reason we have seasons?", options: ["The Earth is tilted as it travels around the sun", "The Earth moves closer to and further from the sun", "The sun turns off in winter"], answer: 0 },
-          { q: "What happens when your part of the world is tilted towards the sun?", options: ["Sunlight strikes more directly, days are longer, and it is summer", "It becomes cold winter", "The sun disappears"], answer: 0 },
-          { q: "Why are the seasons opposite in the north and south?", options: ["When one half leans towards the sun, the other leans away", "The south has no sun", "They are not actually opposite"], answer: 0 }
         ]
       }
     ]
