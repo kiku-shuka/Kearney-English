@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-29",
+    passages: [
+      {
+        id: "d1229-1",
+        title: "What Is Supply and Demand?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Supply and demand is one of the most basic ideas in business and economics. It helps explain why prices go up and down. 'Demand' means how much people want to buy something. 'Supply' means how much of that thing is available to sell.\n\nWhen many people want a product but there is only a small amount available, the price usually rises. Sellers know that buyers are willing to pay more, so they can charge a higher price. For example, if a popular toy is almost sold out before a holiday, its price may go up.\n\nThe opposite is also true. When there is a lot of a product but few people want it, the price usually falls. Sellers lower the price to attract more buyers and to avoid being left with goods they cannot sell. Fruit that is in season, for instance, is often cheap because there is so much of it.\n\nPrices tend to settle at a point where supply and demand meet. At this price, the amount that sellers want to sell is close to the amount that buyers want to buy. If something changes, such as the weather, a new fashion, or a problem in a factory, supply or demand can shift, and prices move again.\n\nUnderstanding supply and demand helps shop owners, farmers, and even shoppers make better decisions. It is a simple idea, but it quietly shapes the price of almost everything we buy.",
+        summaryJa: "需要と供給は、ビジネスと経済の最も基本的な考え方の一つで、価格が上下する理由を説明します。「需要」は人々がどれだけ買いたいか、「供給」はどれだけ売りに出されているかを表します。多くの人が欲しいのに量が少ないと、価格はふつう上がります。逆に、量が多いのに欲しい人が少ないと、価格は下がります。旬の果物が安いのはその例です。価格は、売り手が売りたい量と買い手が買いたい量が近づく点に落ち着きます。天候や流行、工場の問題などで需要や供給が変われば、価格はまた動きます。需要と供給を理解すると、店主や農家、買い物客がよりよい判断をしやすくなります。",
+        quiz: [
+          { q: "What does 'demand' mean?", options: ["How much people want to buy something", "How many factories exist", "The weight of a product"], answer: 0 },
+          { q: "What usually happens to the price when many people want a product but little is available?", options: ["The price usually rises", "The price always stays the same", "The product disappears forever"], answer: 0 },
+          { q: "Where do prices tend to settle?", options: ["At a point where supply and demand meet", "At zero every time", "Only where the government decides"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1229-2",
+        title: "How Does a Refrigerator Keep Food Cold?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "A refrigerator is one of the most useful machines in our homes. It keeps food cold, which slows down the growth of the tiny living things that make food go bad. But a refrigerator does not actually 'make cold.' Instead, it moves heat from the inside to the outside.\n\nInside the walls of the refrigerator is a system of pipes filled with a special liquid. This liquid can change easily between a liquid and a gas. As it flows through the pipes inside the fridge, it takes in heat from the air and the food, and it turns into a gas. This makes the inside colder.\n\nThe gas is then pushed to the pipes at the back of the refrigerator. There, a part called the compressor squeezes the gas, and it releases the heat into the room. You can sometimes feel this warm air near the back or bottom of the machine. The liquid then returns to the inside to collect more heat, and the cycle repeats again and again.\n\nA thermostat measures the temperature inside and turns the system on and off to keep it steady. This is why you may hear a refrigerator humming, then go quiet, then start again.\n\nBecause it runs all day and night, a refrigerator uses a fair amount of electricity. Modern models are designed to use less energy, keeping our food fresh while being kinder to both our bills and the environment.",
+        summaryJa: "冷蔵庫は家庭でとても役立つ機械で、食べ物を冷やして腐敗の原因となる小さな生き物の繁殖を遅らせます。しかし冷蔵庫は「冷たさを作る」のではなく、内側の熱を外へ移しています。壁の中には特別な液体が入った管があり、この液体は液体と気体の間で変化しやすい性質を持ちます。庫内を流れるときに熱を吸収して気体になり、内部を冷やします。気体は背面の管に送られ、コンプレッサーが圧縮して熱を部屋に放出します。液体は再び内部に戻り、この循環が繰り返されます。サーモスタットが庫内の温度を測り、システムを入り切りして一定に保ちます。一日中動くため電力を使いますが、最新の機種は省エネに作られています。",
+        quiz: [
+          { q: "How does a refrigerator keep food cold?", options: ["It moves heat from the inside to the outside", "It makes new cold air from nothing", "It freezes the whole room"], answer: 0 },
+          { q: "What does the compressor do?", options: ["It squeezes the gas so it releases heat into the room", "It adds water to the food", "It measures the time"], answer: 0 },
+          { q: "What does the thermostat do?", options: ["Measures the temperature and keeps it steady", "Cleans the food", "Turns the fridge into a freezer forever"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1229-3",
+        title: "What Is Renewable Energy?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "Renewable energy is energy that comes from natural sources that do not run out. Sunlight, wind, flowing water, and heat from inside the Earth are all examples. Because these sources are replaced by nature all the time, we can use them again and again without using them up.\n\nFor most of modern history, the world has relied on coal, oil, and gas. These are called fossil fuels. They are powerful and easy to use, but they have two serious problems. First, there is only a limited amount of them, so one day they will become rare and expensive. Second, burning them releases gases that warm the planet and harm the air we breathe.\n\nRenewable energy offers a cleaner path. Solar panels turn sunlight into electricity, and large wind turbines turn moving air into power. Dams use the force of flowing water. These methods produce very little pollution once they are built.\n\nAround the world, many countries are now investing in renewable energy. Governments and companies are building wind farms and solar fields, and the cost of this technology has fallen quickly in recent years. This progress allows more homes and factories to use clean power.\n\nThere are still challenges. The sun does not always shine, and the wind does not always blow, so better ways to store energy are needed. Even so, renewable energy is growing fast, and many believe it is a key part of a safer future for the whole planet.",
+        summaryJa: "再生可能エネルギーとは、尽きることのない自然の源から得られるエネルギーで、太陽光・風・流れる水・地中の熱などがあります。自然が常に補充するため、使い切らずに何度も利用できます。これまで世界は石炭・石油・ガスといった化石燃料に頼ってきましたが、量に限りがあり、燃やすと地球を暖める気体を出して空気を汚すという問題があります。再生可能エネルギーはより清潔な道で、太陽光パネルは日光を、風車は風を電気に変え、ダムは水の力を利用します。多くの国が投資を進め、技術の費用も近年急速に下がっています。太陽や風は安定しないため蓄電の工夫が必要ですが、再生可能エネルギーは急速に広がり、より安全な未来の鍵と考えられています。",
+        quiz: [
+          { q: "What is renewable energy?", options: ["Energy from natural sources that do not run out", "Energy that can only be used once", "A type of fossil fuel"], answer: 0 },
+          { q: "What is one problem with fossil fuels?", options: ["Burning them releases gases that warm the planet", "They are completely unlimited", "They produce no energy"], answer: 0 },
+          { q: "Why is better energy storage needed for renewable energy?", options: ["Because the sun and wind are not always available", "Because sunlight is too heavy", "Because water never moves"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1229-4",
+        title: "Nengajo: Japanese New Year Postcards",
+        level: "★★☆",
+        genre: "日本",
+        text: "Nengajo are special postcards that people in Japan send to arrive on the first of January. They are a way to greet friends, family, coworkers, and others at the start of the new year. Sending nengajo is a long and much-loved tradition.\n\nOn a nengajo, people usually write a short message wishing the reader health and happiness in the coming year. Many cards show the animal of the new year, because Japan follows a cycle of twelve animals, with a different one for each year. The cards may also include a photo, a drawing, or a cheerful design.\n\nOne special feature of the post office is that if people send their nengajo during a certain period in December, the cards are saved and delivered together on New Year's Day. On the morning of the first of January, many families enjoy reading the pile of cards that arrives.\n\nNengajo often carry a lottery number printed at the bottom. In the middle of January, winning numbers are announced, and lucky people can receive small prizes. This adds a little extra fun to the tradition.\n\nIn recent years, some younger people send New Year greetings by phone message instead, and the number of paper cards has fallen. Even so, many people still enjoy writing nengajo by hand. For them, it is a warm way to stay in touch and to show they are thinking of the people who matter to them.",
+        summaryJa: "年賀状は、日本で1月1日に届くように送る特別なはがきです。新年の初めに友人や家族、同僚などへあいさつをする、長く親しまれてきた伝統です。年賀状には、相手の健康と幸せを願う短いメッセージを書くことが多く、日本は十二の動物が一年ごとに巡るため、その年の干支の動物が描かれることもあります。郵便局では、12月の一定期間に出すと、元日にまとめて配達されます。元日の朝、多くの家庭が届いたはがきの束を読むのを楽しみます。年賀状の下部には抽選番号が印刷されており、1月中頃に当選番号が発表され、当たると小さな景品がもらえます。近年は携帯電話のメッセージで済ます若い人も増えましたが、今も手書きの年賀状を楽しむ人は多くいます。",
+        quiz: [
+          { q: "When are nengajo meant to arrive?", options: ["On the first of January", "In the middle of summer", "On the sender's birthday"], answer: 0 },
+          { q: "What is often shown on a nengajo?", options: ["The animal of the new year", "A photo of the post office only", "A map of the world"], answer: 0 },
+          { q: "What extra feature do many nengajo have at the bottom?", options: ["A lottery number that can win small prizes", "A piece of candy", "A train ticket"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1229-5",
+        title: "How Do Plants Make Their Own Food?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Unlike animals, plants do not need to search for food. Instead, they make their own food using sunlight. This amazing process is called photosynthesis, and it takes place mainly in the green leaves of a plant.\n\nTo make food, a plant needs three simple things: sunlight, water, and a gas called carbon dioxide, which is found in the air. The roots take in water from the soil, and tiny holes in the leaves let in the carbon dioxide. The green colour in leaves comes from a substance called chlorophyll, which captures the energy in sunlight.\n\nUsing this energy, the plant joins the water and carbon dioxide together to make a kind of sugar. This sugar is the plant's food, giving it the energy to grow, make flowers, and produce seeds. The plant can also store some of this food for later.\n\nDuring photosynthesis, the plant releases another gas called oxygen. This is very important for us, because humans and animals need oxygen to breathe. In this way, plants and animals help each other: animals breathe out carbon dioxide, which plants use, and plants give out oxygen, which animals use.\n\nThis is one reason why forests and other green places are so valuable. They quietly produce much of the oxygen in our air and remove carbon dioxide at the same time. Every green leaf, no matter how small, is like a tiny factory working silently in the sunlight.",
+        summaryJa: "動物と違い、植物は食べ物を探しに行く必要がありません。太陽の光を使って自分で食べ物を作るからです。この驚くべき働きは光合成と呼ばれ、主に緑の葉で行われます。植物は、日光・水・空気中の二酸化炭素という気体の三つを必要とします。根が土から水を吸い、葉の小さな穴が二酸化炭素を取り込みます。葉の緑色はクロロフィル（葉緑素）という物質によるもので、日光のエネルギーを捉えます。そのエネルギーで水と二酸化炭素を結びつけて糖を作り、それが成長や花・種をつくるための食べ物になります。光合成の際に植物は酸素を出し、人や動物はそれを呼吸に使います。こうして植物と動物は互いに支え合っており、森などの緑はとても貴重です。",
+        quiz: [
+          { q: "What is the process of plants making their own food called?", options: ["Photosynthesis", "Digestion", "Evaporation"], answer: 0 },
+          { q: "What three things does a plant need to make food?", options: ["Sunlight, water, and carbon dioxide", "Sand, salt, and ice", "Meat, milk, and bread"], answer: 0 },
+          { q: "What gas do plants release that animals need to breathe?", options: ["Oxygen", "Smoke", "Helium"], answer: 0 }
+        ]
+      }
+    ]
+  },
+    {
     date: "2026-12-28",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What surprising fact about light helps explain rainbows?", options: ["White sunlight is actually made of all the colours mixed together", "Light has no colours at all", "Light is a kind of water"], answer: 0 },
           { q: "What separates the colours to make a rainbow?", options: ["Water droplets, which bend the light as it passes through them", "A painter in the sky", "The wind"], answer: 0 },
           { q: "Why do the colours spread apart inside a raindrop?", options: ["Different colours bend by slightly different amounts", "They are pushed by the rain", "They are the same colour really"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-22",
-    passages: [
-      {
-        id: "d1222-1",
-        title: "What Does a Manager Do?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "In most companies, you will find people called managers. We know they are important, and often they are paid more than other workers, but what exactly do they do all day? A manager may not be the one who actually builds the product or serves the customer, so what is their real job?\n\nThe simplest answer is that a manager's job is to get good results through a team of people. A manager is responsible not just for their own work, but for the work of a whole group. To do this well, a good manager does several things.\n\nFirst, a manager plans. They decide what the team needs to achieve and work out the steps to get there. They set clear goals so that everyone knows where they are heading.\n\nSecond, a manager organises. They decide who will do what, making sure the right tasks are given to the right people, and that the team has the tools and time it needs.\n\nThird, a manager supports and guides the team. They help when someone is stuck, answer questions, remove problems that are blocking progress, and encourage people to do their best.\n\nFinally, a manager checks how things are going. They follow the team's progress, notice problems early, and make changes when needed to keep everything on track.\n\nA good manager makes the whole team work better, while a poor one can hold it back.\n\nSo a manager does not usually do the main work themselves. Instead, they plan, organise, support, and guide, helping a group of people achieve far more together.",
-        summaryJa: "管理職（マネージャー）は何をするのかについて。ほとんどの会社に、マネージャーと呼ばれる人がいる。重要だと知っており、しばしば他の労働者より多く払われるが、一日中正確に何をしているのか。マネージャーは実際に商品を作ったり客に接したりする人ではないかもしれない。では本当の仕事は何か。最も単純な答えは、マネージャーの仕事は人々のチームを通じて良い成果を上げることだ。マネージャーは自分の仕事だけでなく、集団全体の仕事に責任を負う。これをうまくやるため、良いマネージャーはいくつかのことをする。第一に、計画する。チームが何を達成する必要があるか決め、そこへ至る手順を練る。皆がどこへ向かうか分かるよう、明確な目標を定める。第二に、組織する。誰が何をするか決め、適切な仕事が適切な人に与えられ、チームが必要な道具と時間を持つようにする。第三に、チームを支え導く。誰かが行き詰まれば助け、質問に答え、進行を妨げる問題を取り除き、最善を尽くすよう励ます。最後に、物事の進み具合を確認する。チームの進捗を追い、問題を早く気づき、すべてを軌道に保つため必要なとき変更する。良いマネージャーはチーム全体をより良く働かせ、劣ったマネージャーはそれを妨げうる。マネージャーはたいてい主な仕事を自分ではしない。代わりに、計画し、組織し、支え、導き、人々の集団が共にはるかに多くを達成する助けになる。",
-        quiz: [
-          { q: "What is the simplest description of a manager's job?", options: ["To get good results through a team of people", "To do all the work completely alone", "To avoid the team entirely"], answer: 0 },
-          { q: "What does it mean that a manager 'organises'?", options: ["They decide who does what and make sure the team has what it needs", "They make the work secret", "They do nothing"], answer: 0 },
-          { q: "How does a good manager 'check how things are going'?", options: ["Following progress, noticing problems early, and making changes to stay on track", "Ignoring all problems", "Never looking at the work"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1222-2",
-        title: "How Does a Flush Toilet Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "The flush toilet is one of the most important inventions for public health in history, yet we use it every day without a second thought. With a single push of a handle, water rushes in, everything is swept away, and the bowl refills itself, ready for next time. It seems simple, but a surprisingly clever piece of design is hidden inside.\n\nThe secret of the toilet is a special curved pipe, shaped like a letter S or U, hidden just behind or below the bowl. This bend is the key to everything. Normally, this curved pipe holds a small amount of water, which sits in the bend and acts as a seal. This water seal is very important: it blocks unpleasant smells and gases from coming back up out of the pipes into the room.\n\nWhen you flush, a large amount of water is released quickly into the bowl. This sudden rush of water fills the curved pipe completely, with no air gaps. When the bend fills entirely with water, something clever happens: it creates a powerful pulling effect called a siphon, which sucks the contents of the bowl up and over the bend, and away down the pipe.\n\nOnce everything has been pulled through and the water runs low, air enters the bend again, the siphon stops, and the pulling ends. Fresh water then slowly refills the bowl, restoring the water seal, ready for next time.\n\nSo a flush toilet works thanks to a clever curved pipe and the power of a siphon, quietly keeping our homes clean and healthy.",
-        summaryJa: "水洗トイレはどう働くのかについて。水洗トイレは歴史上、公衆衛生のための最も重要な発明の一つだが、私たちは毎日何も考えず使う。取っ手を一度押すだけで、水が流れ込み、すべてが押し流され、便器がひとりでに満ち直し、次の用意が整う。単純に見えるが、意外に巧妙な設計が中に隠れている。トイレの秘密は、便器のすぐ後ろか下に隠れた、S字やU字の形をした特別な曲がった管だ。この曲がりがすべての鍵だ。普段、この曲がった管は少量の水を保ち、水は曲がりにたまって封をする働きをする。この水の封はとても重要だ。不快な匂いや気体が管から部屋へ戻ってくるのを遮る。流すと、大量の水が素早く便器に放たれる。この急な水の流れが曲がった管を、空気の隙間なく完全に満たす。曲がりが水で完全に満ちると、巧妙なことが起こる。サイフォンという強力な引く効果を生み、便器の中身を曲がりの上へ吸い上げ、管の下へ去らせる。すべてが引き抜かれ水が少なくなると、再び空気が曲がりに入り、サイフォンは止まり、引くのが終わる。それから新しい水がゆっくり便器を満たし直し、水の封を戻し、次の用意が整う。水洗トイレは、巧妙な曲がった管とサイフォンの力のおかげで働き、静かに家を清潔で健康に保つ。",
-        quiz: [
-          { q: "What is the secret of the toilet?", options: ["A special curved pipe, shaped like an S or U, behind or below the bowl", "A hidden electric motor", "A large magnet"], answer: 0 },
-          { q: "Why is the small amount of water sitting in the bend important?", options: ["It acts as a seal that blocks unpleasant smells and gases", "It makes the toilet heavier", "It has no purpose"], answer: 0 },
-          { q: "What happens when the bend fills completely with water during a flush?", options: ["It creates a siphon that sucks the contents up and over the bend", "It freezes solid", "Nothing happens at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1222-3",
-        title: "What Is a Census?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "How many people live in your country? How many children will need school places next year, and how many older people will need care? To run a country well, a government needs to know facts like these about its people. To gather them, countries carry out a huge and important count called a census.\n\nA census is an official count of all the people living in a country, usually carried out every few years, often every ten. But it is much more than just counting heads. During a census, the government also collects useful information about people, such as their age, their job, the size of their family, and where they live. To do this, households are usually asked to fill in a form with questions about everyone living there.\n\nWhy go to all this effort? The answer is planning. A government cannot plan well if it is guessing. By knowing how many people live in each area, and who they are, the government can make much better decisions. If a census shows that many young families live in one town, the government knows to build more schools there. If another area has many elderly people, more hospitals and care may be needed.\n\nThe information also helps decide how money and services should be shared out fairly across the country.\n\nA census is a big and expensive task, but the knowledge it provides is extremely valuable.\n\nSo a census is how a country takes a careful picture of its people, giving a government the facts it needs to plan wisely for everyone's future.",
-        summaryJa: "国勢調査（センサス）とは何かについて。あなたの国には何人住んでいるか。来年、何人の子どもが学校の席を必要とし、何人の高齢者が世話を必要とするか。国をうまく運営するには、政府は人々についてこうした事実を知る必要がある。それを集めるため、国々はセンサスと呼ばれる大きく重要な数え上げを行う。センサスとは、国に住むすべての人の公式の数え上げで、たいてい数年ごと、しばしば十年ごとに行われる。だが単に頭数を数える以上のものだ。センサスの間、政府は人々についての役立つ情報、例えば年齢・仕事・家族の人数・住む場所も集める。そのため、世帯はたいてい、そこに住む全員についての質問のある用紙に記入するよう求められる。なぜこれほどの労力をかけるのか。答えは計画だ。政府は当て推量では、うまく計画できない。各地域に何人住み、どんな人かを知ることで、政府はずっと良い決定ができる。センサスが、ある町に多くの若い家族が住むと示せば、政府はそこにもっと学校を建てるべきと分かる。別の地域に高齢者が多ければ、もっと病院や世話が必要かもしれない。この情報は、お金やサービスを国中で公平に配分する決定の助けにもなる。センサスは大きく費用のかかる務めだが、与える知識はきわめて価値がある。センサスは、国が人々の入念な姿を捉える方法で、政府に皆の未来のため賢く計画するのに必要な事実を与える。",
-        quiz: [
-          { q: "What is a census?", options: ["An official count of all the people living in a country", "A list of all the shops", "A type of national holiday"], answer: 0 },
-          { q: "Besides counting people, what information does a census collect?", options: ["Facts like age, job, family size, and where people live", "Only people's favourite colours", "Nothing else"], answer: 0 },
-          { q: "Why is census information so useful to a government?", options: ["It helps the government plan services like schools and hospitals wisely", "It is used only for decoration", "It makes planning impossible"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1222-4",
-        title: "Hanko: The Japanese Name Seal",
-        level: "★★☆",
-        genre: "日本",
-        text: "In most of the world, when you need to approve an important document, you sign your name with a pen. In Japan, however, there is another traditional way to make something official: pressing a personal stamp, carrying your name, onto the paper in red ink. This name stamp is called a hanko, and for a long time it has played the role that a signature plays elsewhere.\n\nA hanko is a small stick, often round, usually made of wood, stone, or plastic. On the flat end, the owner's name is carved in raised characters. To use it, the owner presses this end onto a small pad of red ink, and then onto the document, leaving a neat red print of their name. This red mark acts as proof that the person agrees to, or has checked, the document.\n\nHanko come in different types for different levels of importance. People use a simple, everyday hanko for small matters, such as receiving a parcel. For very important documents, such as buying a house, a person uses a special, officially registered hanko, which is carefully protected.\n\nBecause a hanko can stand for a person's agreement, owners must keep it safe, just as they would protect a key or a password.\n\nIn recent years, Japan has begun using signatures and digital methods more, especially for business, so the hanko is used a little less than before. Yet it remains an important and traditional part of life.\n\nSo a hanko is Japan's personal name stamp, a small carved seal that, pressed in red ink, carries the weight of a signature.",
-        summaryJa: "判子（はんこ）、日本の名前の印章について。世界の多くで、重要な文書を承認する必要があるとき、ペンで名前を署名する。だが日本では、何かを公式にするもう一つの伝統的な方法がある。自分の名前を持つ個人の印を、赤い朱肉で紙に押すことだ。この名前の印を判子といい、長い間、他の場所で署名が果たす役割を果たしてきた。判子は小さな棒で、しばしば丸く、たいてい木・石・樹脂でできている。平らな端に、持ち主の名前が浮き出た文字で彫られている。使うには、持ち主はこの端を小さな赤い朱肉の台に押し、それから文書に押し、名前のきれいな赤い印を残す。この赤い印は、その人が文書に同意した、または確認した証として働く。判子は重要度の違いに応じて異なる種類がある。人々は、小包を受け取るなど小さな事には単純で日常的な判子を使う。家を買うなどとても重要な文書には、公式に登録された特別な判子を使い、これは注意深く守られる。判子は人の同意を表しうるので、持ち主は鍵やパスワードを守るのと同じように、それを安全に保たねばならない。近年、日本は特に商いで、署名やデジタルの方法をより多く使い始め、判子は以前より少し使われなくなった。だが暮らしの重要で伝統的な部分であり続ける。判子は日本の個人の名前の印で、赤い朱肉で押され、署名の重みを帯びる小さく彫られた印章だ。",
-        quiz: [
-          { q: "What is a hanko?", options: ["A personal stamp carrying your name, pressed in red ink to make something official", "A kind of pen", "A type of food"], answer: 0 },
-          { q: "What does the red print of a hanko act as?", options: ["Proof that the person agrees to or has checked the document", "A decoration with no meaning", "A warning sign"], answer: 0 },
-          { q: "Why must owners keep an important hanko safe?", options: ["Because it can stand for the person's agreement, like a key or password", "Because it is made of gold", "Because it is very heavy"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1222-5",
-        title: "How Do Volcanoes Erupt?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "A volcano erupting is one of the most powerful and dramatic sights in all of nature. Glowing rivers of liquid rock pour down, while great clouds of ash shoot high into the sky. A volcano can seem like an angry mountain. But what is really happening deep inside the Earth to cause such an explosion?\n\nThe story begins far below the ground. Deep inside our planet, it is incredibly hot, hot enough to melt rock. This melted, liquid rock is called magma. Because this hot magma is lighter than the solid rock around it, it slowly rises upwards, collecting in large pools beneath the surface.\n\nAs more and more magma gathers, pressure builds up, rather like the pressure inside a fizzy drink that has been shaken. The magma also contains gases, which add to this pressure. The Earth's surface holds the magma down, but only up to a point.\n\nWhen the pressure becomes too great, the magma forces its way up through a weak point or crack in the Earth's surface, and the volcano erupts. The magma bursts out, and once it reaches the surface, we give it a new name: lava. Along with the lava, a volcano often throws out ash, rock, and gases.\n\nAfter the eruption, the pressure is released, and the volcano grows quiet again, sometimes for many years.\n\nSo a volcano erupts when hot, melted rock and gas, trapped under great pressure deep in the Earth, finally burst out through the surface, a dramatic reminder of the powerful heat hidden beneath our feet.",
-        summaryJa: "火山はどう噴火するのかについて。火山の噴火は、自然すべての中で最も強力で劇的な光景の一つだ。輝く液体の岩の川が流れ下り、灰の大きな雲が空高く噴き上がる。火山は怒った山のように見えうる。だがそんな爆発を起こすため、地球の奥深くで実際何が起きているのか。物語は地面のはるか下で始まる。私たちの惑星の奥深くは、信じがたく熱く、岩を溶かすほど熱い。この溶けた液体の岩をマグマという。この熱いマグマは周りの固い岩より軽いので、ゆっくり上へ上り、地表の下の大きな溜まりに集まる。ますます多くのマグマが集まるにつれ、圧力が高まる。振られた炭酸飲料の中の圧力のように。マグマは気体も含み、この圧力を加える。地球の表面はマグマを押さえるが、ある点までだ。圧力が大きくなりすぎると、マグマは地表の弱い点や割れ目を通って無理に上り、火山が噴火する。マグマが噴き出し、表面に達すると、新しい名を与える。溶岩だ。溶岩とともに、火山はしばしば灰・岩・気体を噴き出す。噴火の後、圧力が解放され、火山は再び静かになる、時には何年も。火山が噴火するのは、地球の奥深くで大きな圧力の下に閉じ込められた熱く溶けた岩と気体が、ついに表面を通って噴き出すときだ。足下に隠れた強力な熱の劇的な思い出させだ。",
-        quiz: [
-          { q: "What is magma?", options: ["Melted, liquid rock deep inside the Earth", "A kind of cold water", "A type of cloud"], answer: 0 },
-          { q: "Why does magma slowly rise upwards?", options: ["It is lighter than the solid rock around it", "It is pushed down by wind", "It is colder than the surface"], answer: 0 },
-          { q: "What do we call magma once it reaches the surface?", options: ["Lava", "Ice", "Sand"], answer: 0 }
         ]
       }
     ]
