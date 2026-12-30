@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-30",
+    passages: [
+      {
+        id: "d1230-1",
+        title: "Why Do Companies Advertise?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Advertising is everywhere. We see it on television, on websites, on posters in the street, and even on the clothes we wear. But why do companies spend so much money on advertising?\n\nThe main reason is simple: companies want people to know about their products. A business may make an excellent product, but if no one has heard of it, no one will buy it. Advertising tells people that the product exists, explains what it does, and tries to make it look attractive.\n\nAdvertising also helps a company stand out from others. Many businesses sell similar things, such as shoes, phones, or drinks. Through clever advertising, a company tries to show why its own product is special, perhaps because it is cheaper, stronger, or more stylish than the rest.\n\nAnother goal is to build trust and memory. When people see the same name many times, they start to feel that they know the company. Later, in a shop, they may choose the brand they remember rather than one they have never seen.\n\nOf course, advertising can sometimes make products seem better than they really are. Wise shoppers learn to think carefully and not believe every claim. Still, when it is honest, advertising gives useful information and helps people find what they need.\n\nFor companies, good advertising can mean the difference between success and failure. It is one of the most important tools a business has to reach its customers.",
+        summaryJa: "広告はどこにでもあります。テレビやウェブサイト、街のポスター、さらには着る服にまで見られます。会社が広告に多くのお金をかける主な理由は単純で、人々に自社の製品を知ってもらいたいからです。よい製品でも、知られていなければ買ってもらえません。広告は製品の存在や働きを伝え、魅力的に見せようとします。また、似た商品を売る会社が多い中で、自社製品の特別さ（安い・丈夫・おしゃれなど）を示して目立たせる役割もあります。同じ名前を何度も見ると親しみがわき、店で見覚えのあるブランドを選びやすくなります。広告は実際より良く見せることもあるため、賢い買い物客は慎重に考えます。正直な広告は役立つ情報を与え、会社にとって顧客に届く大切な手段です。",
+        quiz: [
+          { q: "What is the main reason companies advertise?", options: ["To let people know about their products", "To hide their products", "To pay more taxes"], answer: 0 },
+          { q: "How does advertising help a company stand out?", options: ["By showing why its product is special", "By copying every other company exactly", "By closing its shops"], answer: 0 },
+          { q: "What do wise shoppers do about advertising?", options: ["Believe every single claim", "Think carefully and not believe every claim", "Never buy anything at all"], answer: 1 }
+        ]
+      },
+      {
+        id: "d1230-2",
+        title: "How Does GPS Find Your Location?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "When a map on your phone shows a small dot and says 'you are here,' it is using a system called GPS. GPS stands for Global Positioning System, and it helps people find their location almost anywhere on Earth.\n\nGPS works with a group of satellites that travel around the Earth high above us. These satellites constantly send out radio signals. Each signal includes the exact time it was sent and where the satellite is. Your phone, car, or watch has a small receiver that listens for these signals.\n\nTo find your position, your device needs signals from several satellites at once. By measuring how long each signal took to arrive, the device can work out how far away each satellite is. When it combines the distances from several satellites, it can calculate exactly where you are standing. This can be accurate to just a few metres.\n\nGPS is used for many things. Drivers use it to follow roads, ships and planes use it to travel safely, and farmers use it to guide their machines. Many apps also use GPS to show nearby shops or to track a running route.\n\nOne interesting fact is that GPS was first built for the military, but today anyone with a phone can use it for free. Because it quietly works in the background, many people rarely think about the satellites far above them that make it all possible.",
+        summaryJa: "地図アプリが「現在地」を小さな点で示すとき、GPSという仕組みが使われています。GPSは全地球測位システムの略で、地球上のほぼどこでも位置を知るのに役立ちます。GPSは地球の上空を回る複数の衛星を使います。衛星は、送った正確な時刻と自分の位置を含む電波を絶えず発信します。スマホや車、時計の中の小さな受信機がこの信号を受け取ります。位置を求めるには同時に複数の衛星からの信号が必要で、信号が届くまでの時間から各衛星までの距離を計算し、それらを組み合わせて現在地を数メートルの精度で割り出します。GPSは運転や船・飛行機の航行、農業機械の誘導などに使われます。もとは軍事用でしたが、今は誰でも無料で使えます。",
+        quiz: [
+          { q: "What does GPS use to help find your location?", options: ["Satellites that send radio signals", "Underground cables only", "Printed paper maps"], answer: 0 },
+          { q: "How does a device work out how far away a satellite is?", options: ["By measuring how long the signal took to arrive", "By weighing the satellite", "By counting the stars"], answer: 0 },
+          { q: "What is one interesting fact about GPS?", options: ["It was first built for the military", "It only works at night", "It needs no satellites"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1230-3",
+        title: "Why Are There So Many Languages in the World?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "There are thousands of languages spoken around the world today. Some, like English, Chinese, and Spanish, are used by hundreds of millions of people. Others are spoken by only a few hundred people in a single village. Why does the world have so many different languages?\n\nThe main reason is history and distance. Long ago, groups of people lived far apart, separated by mountains, seas, or deserts. With little contact between them, each group slowly developed its own way of speaking. Over many centuries, small changes added up, and separate languages were born. This is similar to how a single large family can spread out and change over generations.\n\nLanguages also carry culture. A language holds a people's stories, songs, jokes, and ways of thinking. When you learn a language, you also learn something about how its speakers see the world. For this reason, many communities feel proud of their language and work hard to keep it alive.\n\nSadly, many languages are now in danger. When young people move to cities and use a more common language for school and work, smaller languages can slowly disappear. Experts say that a language dies somewhere in the world every few weeks.\n\nSome people are now trying to protect these languages by recording them, teaching them to children, and writing them down. They believe that every language is a treasure, carrying knowledge and history that cannot be replaced once it is gone.",
+        summaryJa: "今日、世界では何千もの言語が話されています。英語・中国語・スペイン語のように数億人が使うものもあれば、一つの村で数百人しか話さないものもあります。言語がこれほど多い主な理由は、歴史と距離です。昔、人々の集団は山や海、砂漠で隔てられて遠く離れて暮らし、互いの接触が少ないまま、それぞれ独自の話し方を少しずつ発達させました。長い年月で小さな変化が積み重なり、別々の言語が生まれました。言語は文化も担い、物語や歌、考え方を宿します。しかし今、多くの言語が危機にあります。若者が都市へ移り、より一般的な言語を使うようになると、小さな言語は消えていくことがあります。専門家は、言語を記録し子どもに教えて守ろうとしています。",
+        quiz: [
+          { q: "What is the main reason the world has so many languages?", options: ["History and distance between groups of people", "A single government rule", "Because languages were invented last year"], answer: 0 },
+          { q: "Besides communication, what else does a language carry?", options: ["A people's stories, songs, and ways of thinking", "Only numbers", "Nothing important"], answer: 0 },
+          { q: "Why are many smaller languages now in danger?", options: ["Young people often move to cities and use a more common language", "They are spoken too loudly", "They have too many words"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1230-4",
+        title: "Otoshidama: New Year Money for Children",
+        level: "★★☆",
+        genre: "日本",
+        text: "Otoshidama is a happy New Year tradition in Japan that children look forward to every year. It is money given to children by their parents, grandparents, and other relatives during the New Year holiday.\n\nThe money is placed inside a small, decorated envelope called a pochibukuro. These envelopes often have cute pictures, such as the animal of the new year or a cheerful design. Receiving several of these envelopes is one of the most exciting parts of the New Year for many children.\n\nThe amount of money depends on the child's age and the family. Younger children usually receive a small amount, while older children may receive more. In many families, parents help younger children keep the money safe, or encourage them to save part of it rather than spend it all at once.\n\nThe tradition has a long history. Long ago, people gave small round rice cakes called mochi as a New Year gift, rather than money. Over time, the custom changed, and today money is the most common form.\n\nFor children, otoshidama is a chance to buy something they have wanted, such as a toy, a game, or a book. For adults, giving otoshidama is a way to show love and to wish the young ones a happy and healthy year. It is a small tradition, but it brings a warm feeling of family and generosity at the start of the year.",
+        summaryJa: "お年玉は、日本で子どもたちが毎年楽しみにしている新年の習慣で、正月に親や祖父母、親戚から子どもへ渡されるお金です。お金は「ぽち袋」という小さな飾りのついた袋に入れられ、その年の干支やかわいい絵が描かれていることが多いです。金額は子どもの年齢や家庭によって異なり、年少の子は少なめ、年長の子は多めにもらうのが一般的です。親が小さな子のお金を預かったり、一部を貯金するよう勧めたりする家庭も多くあります。昔はお金ではなく餅を贈っていましたが、やがてお金が一般的になりました。子どもにとっては欲しかった物を買う機会であり、大人にとっては愛情を示し健やかな一年を願う手段です。",
+        quiz: [
+          { q: "What is otoshidama?", options: ["New Year money given to children", "A type of winter sport", "A New Year song"], answer: 0 },
+          { q: "What is the small envelope called?", options: ["Pochibukuro", "A passport", "A nengajo"], answer: 0 },
+          { q: "What did people give long ago instead of money?", options: ["Mochi, small round rice cakes", "Cars", "Gold rings"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1230-5",
+        title: "Why Is the Sky Blue?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "If you look up on a clear day, the sky is a beautiful blue. But the air itself has no colour, so why does the sky look blue? The answer is hidden in sunlight and the way it travels through the air.\n\nSunlight looks white, but it is actually made of many colours mixed together. We can see these colours when sunlight passes through rain and makes a rainbow. Each colour travels as a wave, and the waves are different sizes. Blue light travels in short waves, while red light travels in longer waves.\n\nAs sunlight enters the air above us, it hits the tiny gases that make up our atmosphere. The short blue waves bump into these gases much more easily than the longer waves. This causes the blue light to scatter, which means it bounces in all directions across the whole sky. When you look up, you see this scattered blue light coming from everywhere above you.\n\nThis also explains why sunsets are red and orange. In the evening, the sunlight must travel through much more air to reach your eyes. By then, most of the blue light has scattered away, leaving the warm red and orange colours to shine through.\n\nSo the next time you enjoy a blue sky or a red sunset, remember that you are really watching sunlight and air play together in a quiet, everyday wonder.",
+        summaryJa: "晴れた日に見上げると、空は美しい青色です。しかし空気そのものには色がないのに、なぜ空は青く見えるのでしょうか。その答えは、日光と、それが空気の中を進む様子に隠れています。日光は白く見えますが、実は多くの色が混ざってできています。雨を通ると虹になって色が見えます。各色は波として進み、波の大きさが違います。青い光は短い波、赤い光は長い波で進みます。日光が空気に入ると、大気を作る小さな気体にぶつかり、短い青の波の方がぶつかりやすく四方八方に散らばります。見上げると、この散らばった青い光が空全体から見えるのです。夕焼けが赤いのは、夕方は光がより多くの空気を通るため青い光が散ってしまい、赤やオレンジが残るからです。",
+        quiz: [
+          { q: "Why does the sky look blue?", options: ["Blue light scatters across the sky more than other colours", "The air is painted blue", "The sun is blue"], answer: 0 },
+          { q: "How does blue light travel compared to red light?", options: ["In shorter waves", "In exactly the same waves", "It does not travel at all"], answer: 0 },
+          { q: "Why are sunsets red and orange?", options: ["Sunlight travels through more air, so most blue light has scattered away", "The sun turns off", "Red paint falls from the sky"], answer: 0 }
+        ]
+      }
+    ]
+  },
+    {
     date: "2026-12-29",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Which muscle is involved in hiccups?", options: ["The diaphragm, which helps you breathe", "The heart", "A muscle in the foot"], answer: 0 },
           { q: "What makes the famous 'hic!' sound?", options: ["A flap at the top of the throat snapping shut to stop the rushing air", "The lungs exploding", "The stomach growling"], answer: 0 },
           { q: "What often causes the diaphragm to jerk?", options: ["Eating or drinking too quickly, swallowing air, or sudden excitement", "Sleeping for eight hours", "Sitting very still"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-23",
-    passages: [
-      {
-        id: "d1223-1",
-        title: "What Is an Entrepreneur?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Many of the companies we use every day, from small cafés to giant technology firms, began in the same way: with one person who had an idea and the courage to try it. That person is called an entrepreneur. An entrepreneur is someone who starts a new business, taking a risk in the hope of turning an idea into reality.\n\nWhat makes an entrepreneur different from an ordinary worker? Most workers are given a job by a company and are paid a regular wage. An entrepreneur, by contrast, creates the business itself. They spot a need or an opportunity, perhaps a product that does not yet exist, or a better way of doing something, and then they build a company to provide it.\n\nBeing an entrepreneur takes several qualities. It takes creativity, to come up with a good idea. It takes courage, because starting a business is risky: the entrepreneur may invest their own money and time, with no guarantee of success. And it takes determination, because new businesses often face many problems and early failures before they succeed.\n\nThe rewards can be great. A successful entrepreneur can build something they are proud of, be their own boss, create jobs for others, and sometimes earn a lot of money. But many new businesses do fail, so the risk is real.\n\nEntrepreneurs are very important for the world, because they bring new ideas, products, and jobs into the economy.\n\nSo an entrepreneur is a person who turns an idea into a business, bravely taking a risk to create something new.",
-        summaryJa: "起業家とは何かについて。私たちが毎日使う多くの会社は、小さな喫茶店から巨大な技術企業まで、同じように始まった。考えと、それを試す勇気を持った一人の人からだ。その人を起業家という。起業家とは、考えを現実に変えることを望んで危険を取り、新しい商いを始める人だ。何が起業家を普通の労働者と違えるのか。ほとんどの労働者は会社から仕事を与えられ、定期的な給料を払われる。対して起業家は、商いそのものを作り出す。必要や好機、おそらくまだ存在しない商品や、何かのより良いやり方を見つけ、それからそれを提供する会社を築く。起業家であることはいくつかの資質を要する。良い考えを思いつく創造性が要る。勇気が要る。商いを始めるのは危険だからだ。起業家は成功の保証なしに自分のお金と時間を投じるかもしれない。そして決意が要る。新しい商いは成功する前に、しばしば多くの問題や早い失敗に直面するからだ。報酬は大きくなりうる。成功した起業家は、誇れる何かを築き、自分の主人になり、他の人に仕事を作り、時には多くのお金を稼げる。だが多くの新しい商いは失敗するので、危険は本物だ。起業家は、新しい考え・商品・仕事を経済にもたらすので、世界にとってとても重要だ。起業家は、考えを商いに変える人で、新しい何かを作るため勇敢に危険を取る。",
-        quiz: [
-          { q: "What is an entrepreneur?", options: ["Someone who starts a new business, taking a risk to turn an idea into reality", "A worker who is given a job and a regular wage", "A person who never takes any risks"], answer: 0 },
-          { q: "What is one quality being an entrepreneur takes?", options: ["Courage, because starting a business is risky", "A dislike of all new ideas", "A promise of guaranteed success"], answer: 0 },
-          { q: "Why are entrepreneurs important for the world?", options: ["They bring new ideas, products, and jobs into the economy", "They stop all new businesses", "They remove jobs from the economy"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1223-2",
-        title: "How Does a Toaster Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "Few kitchen machines are as simple and satisfying as the toaster. You drop in a slice of bread, push down the lever, and a short time later, warm, golden toast pops up, ready to eat. But what is happening inside that little metal box to turn soft bread into crisp toast?\n\nThe secret of the toaster is turning electricity into heat. Inside the toaster, you can often see rows of wires that glow bright orange when it is working. These are special heating wires. They are made of a particular metal that does not carry electricity easily. When electricity is forced through this metal, the metal resists it, and this resistance makes the wires become extremely hot, so hot that they glow and give off heat.\n\nThis heat is what toasts the bread. As the bread sits between the glowing wires, the heat slowly dries and cooks its surface, turning it brown and crisp. This browning is what gives toast its lovely colour, smell, and taste.\n\nA toaster also needs to know when to stop. Most toasters have a simple timer. When you push the lever down, it starts the timer and holds the bread in place. After the chosen time, the timer switches off the heat and releases the bread, which pops up with the help of a spring. A dial lets you choose a longer or shorter time, for lighter or darker toast.\n\nSo a toaster works by using electricity to make wires glow hot, gently cooking the bread, then popping it up at just the right moment.",
-        summaryJa: "トースターはどう働くのかについて。トースターほど単純で満足のいく台所の機械は少ない。パンを一切れ入れ、取っ手を押し下げると、少し後に、温かく黄金色のトーストが跳び上がり、食べる用意が整う。だが柔らかいパンをカリッとしたトーストに変えるため、あの小さな金属の箱の中では何が起きているのか。トースターの秘密は、電気を熱に変えることだ。トースターの中に、働いているとき明るい橙色に光る線の列がよく見える。これが特別な発熱線だ。電気を容易には通さない特定の金属でできている。電気がこの金属を無理に通されると、金属はそれに抵抗し、この抵抗が線を非常に熱くする。光って熱を放つほど熱く。この熱がパンをトーストする。パンが光る線の間にあると、熱がゆっくりその表面を乾かし焼き、茶色くカリッとさせる。この茶色づきが、トーストに素敵な色・匂い・味を与える。トースターはいつ止めるか知る必要もある。ほとんどのトースターには単純なタイマーがある。取っ手を押し下げると、タイマーが始まり、パンをその場に保つ。選んだ時間の後、タイマーが熱を切り、パンを放し、ばねの助けで跳び上がる。ダイヤルで、より薄いか濃いトーストのため、より長いか短い時間を選べる。トースターは、電気で線を熱く光らせ、パンをやさしく焼き、ちょうど良い瞬間に跳び上げて働く。",
-        quiz: [
-          { q: "What makes the toaster's heating wires become so hot?", options: ["The metal resists the electricity forced through it, creating heat", "They are filled with hot water", "They are heated by sunlight"], answer: 0 },
-          { q: "What toasts the bread?", options: ["The heat given off by the glowing wires", "A hidden flame of gas", "Cold air blown over it"], answer: 0 },
-          { q: "How does a toaster know when to stop?", options: ["A timer switches off the heat and releases the bread after the chosen time", "It never stops by itself", "It listens for a sound"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1223-3",
-        title: "What Is Tourism and Why Does It Matter?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Every year, hundreds of millions of people travel away from their homes to visit other places, often in other countries. They go to see famous sights, enjoy beautiful beaches, taste new foods, or simply to relax and explore. This huge global activity of people travelling for pleasure is called tourism, and it is one of the largest and most important activities in the world.\n\nTourism matters for several big reasons. The first is money. When tourists visit a place, they spend money on hotels, restaurants, transport, shops, and attractions. This spending creates many jobs for local people and brings wealth into the area. For some towns, regions, and even whole countries, tourism is one of the most important parts of their economy.\n\nThe second reason is cultural. When people travel to a different country, they meet people whose language, food, and customs are different from their own. This helps people from all over the world understand and appreciate one another. In this way, tourism can build friendship and understanding between cultures.\n\nHowever, tourism also brings challenges. Very large numbers of visitors can crowd popular places, raise prices for local people, and sometimes harm the environment or damage precious old sites. Because of this, many places now try to manage tourism carefully, welcoming visitors while protecting what makes the place special.\n\nSo tourism is the great worldwide movement of people travelling to enjoy other places. It brings money, jobs, and understanding between cultures, as long as it is managed with care for the places and people who host it.",
-        summaryJa: "観光とは何か、なぜ大切なのかについて。毎年、何億もの人が家を離れて他の場所、しばしば他の国を訪ねる。有名な名所を見に、美しい浜辺を楽しみに、新しい食べ物を味わいに、あるいは単にくつろぎ探検しに行く。この、人々が楽しみのために旅する巨大な世界的活動を観光といい、世界で最も大きく重要な活動の一つだ。観光はいくつかの大きな理由で大切だ。第一はお金だ。観光客が場所を訪ねると、ホテル・飲食店・交通・店・名所にお金を使う。この支出は地元の人に多くの仕事を作り、その地域に富をもたらす。ある町・地域・国全体にとって、観光は経済の最も重要な部分の一つだ。第二の理由は文化だ。人々が異なる国へ旅すると、言語・食・習慣が自分と異なる人に出会う。これは世界中の人が互いを理解し尊重する助けになる。こうして観光は文化の間に友情と理解を築きうる。だが観光は課題ももたらす。非常に多数の訪問者は人気の場所を混雑させ、地元の人のために値を上げ、時に環境を害したり貴重な古い遺跡を傷つけたりしうる。このため、多くの場所は今、観光を慎重に管理しようとし、訪問者を歓迎しつつ、その場所を特別にするものを守る。観光は、他の場所を楽しみに旅する人々の大きな世界的な動きだ。お金・仕事・文化間の理解をもたらす。迎える場所と人々への心遣いで管理される限りは。",
-        quiz: [
-          { q: "What is tourism?", options: ["People travelling for pleasure to visit other places", "A kind of factory work", "A way of farming"], answer: 0 },
-          { q: "What is one big reason tourism matters?", options: ["Tourists' spending creates jobs and brings wealth into an area", "It stops all travel", "It removes money from towns"], answer: 0 },
-          { q: "What is one challenge tourism can bring?", options: ["Crowds, higher prices for locals, and harm to the environment or old sites", "It always makes places emptier", "It has no downsides at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1223-4",
-        title: "Christmas in Japan",
-        level: "★★☆",
-        genre: "日本",
-        text: "In many countries, Christmas on the twenty-fifth of December is the biggest holiday of the year, a religious festival and a time for families to gather at home. In Japan, Christmas is also celebrated and much loved, but it looks quite different, and this difference is fascinating.\n\nFirst, Christmas is not a public holiday in Japan, and most people still go to work or school. For the great majority of Japanese people, it is not a religious occasion at all. Instead, it has become a bright, cheerful, and romantic event. Cities and shops fill with beautiful lights and decorations, called illuminations, which people go out especially to enjoy.\n\nInterestingly, Christmas in Japan is often seen as a time for couples and friends, a little like a romantic evening, rather than mainly a family day. Many couples go out together to see the lights and enjoy a special dinner.\n\nJapan has also developed its own special Christmas food customs. Famously, many families eat fried chicken on Christmas, often ordered in advance from fast-food shops, which become very busy. Another beloved tradition is the Christmas cake, a soft sponge cake covered in white cream and strawberries, which families enjoy together.\n\nThe family gathering that many other countries hold at Christmas happens a week later in Japan, at New Year, which is the truly important family holiday.\n\nSo Christmas in Japan is a wonderful example of how a custom can travel and change. It has become a uniquely Japanese season of lights, treats, and good cheer.",
-        summaryJa: "日本のクリスマスについて。多くの国で、十二月二十五日のクリスマスは一年で最大の祝日だ。宗教の祭りであり、家族が家に集まる時だ。日本でもクリスマスは祝われ大いに愛されるが、かなり違って見え、この違いが興味深い。まず、日本でクリスマスは祝日でなく、ほとんどの人はなお仕事や学校に行く。日本人の大多数にとって、まったく宗教の機会ではない。代わりに、明るく陽気でロマンチックな行事になった。都市や店が、イルミネーションと呼ばれる美しい光と飾りで満ち、人々はわざわざそれを楽しみに出かける。興味深いことに、日本のクリスマスはしばしば、主に家族の日というより、恋人や友人のための時、少しロマンチックな夕べのように見られる。多くの恋人が一緒に出かけ、光を見て特別な夕食を楽しむ。日本は独自の特別なクリスマスの食べ物の習慣も発達させた。有名なことに、多くの家族がクリスマスにフライドチキンを食べ、しばしばファストフード店に前もって注文し、店はとても忙しくなる。もう一つの愛される伝統はクリスマスケーキで、白いクリームと苺で覆われた柔らかいスポンジケーキを、家族で一緒に楽しむ。他の多くの国がクリスマスに行う家族の集まりは、日本では一週間後、新年に起こり、それが真に重要な家族の祝日だ。日本のクリスマスは、習慣がどう旅し変わりうるかの素晴らしい例だ。光・ごちそう・上機嫌の、独自に日本的な季節になった。",
-        quiz: [
-          { q: "How is Christmas different in Japan?", options: ["It is not a public or mainly religious holiday, but a cheerful, romantic event", "It is the most important family and religious day", "It is not celebrated at all"], answer: 0 },
-          { q: "What special Christmas foods are popular in Japan?", options: ["Fried chicken and a strawberry-and-cream Christmas cake", "Only plain rice", "Hot soup and nothing else"], answer: 0 },
-          { q: "When does the big family gathering happen in Japan?", options: ["A week later, at New Year", "In the middle of summer", "It never happens"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1223-5",
-        title: "What Causes a Rainbow?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "After a rain shower, when the sun comes out again, we are sometimes rewarded with one of nature's most beautiful sights: a rainbow, a great arch of colours stretching across the sky. For thousands of years, people have wondered at rainbows. But what actually causes these bands of colour to appear?\n\nTo understand rainbows, we first need to know a surprising fact about light. Although sunlight looks white or colourless, it is actually made up of all the colours mixed together: red, orange, yellow, green, blue, and violet. Usually these colours are hidden, blended into white light. A rainbow is what we see when they are separated and spread out.\n\nThe thing that separates them is water. A rainbow appears when the sun shines while rain is still falling, or when there are tiny water droplets in the air. When a ray of sunlight enters a raindrop, something clever happens. The light bends as it goes in, bounces off the inside back of the drop, and bends again as it comes out. As the light bends, the different colours bend by slightly different amounts, so they spread apart and separate.\n\nWhen millions of raindrops do this at once, each sending different colours to your eyes, you see the colours spread out in the sky as a rainbow. This is also why a rainbow only appears when the sun is behind you and the rain is in front.\n\nSo a rainbow is simply sunlight, split into all its hidden colours by countless tiny raindrops acting together.",
-        summaryJa: "虹は何が原因で起こるのかについて。にわか雨の後、太陽がまた出ると、時に自然の最も美しい光景の一つ、虹が褒美として与えられる。空を横切って伸びる色の大きな弧だ。何千年も、人々は虹を不思議に思ってきた。だが実際、何がこの色の帯を現れさせるのか。虹を理解するには、まず光についての意外な事実を知る必要がある。日光は白く無色に見えるが、実はすべての色が混ざってできている。赤・橙・黄・緑・青・紫だ。普段この色は隠れ、白い光に溶け込んでいる。虹は、それらが分けられ広げられたとき見えるものだ。それらを分けるものは水だ。虹は、雨がまだ降っている間に太陽が照るとき、または空気中に小さな水滴があるとき現れる。日光の光線が雨粒に入ると、巧妙なことが起こる。光は入るとき曲がり、粒の内側の後ろで跳ね返り、出るときまた曲がる。光が曲がるとき、異なる色がわずかに異なる量で曲がるので、離れて分かれる。何百万もの雨粒が一度にこれをし、各々が異なる色をあなたの目に送ると、空に色が広がって虹として見える。これはまた、虹が太陽が後ろにあり雨が前にあるときだけ現れる理由でもある。虹は単に、数えきれぬ小さな雨粒が共に働いて、すべての隠れた色に分けた日光だ。",
-        quiz: [
-          { q: "What surprising fact about light helps explain rainbows?", options: ["White sunlight is actually made of all the colours mixed together", "Light has no colours at all", "Light is a kind of water"], answer: 0 },
-          { q: "What separates the colours to make a rainbow?", options: ["Water droplets, which bend the light as it passes through them", "A painter in the sky", "The wind"], answer: 0 },
-          { q: "Why do the colours spread apart inside a raindrop?", options: ["Different colours bend by slightly different amounts", "They are pushed by the rain", "They are the same colour really"], answer: 0 }
         ]
       }
     ]
