@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2026-12-31",
+    passages: [
+      {
+        id: "d1231-1",
+        title: "Why Do Companies Set Goals?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "At the start of a new year, many companies set goals for the months ahead. A goal is something that a business wants to achieve, such as selling more products, opening a new shop, or making customers happier. Setting clear goals is an important part of running a successful company.\n\nGoals help a company decide what to do each day. Without a goal, workers might feel lost, unsure of what is most important. With a clear goal, everyone can point their effort in the same direction. For example, if a company's goal is to serve customers faster, each team can think about how its own work supports that aim.\n\nGood goals are usually clear and possible to measure. Saying 'we want to do better' is too vague. Saying 'we want to answer every customer email within one day' is much stronger, because the company can check whether it has succeeded.\n\nGoals also help people stay motivated. When a team reaches a goal, members feel proud and encouraged to try again. If a goal is missed, the company can study what went wrong and make a better plan next time.\n\nMany businesses review their goals at the end of the year. They look back at what they achieved and set fresh goals for the year to come. In this way, goals act like a map, guiding a company forward and helping it grow step by step.",
+        summaryJa: "新年の初めに、多くの会社がその先の目標を立てます。目標とは、もっと商品を売る、新しい店を開く、顧客の満足度を上げるなど、会社が達成したいことです。明確な目標を立てることは、会社をうまく経営するうえで大切です。目標があると、社員は毎日何をすべきか判断でき、全員が同じ方向に力を向けられます。よい目標はふつう明確で、測れるものです。「もっと良くしたい」では曖昧ですが、「すべての顧客メールに一日以内に返信する」は達成できたか確認できるので強い目標です。目標は人のやる気も高めます。多くの会社は年末に目標を振り返り、新しい一年の目標を立てます。目標は地図のように会社を前へ導きます。",
+        quiz: [
+          { q: "What is a goal for a business?", options: ["Something the business wants to achieve", "A kind of tax", "A type of machine"], answer: 0 },
+          { q: "Why is a clear, measurable goal better than a vague one?", options: ["The company can check whether it has succeeded", "It costs more money", "It is harder to understand"], answer: 0 },
+          { q: "When do many businesses review their goals?", options: ["At the end of the year", "Never", "Only when they close down"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1231-2",
+        title: "How Does a Touchscreen Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "Touchscreens are all around us. We use them on phones, tablets, ticket machines, and even in cars. With a simple tap or swipe of a finger, we can open apps, type messages, and move pictures. But how does the screen know exactly where we are touching?\n\nMost modern phones use a type called a capacitive touchscreen. The screen is covered with a thin, clear layer that can hold a small amount of electricity. The human body also carries a tiny electric charge. When your finger touches the screen, it changes the electricity at that exact spot.\n\nSensors around the screen notice this change and quickly work out the position of your finger. The phone then decides what you wanted to do, such as press a button or scroll down. All of this happens in less than a second, so the screen feels as if it responds instantly.\n\nThis is also why these screens often do not work well when you wear thick gloves. The glove blocks the electric charge of your finger, so the screen cannot feel your touch. Special gloves with a thin tip are made to solve this problem.\n\nTouchscreens have changed the way we use machines. In the past, we needed many buttons, but now a single smooth screen can become a keyboard, a map, or a game. It is a simple idea that has quietly reshaped the devices we use every day.",
+        summaryJa: "タッチスクリーンは私たちの身の回りにあふれています。スマホやタブレット、券売機、車にも使われ、指で軽く触れたりなぞったりするだけでアプリを開いたり文字を入力したりできます。多くのスマホは「静電容量式」と呼ばれる方式を使います。画面はわずかな電気をためられる薄く透明な層で覆われています。人の体もごく小さな電気を帯びており、指が触れるとその場所の電気が変化します。画面の周りのセンサーがこの変化を感じ取り、指の位置を素早く計算して、ボタンを押すなどの動作を判断します。これが一秒もかからず起こるため、すぐ反応するように感じます。厚い手袋では指の電気が遮られてうまく反応しないのもこのためです。タッチスクリーンは機械の使い方を大きく変えました。",
+        quiz: [
+          { q: "What type of touchscreen do most modern phones use?", options: ["A capacitive touchscreen", "A paper screen", "A wooden screen"], answer: 0 },
+          { q: "What happens when your finger touches the screen?", options: ["It changes the electricity at that spot", "It heats the whole phone", "It makes a loud sound"], answer: 0 },
+          { q: "Why do touchscreens often not work with thick gloves?", options: ["The glove blocks the electric charge of your finger", "The glove is too colourful", "Gloves turn off the phone"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1231-3",
+        title: "What Is a Calendar?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "As one year ends and another begins, people everywhere look at their calendars. A calendar is a system for organising time into days, weeks, months, and years. It helps us plan our lives, remember important dates, and understand the changing seasons. But the calendar we use today took thousands of years to develop.\n\nLong ago, people watched the sky to measure time. They noticed that the sun rose and set each day, that the moon changed shape about every month, and that the seasons returned each year. Early calendars were based on the moon, the sun, or both. However, these natural cycles do not fit together neatly, which made early calendars difficult to keep accurate.\n\nThe calendar used in most of the world today is called the Gregorian calendar. It has twelve months and 365 days, with an extra day added every four years. This extra day, in a 'leap year,' keeps the calendar in step with the Earth's journey around the sun.\n\nNot every culture uses the same calendar, though. Many countries also follow traditional calendars for festivals and religious events. Because of this, the New Year does not begin on the same day everywhere. Some cultures welcome it in spring or at another time of year.\n\nA calendar may seem simple, but it is one of humanity's most useful inventions. It connects people across the world, letting us share plans, mark history, and count the days together.",
+        summaryJa: "一年が終わり新しい年が始まるとき、人々はカレンダーを見ます。カレンダーは、時間を日・週・月・年に整理する仕組みで、生活の計画や大切な日の記憶、季節の移り変わりの理解に役立ちます。しかし今日のカレンダーは、完成までに何千年もかかりました。昔、人々は空を見て時間を測り、太陽や月、季節の巡りに気づきました。初期のカレンダーは月や太陽に基づきましたが、これらの自然の周期はきれいに合わないため、正確に保つのは難しいものでした。現在、世界の多くで使われるのはグレゴリオ暦で、12か月365日、4年ごとに1日を加える「うるう年」があります。文化によって伝統的な暦も使われ、新年が始まる日は世界で同じではありません。カレンダーは人類の最も役立つ発明の一つです。",
+        quiz: [
+          { q: "What is a calendar?", options: ["A system for organising time into days, weeks, months, and years", "A type of clock with no numbers", "A kind of map"], answer: 0 },
+          { q: "What did people watch long ago to measure time?", options: ["The sun, the moon, and the seasons", "The traffic", "The television"], answer: 0 },
+          { q: "Why is an extra day added in a leap year?", options: ["To keep the calendar in step with the Earth's journey around the sun", "To make the year shorter", "To remove a month"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1231-4",
+        title: "Kohaku: Japan's New Year's Eve Song Festival",
+        level: "★★☆",
+        genre: "日本",
+        text: "On the evening of the thirty-first of December, many families in Japan gather around the television to watch a famous music show. This programme is often called Kohaku, and it has been a New Year's Eve tradition for a very long time.\n\nIn the show, many of the most popular singers and groups of the year perform one after another. The name Kohaku means 'red and white,' because the performers are divided into two teams. The red team and the white team take turns singing, and at the end, the audience and judges decide which team has won. This friendly contest adds extra excitement to the night.\n\nFor many people, watching Kohaku is a warm and relaxing way to spend the last hours of the year. Families sit together, enjoy food, and talk about their favourite performances. Grandparents, parents, and children often watch the same show, even if they like different singers.\n\nThe programme usually finishes just before midnight. After it ends, many people turn to the sound of temple bells or go out to visit a shrine, moving smoothly from one tradition to the next.\n\nAlthough younger people today have many other ways to enjoy music, Kohaku remains a special part of New Year's Eve for millions. It brings families together and marks the quiet, happy moment when one year gently turns into the next.",
+        summaryJa: "12月31日の夜、日本では多くの家庭がテレビの前に集まって有名な音楽番組を見ます。この番組はよく「紅白」と呼ばれ、長年にわたる大晦日の伝統です。番組では、その年の人気歌手やグループが次々と歌います。「紅白」は紅組と白組の二つのチームに分かれて交互に歌い、最後に観客や審査員がどちらが勝ったかを決める、和やかな対抗戦です。多くの人にとって、紅白を見ることは一年の最後の時間を温かく過ごす方法で、家族で食べ物を楽しみ、好きな歌の話をします。番組は深夜前に終わり、その後は除夜の鐘を聞いたり神社へお参りに出かけたりと、次の伝統へ移っていきます。若い世代には音楽の楽しみ方が多くありますが、紅白は今も特別な存在です。",
+        quiz: [
+          { q: "When is Kohaku shown?", options: ["On the evening of December 31", "On a summer morning", "Every Monday"], answer: 0 },
+          { q: "What does the name Kohaku mean?", options: ["'Red and white,' for the two teams", "'Loud music'", "'New shoes'"], answer: 0 },
+          { q: "What do many people do after the programme ends?", options: ["Listen to temple bells or visit a shrine", "Start work immediately", "Go swimming in the sea"], answer: 0 }
+        ]
+      },
+      {
+        id: "d1231-5",
+        title: "How Do Fireworks Work?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "In many countries, people welcome the New Year with brilliant fireworks that fill the night sky with colour. Fireworks are beautiful, but they are also clever pieces of science. Each burst of light and sound is the result of careful planning.\n\nA firework is a tube packed with special powder. Inside, there are small balls called 'stars,' which contain the chemicals that create colour. There is also gunpowder, which makes the firework shoot up into the sky and then burst apart.\n\nWhen the firework is lit, the gunpowder at the bottom pushes it high into the air. A second part then burns and makes the firework explode. The heat makes the stars burn brightly, sending light in all directions. This is what we see as the glowing shapes high above us.\n\nThe colours come from different chemicals. For example, one chemical can make red light, another can make green, and others make blue or gold. By mixing these chemicals and arranging the stars in patterns, experts can create circles, flowers, and many other shapes.\n\nThe loud bang we hear comes from the sudden burst of gas and energy. Because light travels much faster than sound, we usually see the firework first and hear it a moment later.\n\nFireworks have been enjoyed for hundreds of years. They remain a joyful way to celebrate special moments, turning simple chemistry into a shared feeling of wonder.",
+        summaryJa: "多くの国で、人々は夜空を彩る美しい花火で新年を迎えます。花火は美しいだけでなく、巧みな科学の産物でもあります。花火は特別な火薬を詰めた筒で、中には色を作る化学物質が入った「星」と呼ばれる小さな玉と、空へ打ち上げて破裂させる火薬が入っています。火をつけると、下の火薬が花火を高く押し上げ、次の部分が燃えて破裂します。熱で星が明るく燃え、光が四方に広がり、空に輝く形として見えます。色はさまざまな化学物質によるもので、赤・緑・青・金などを作り分け、星を並べて円や花の形を作ります。大きな音は気体とエネルギーの急な放出によるものです。光は音より速いため、ふつう先に見えて少し遅れて音が聞こえます。花火は何百年も楽しまれてきました。",
+        quiz: [
+          { q: "What are the small balls inside a firework called?", options: ["Stars", "Seeds", "Coins"], answer: 0 },
+          { q: "What makes the firework shoot up into the sky?", options: ["Gunpowder at the bottom", "A strong wind only", "A magnet"], answer: 0 },
+          { q: "Why do we usually see a firework before we hear it?", options: ["Light travels much faster than sound", "Sound comes first always", "The firework is silent"], answer: 0 }
+        ]
+      }
+    ]
+  },
+    {
     date: "2026-12-30",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "What surprising truth does the passage share about bones?", options: ["Your bones are alive, not dry dead sticks", "Bones are made of plastic", "Bones never change at all"], answer: 0 },
           { q: "How does bone manage to be both strong and light?", options: ["It is hard on the outside but often light and sponge-like inside", "It is hollow and empty", "It is made of heavy metal"], answer: 0 },
           { q: "What amazing thing can living bone do if it breaks?", options: ["It can repair itself by growing new bone to join the pieces", "It stays broken forever", "It turns to dust"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-24",
-    passages: [
-      {
-        id: "d1224-1",
-        title: "Why Do Businesses Ask for Feedback?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "After you buy something online, eat at a restaurant, or use a service, you have probably been asked a question: \"How did we do?\" Companies are constantly asking their customers for feedback, through surveys, review websites, star ratings, and comment forms. But why do businesses spend so much effort collecting the opinions of their customers?\n\nThe main reason is simple but powerful: feedback helps a company improve. A business cannot easily see its own faults from the inside. The customers, however, experience the product or service directly, so they often notice problems and good points that the company has missed. By listening carefully to feedback, a company can learn exactly what it is doing well and what it needs to fix.\n\nFor example, if many customers say that a website is confusing, or that a product breaks too easily, the company has been given valuable information. It can then make changes to solve the problem, leading to happier customers in the future.\n\nFeedback also helps a business in another way. When customers feel that a company truly listens to them, they feel valued and respected. This builds trust and loyalty, and people are more likely to keep buying from a company that cares about their opinion.\n\nOf course, not all feedback is useful, and companies must decide which suggestions to act on.\n\nSo businesses ask for feedback because their customers are a priceless source of honest information. By listening and acting on what they hear, companies can improve their products, win trust, and grow stronger over time.",
-        summaryJa: "なぜ企業は感想（フィードバック）を求めるのかについて。オンラインで何かを買い、飲食店で食べ、サービスを使った後、おそらく質問されたことがあるだろう。「いかがでしたか」と。会社は絶えず客に感想を求める。アンケート、評価サイト、星の評価、意見用紙を通じて。だがなぜ企業は、客の意見を集めるのにそれほど労力をかけるのか。主な理由は単純だが強力だ。感想は会社が改善する助けになる。商いは内側から自分の欠点を容易には見られない。だが客は商品やサービスを直に経験するので、会社が見落とした問題や良い点にしばしば気づく。感想を注意深く聞くことで、会社は何をうまくやっていて、何を直す必要があるか正確に学べる。例えば、多くの客がウェブサイトが分かりにくい、または商品が壊れやすすぎると言えば、会社は価値ある情報を与えられたのだ。それから問題を解く変更ができ、将来より幸せな客につながる。感想は別の仕方でも商いを助ける。客が、会社が本当に自分の声を聞くと感じると、大切にされ尊重されていると感じる。これは信頼と愛着を築き、人は自分の意見を気にかける会社から買い続けやすくなる。もちろん、すべての感想が役立つわけではなく、会社はどの提案に従うか決めねばならない。企業が感想を求めるのは、客が正直な情報の値のつけられない源だからだ。聞き、聞いたことに基づいて行動することで、会社は商品を改善し、信頼を得て、時とともにより強くなれる。",
-        quiz: [
-          { q: "What is the main reason businesses ask for feedback?", options: ["Feedback helps the company improve by showing what to fix", "To waste the customer's time", "To make products worse"], answer: 0 },
-          { q: "Why do customers often notice things the company has missed?", options: ["They experience the product or service directly", "They work inside the company", "They never use the product"], answer: 0 },
-          { q: "How does listening to feedback build trust?", options: ["Customers feel valued and respected, so they stay loyal", "It makes customers feel ignored", "It drives customers away"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1224-2",
-        title: "How Does a Remote Control Work?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "From across the room, you point a small handset at your television, press a button, and the channel changes. You never have to get up or connect any wires. This everyday magic is performed by a remote control. But how does pressing a button on a little device in your hand send a command all the way to the television?\n\nThe secret is a kind of invisible light. At the front of most remote controls is a tiny bulb that sends out infrared light. Infrared light is very similar to the ordinary light we see, but its colour is just beyond what human eyes can detect, so to us the bulb seems dark even when it is flashing.\n\nWhen you press a button, the remote does not just send one simple flash. Instead, it sends a quick, special pattern of flashes, almost like a code made of light. Each button has its own unique pattern. The pattern for \"channel up\" is different from the pattern for \"volume down,\" and so on.\n\nAt the front of the television is a small sensor that is designed to detect infrared light. When the flashing light from the remote reaches this sensor, the television reads the pattern, understands which button you pressed, and carries out the command.\n\nBecause infrared light travels in a straight line, a remote usually works best when pointed roughly towards the television, with nothing blocking the way.\n\nSo a remote control works by flashing a secret code of invisible light to a sensor on the television, letting you command your devices from across the room.",
-        summaryJa: "リモコンはどう働くのかについて。部屋の向こうから、小さな手持ちの機器をテレビに向け、ボタンを押すと、チャンネルが変わる。立ち上がる必要も線をつなぐ必要もない。この日常の魔法はリモコンが行う。だが手の中の小さな機器のボタンを押すことが、どうやって命令をはるばるテレビまで送るのか。秘密は一種の見えない光だ。ほとんどのリモコンの前面には、赤外線の光を送り出す小さな電球がある。赤外線の光は、私たちが見る普通の光にとてもよく似ているが、その色は人の目が捉えられる範囲のちょうど向こうにあるので、私たちには、点滅していても電球は暗く見える。ボタンを押すと、リモコンは単純な一つの閃光を送るのではない。代わりに、素早い特別な閃光の型を送る。ほとんど光でできた暗号のように。各ボタンに独自の型がある。「チャンネルを上げる」の型は「音量を下げる」の型と異なり、以下同様だ。テレビの前面には、赤外線の光を捉えるよう設計された小さなセンサーがある。リモコンからの点滅する光がこのセンサーに届くと、テレビは型を読み、どのボタンを押したか理解し、命令を実行する。赤外線の光はまっすぐ進むので、リモコンはたいてい、途中を遮るものなくテレビの方へおおよそ向けたときに最もよく働く。リモコンは、見えない光の秘密の暗号をテレビのセンサーに点滅して送り、部屋の向こうから機器を操作させて働く。",
-        quiz: [
-          { q: "What does a remote control send to the television?", options: ["Invisible infrared light", "A puff of air", "A sound too high to hear"], answer: 0 },
-          { q: "How does the remote tell the TV which button you pressed?", options: ["It sends a special pattern of flashes, like a code, unique to each button", "It sends the same flash for every button", "It shouts the command"], answer: 0 },
-          { q: "Why does a remote usually work best pointed at the TV?", options: ["Infrared light travels in a straight line and can be blocked", "The light is very heavy", "The TV can only hear from one side"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1224-3",
-        title: "Why Do So Many People Live in Cities?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "For most of human history, the majority of people lived in the countryside, in villages and on farms. But over the last century, a huge change has swept across the world. Today, more than half of all the people on Earth live in cities, and that share is still growing. This great movement of people into cities is one of the most important trends of our time. But why are so many people drawn to city life?\n\nThe main reason is opportunity. Cities are where jobs are concentrated. Factories, offices, shops, and services all gather in cities, offering many different ways to earn a living. A person looking for work, or for a better job, often has far more choices in a city than in a small rural village.\n\nCities also offer services and conveniences that are hard to find in the countryside. In a city, you may find large hospitals, universities, theatres, museums, and shops of every kind, often close together. For many people, especially the young, this access to education, healthcare, and culture is very attractive.\n\nHowever, this growth brings serious challenges. As cities become very crowded, problems can appear: expensive housing, heavy traffic, pollution, and the difficulty of providing enough services for everyone. City leaders must work hard to manage these problems.\n\nDespite the challenges, the pull of the city remains strong.\n\nSo people move to cities mainly for jobs, services, and opportunity. Understanding this great shift towards city living is key to understanding the modern world and planning for its future.",
-        summaryJa: "なぜこれほど多くの人が都市に住むのかについて。人類の歴史の大半で、大多数の人は田舎、村や農場で暮らした。だがこの一世紀で、巨大な変化が世界を席巻した。今日、地球上のすべての人の半分以上が都市に住み、その割合はなお増えている。この人々の都市への大きな移動は、現代の最も重要な傾向の一つだ。だがなぜこれほど多くの人が都市の暮らしに引き寄せられるのか。主な理由は好機だ。都市は仕事が集まる場所だ。工場・事務所・店・サービスがみな都市に集まり、生計を立てる多くの異なる方法を提供する。仕事を、またはより良い仕事を探す人は、小さな田舎の村より都市にずっと多くの選択肢を持つことが多い。都市は、田舎では見つけにくいサービスや便利さも提供する。都市では、大きな病院・大学・劇場・博物館・あらゆる種類の店が、しばしば近くに見つかる。多くの人、とりわけ若者にとって、教育・医療・文化へのこの近さはとても魅力的だ。だがこの成長は深刻な課題をもたらす。都市がとても混雑すると、問題が現れうる。高い住居、激しい交通、汚染、そして皆に十分なサービスを提供する難しさだ。都市の指導者はこの問題を管理しようと懸命に働かねばならない。課題にもかかわらず、都市の引力は強いままだ。人が都市へ移るのは主に仕事・サービス・好機のためだ。この都市の暮らしへの大きな移行を理解することは、現代世界を理解し、その未来を計画する鍵だ。",
-        quiz: [
-          { q: "What is the main reason so many people move to cities?", options: ["Opportunity, especially jobs concentrated in cities", "Cities are always quieter", "There is more farmland in cities"], answer: 0 },
-          { q: "What services are often easier to find in a city?", options: ["Large hospitals, universities, theatres, and museums", "Only farms", "Nothing at all"], answer: 0 },
-          { q: "What is one challenge of fast-growing, crowded cities?", options: ["Expensive housing, heavy traffic, and pollution", "Too few people", "Too much empty space"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1224-4",
-        title: "Osechi: Japanese New Year Food",
-        level: "★★☆",
-        genre: "日本",
-        text: "In Japan, the New Year is the most important holiday of the whole year, and it comes with a very special kind of food called osechi. Osechi is a beautiful collection of traditional dishes, carefully arranged in special stacked boxes, and eaten during the first few days of January. It is far more than just a festive meal; nearly every part of it carries a meaning.\n\nOne interesting feature of osechi is that it is prepared in advance, before the New Year arrives. Traditionally, this was so that the family, and especially those who cooked, could rest and avoid work during the first days of the year. Many osechi dishes are therefore cooked in ways, such as being sweetened or pickled, that help them last for several days without spoiling.\n\nThe most charming thing about osechi is that each dish is a kind of wish for the year ahead. The foods are chosen because their names, shapes, or colours are linked to good things. For example, black beans may represent health and hard work, while a certain fish roe, full of tiny eggs, represents a wish for many children and a thriving family. Other foods stand for long life, happiness, or wealth.\n\nThe dishes are packed into lovely lacquered boxes, stacked on top of one another, making a colourful and elegant display.\n\nSo osechi is far more than a New Year's meal. It is a beautiful tradition in which every dish carries a hope, allowing a family to quite literally eat their wishes for a happy new year.",
-        summaryJa: "おせち、日本の正月料理について。日本で、新年は一年全体で最も重要な祝日で、おせちという特別な料理を伴う。おせちは、伝統的な料理の美しい集まりで、特別な重ねた箱に丁寧に詰められ、一月の最初の数日に食べられる。単なる祝いの食事をはるかに超える。ほぼどの部分も意味を帯びる。おせちの面白い特徴の一つは、新年が来る前に、あらかじめ用意されることだ。伝統的に、これは家族、とりわけ料理する人が、年の最初の数日に休み、仕事を避けられるようにするためだった。だから多くのおせちの料理は、甘くされたり漬けられたりして、腐らず数日もつ仕方で調理される。おせちの最も魅力的なことは、各料理が来る年への一種の願いであることだ。食べ物は、その名・形・色が良いことに結びつくので選ばれる。例えば、黒豆は健康と勤勉を表すかもしれず、小さな卵でいっぱいのある魚卵は、多くの子と栄える家族への願いを表す。他の食べ物は長寿・幸せ・富を表す。料理は美しい漆の箱に詰められ、重ね合わされ、色とりどりで優雅な見栄えを作る。おせちは正月の食事をはるかに超える。どの料理も希望を帯びる美しい伝統で、家族が幸せな新年への願いを、文字通り食べられるようにする。",
-        quiz: [
-          { q: "What is osechi?", options: ["A collection of traditional dishes eaten during the first days of January", "A hot soup eaten in summer", "A kind of bread"], answer: 0 },
-          { q: "Why is osechi prepared in advance?", options: ["So the family can rest and avoid cooking during the first days of the year", "Because it must be eaten frozen", "Because shops are always open"], answer: 0 },
-          { q: "What is special about each osechi dish?", options: ["Each one carries a wish, linked to good things by its name, shape, or colour", "They all taste exactly the same", "They have no meaning at all"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1224-5",
-        title: "Why Do We Hiccup?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "You are sitting quietly when, suddenly, it happens: \"Hic!\" Your body makes a strange, sharp sound, completely without your permission, and then does it again, and again. These are hiccups, something everyone has experienced. They are harmless and usually stop by themselves, but they are also quite mysterious. So what exactly is happening in your body when you hiccup?\n\nThe answer involves an important muscle called the diaphragm. The diaphragm is a large, dome-shaped muscle that sits below your lungs, and it does the vital job of helping you breathe. Normally, it moves smoothly: it pulls down to draw air into your lungs, then relaxes to push air out. It usually works quietly and automatically, without you noticing.\n\nA hiccup happens when the diaphragm is suddenly irritated and gives a quick, sharp jerk, instead of its usual smooth movement. This sudden jerk pulls air into your throat very quickly. But at the same moment, a little flap at the top of your throat snaps shut to stop the rushing air. It is this sudden stopping of the air that makes the famous \"hic!\" sound.\n\nWhat causes the diaphragm to jerk like this? Often, it follows eating or drinking too quickly, swallowing air, or a sudden change such as excitement. The exact reason is not always clear.\n\nLuckily, hiccups almost always stop on their own after a short time.\n\nSo a hiccup is simply your breathing muscle giving a sudden jerk, pulling in air that is then snapped shut, making that familiar, surprising little sound.",
-        summaryJa: "なぜしゃっくりが出るのかについて。静かに座っていると、突然それが起こる。「ヒック！」。体が、あなたの許しなしに、奇妙で鋭い音を立て、それをまた、また繰り返す。これがしゃっくりで、誰もが経験したものだ。無害でたいていひとりでに止まるが、かなり謎めいてもいる。ではしゃっくりをするとき、体の中で正確に何が起きているのか。答えは、横隔膜という重要な筋肉にまつわる。横隔膜は、肺の下にある大きなドーム形の筋肉で、呼吸を助ける不可欠な仕事をする。普段は滑らかに動く。下へ引いて肺に空気を取り込み、それから緩めて空気を押し出す。たいてい静かに自動的に、気づかれず働く。しゃっくりは、横隔膜が突然刺激され、いつもの滑らかな動きの代わりに、素早く鋭くぴくっと動くときに起こる。この突然のぴくつきが、空気をとても速く喉へ引き込む。だが同じ瞬間、喉の上の小さな弁が、勢いよく流れる空気を止めようとぱっと閉じる。この空気の突然の停止が、あの有名な「ヒック！」の音を立てる。何が横隔膜をこうぴくつかせるのか。しばしば、速く食べたり飲んだりすること、空気を飲み込むこと、興奮のような突然の変化の後に続く。正確な理由は常に明らかではない。幸い、しゃっくりはほぼ必ず短い時間の後ひとりでに止まる。しゃっくりは単に、呼吸の筋肉が突然ぴくっと動き、取り込んだ空気がぱっと止められ、あのなじみの驚くような小さな音を立てることだ。",
-        quiz: [
-          { q: "Which muscle is involved in hiccups?", options: ["The diaphragm, which helps you breathe", "The heart", "A muscle in the foot"], answer: 0 },
-          { q: "What makes the famous 'hic!' sound?", options: ["A flap at the top of the throat snapping shut to stop the rushing air", "The lungs exploding", "The stomach growling"], answer: 0 },
-          { q: "What often causes the diaphragm to jerk?", options: ["Eating or drinking too quickly, swallowing air, or sudden excitement", "Sleeping for eight hours", "Sitting very still"], answer: 0 }
         ]
       }
     ]
