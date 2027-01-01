@@ -7,6 +7,76 @@ window.KE_DATA = window.KE_DATA || {};
 
 KE_DATA.dailyReading = { days: [
     {
+    date: "2027-01-01",
+    passages: [
+      {
+        id: "d0101-1",
+        title: "What Is Customer Service?",
+        level: "★★☆",
+        genre: "ビジネス",
+        text: "Customer service is the help and support that a company gives to the people who buy its products or use its services. Good customer service can make customers happy and loyal, while poor service can drive them away. For this reason, many companies treat it as one of the most important parts of their business.\n\nCustomer service can take many forms. It might be a friendly shop worker who answers questions, a telephone line that helps with problems, or an online chat that replies to messages. Whatever the form, the goal is the same: to make the customer feel listened to and cared for.\n\nWhen something goes wrong, good customer service is especially important. Imagine a product that arrives broken, or a service that does not work as promised. A helpful company will apologise, solve the problem quickly, and perhaps offer a refund or a replacement. A customer who is treated well during a problem often becomes even more loyal than before.\n\nStaff who work in customer service need patience and clear communication. They must stay calm, even when a customer is upset, and explain things in a simple way. A kind word and a quick solution can turn an angry customer into a happy one.\n\nIn today's world, people often share their experiences online. A single story of great service, or terrible service, can reach thousands of others. This is why companies work hard to help every customer well.",
+        summaryJa: "カスタマーサービスとは、商品を買ったりサービスを使ったりする人に会社が行う手助けや支援のことです。よいカスタマーサービスは顧客を満足させ、ファンにしますが、悪ければ顧客は離れてしまいます。そのため多くの会社がこれをとても重要視しています。形はさまざまで、質問に答える店員、問題を助ける電話窓口、メッセージに返すオンラインチャットなどがあります。目的は同じで、顧客に「聞いてもらえた」「大切にされている」と感じてもらうことです。何か問題が起きたときこそ重要で、すぐに謝り解決し、返金や交換をする会社は信頼されます。担当者には忍耐と分かりやすい伝え方が求められます。今は体験がネットで広まるため、会社は一人ひとりに丁寧に対応しようと努めます。",
+        quiz: [
+          { q: "What is customer service?", options: ["The help a company gives to the people who buy its products", "A kind of tax on shops", "A machine that makes products"], answer: 0 },
+          { q: "Why is good service especially important when something goes wrong?", options: ["A customer treated well during a problem often becomes more loyal", "Problems are never important", "Customers enjoy broken products"], answer: 0 },
+          { q: "What qualities do customer service staff need?", options: ["Patience and clear communication", "Anger and silence", "Speed only, with no listening"], answer: 0 }
+        ]
+      },
+      {
+        id: "d0101-2",
+        title: "How Does a Battery Work?",
+        level: "★★☆",
+        genre: "テクノロジー",
+        text: "A battery is a small store of energy that we carry with us every day. Batteries power our phones, remote controls, toys, cars, and many other things. But what is actually happening inside a battery when it gives us power?\n\nInside a battery are chemicals that can react with each other. When the battery is connected to a device, these chemicals begin a slow reaction. This reaction pushes tiny particles called electrons to move. The movement of electrons through a wire is what we call electricity. In this way, a battery turns stored chemical energy into electrical energy.\n\nA battery has two ends, usually marked with a plus sign and a minus sign. Electrons flow out from one end, travel through the device doing useful work, and return to the other end. As long as the chemicals inside still have energy, the battery keeps working.\n\nOver time, the chemicals are used up, and the battery goes flat. Some batteries can only be used once and are then thrown away or recycled. Others, called rechargeable batteries, can be filled with energy again. When you charge a phone, electricity pushes the chemical reaction backwards, so the battery can be used many more times.\n\nBatteries are very useful because they let us use electricity without being plugged into a wall. As our world uses more devices and electric cars, better and longer-lasting batteries are becoming more important than ever.",
+        summaryJa: "電池は、私たちが毎日持ち歩く小さなエネルギーの貯蔵庫です。スマホやリモコン、おもちゃ、車など多くのものを動かします。電池の中には、互いに反応する化学物質が入っています。機器につなぐと、これらの化学物質がゆっくり反応を始め、電子という小さな粒を動かします。電子が導線を通って動くことを電気と呼びます。こうして電池は化学エネルギーを電気エネルギーに変えます。電池にはプラスとマイナスの二つの端があり、電子は一方から出て機器で仕事をし、もう一方へ戻ります。やがて化学物質が使い切られると電池は切れます。一度だけ使う電池もあれば、充電して何度も使える電池もあります。電気自動車が増える中、優れた電池の重要性が増しています。",
+        quiz: [
+          { q: "What does a battery turn chemical energy into?", options: ["Electrical energy", "Water", "Wood"], answer: 0 },
+          { q: "What do we call the movement of electrons through a wire?", options: ["Electricity", "Gravity", "Sound"], answer: 0 },
+          { q: "What can rechargeable batteries do?", options: ["Be filled with energy again and used many more times", "Never run out, ever", "Only work in cars"], answer: 0 }
+        ]
+      },
+      {
+        id: "d0101-3",
+        title: "What Does the United Nations Do?",
+        level: "★★★",
+        genre: "世界情勢",
+        text: "The United Nations, often called the UN, is a large organisation where almost every country in the world comes together to talk and cooperate. It was created after the Second World War, when nations wanted a place to solve problems with words instead of weapons. Today, nearly two hundred countries are members.\n\nOne of the main aims of the UN is to keep peace. When there is a conflict between countries, or inside a country, the UN can help by encouraging talks, sending observers, or, in serious cases, sending peacekeepers. These efforts do not always succeed, but they give nations a chance to avoid or stop fighting.\n\nThe UN also works on many other global problems that no single country can solve alone. It helps during natural disasters, supports refugees who have lost their homes, fights diseases, and encourages the protection of the environment. Special parts of the UN focus on children, health, food, and education around the world.\n\nAnother important role is to set shared rules and goals. Countries meet to make agreements on issues such as human rights and climate change. By working together, they hope to make progress that benefits everyone.\n\nThe UN is not a world government, and it cannot force countries to obey. Its power comes from cooperation and agreement. Even when progress is slow, the UN remains an important place where the countries of the world can meet, listen to one another, and search for shared solutions.",
+        summaryJa: "国際連合（国連）は、世界のほぼすべての国が集まって話し合い、協力する大きな組織です。第二次世界大戦の後、武器ではなく言葉で問題を解決する場を求めて作られ、今では約二百の国が加盟しています。国連の主な目的の一つは平和を保つことで、国どうしや国内の対立が起きたとき、話し合いを促したり監視団や平和維持部隊を送ったりします。また、自然災害の支援、難民の保護、病気との闘い、環境保護など、一国だけでは解決できない地球規模の問題にも取り組みます。人権や気候変動などで共通のルールや目標を定める役割もあります。国連は世界政府ではなく強制はできませんが、各国が集まり互いに耳を傾け、共通の解決策を探す大切な場であり続けています。",
+        quiz: [
+          { q: "Why was the United Nations created?", options: ["To give nations a place to solve problems with words instead of weapons", "To start new wars", "To sell products"], answer: 0 },
+          { q: "What is one of the main aims of the UN?", options: ["To keep peace", "To make every country the same", "To close all borders"], answer: 0 },
+          { q: "Where does the UN's power come from?", options: ["Cooperation and agreement between countries", "Forcing every country to obey", "A single king"], answer: 0 }
+        ]
+      },
+      {
+        id: "d0101-4",
+        title: "Fukubukuro: Japanese New Year Lucky Bags",
+        level: "★★☆",
+        genre: "日本",
+        text: "On the first days of January, many shops in Japan sell a special item called a fukubukuro, which means 'lucky bag.' It is a sealed bag filled with several products, sold for a fixed price. The exciting part is that customers usually cannot see what is inside before they buy it.\n\nThe idea is simple but fun. A shop puts a number of goods into a bag and sells it for less than the total value of those items. So if you pay, for example, a certain amount, the products inside are usually worth much more. Customers enjoy the surprise of opening the bag to discover what they received.\n\nFukubukuro are sold by many kinds of shops, including clothing stores, cafes, and electronics shops. Some people line up early in the morning on New Year's Day to buy lucky bags from their favourite shops, and popular ones can sell out very quickly.\n\nIn the past, almost all fukubukuro were a complete mystery. Today, some shops tell customers a little about what is inside, or even let them choose the size or colour, so that people are happier with what they get.\n\nFor shops, fukubukuro are a cheerful way to start the year and to clear older stock. For customers, they offer good value and a little thrill. Opening a lucky bag has become a happy New Year tradition that mixes shopping with the fun of surprise.",
+        summaryJa: "1月の最初の数日、日本の多くの店は「福袋」という特別な商品を売ります。これはいくつかの品物を詰めた封をした袋で、決まった値段で売られます。わくわくするのは、買う前に中身がふつう見えないことです。店は袋に複数の品を入れ、その合計額より安い値段で売るため、中身は払った金額よりずっと価値があることが多いのです。福袋は衣料品店やカフェ、家電店など多くの店で売られ、元日の朝早くから並ぶ人もいて、人気のものはすぐ売り切れます。昔は中身が完全に秘密でしたが、今は中身を少し知らせたり、サイズや色を選べたりする店もあります。店にとっては新年を明るく始め在庫を整理する方法、客にとってはお得さと驚きの楽しみがあります。",
+        quiz: [
+          { q: "What is a fukubukuro?", options: ["A sealed 'lucky bag' filled with several products", "A type of New Year card", "A winter sport"], answer: 0 },
+          { q: "What is exciting about buying a fukubukuro?", options: ["Customers usually cannot see what is inside before buying", "It is always empty", "It can only be opened next year"], answer: 0 },
+          { q: "Why are fukubukuro good value for customers?", options: ["The products inside are usually worth more than the price paid", "They cost more than the items inside", "They contain nothing"], answer: 0 }
+        ]
+      },
+      {
+        id: "d0101-5",
+        title: "Why Do Birds Migrate?",
+        level: "★★☆",
+        genre: "科学・カルチャー",
+        text: "Every year, millions of birds make long journeys across the world. They fly from one region to another and later return, often travelling thousands of kilometres. This amazing behaviour is called migration. But why do birds take such long and tiring trips?\n\nThe main reason is food and weather. In many places, winter is cold and food becomes hard to find. Insects disappear, and plants stop growing. To survive, many birds fly to warmer areas where food is easier to find. When the seasons change again, they return to their original homes to raise their young.\n\nMigration is not easy. Birds must fly for many hours, sometimes over seas, mountains, or deserts, with few places to rest. They need a lot of energy, so before the journey, they eat more than usual to store fat in their bodies.\n\nHow do birds find their way? Scientists believe they use several clues. Many birds follow the position of the sun and the stars. Some can even sense the Earth's magnetic field, which works like a natural compass. Young birds often learn the route by following older, experienced ones.\n\nMigration shows how closely animals are connected to the seasons and to the whole planet. A single bird may depend on safe places in several different countries during one year. This is why protecting nature in one region can help wildlife far away, on the other side of the world.",
+        summaryJa: "毎年、何百万羽もの鳥が世界中を長い距離移動します。ある地域から別の地域へ飛び、のちに戻り、しばしば何千キロも旅します。この驚くべき行動は渡りと呼ばれます。なぜ鳥はこんなに長く疲れる旅をするのでしょうか。主な理由は食べ物と気候です。多くの場所で冬は寒く、食べ物が見つかりにくくなります。そこで多くの鳥は、食べ物を得やすい暖かい地域へ飛び、季節が変わるとまた元の場所へ戻って子育てをします。渡りは簡単ではなく、海や山、砂漠の上を長時間飛ぶため、出発前に多く食べて体に脂肪を蓄えます。道を見つけるには、太陽や星の位置、地球の磁場などの手がかりを使うと考えられています。渡りは、動物が季節や地球全体と深くつながっていることを示しています。",
+        quiz: [
+          { q: "What is the long yearly journey of birds called?", options: ["Migration", "Hibernation", "Evaporation"], answer: 0 },
+          { q: "What is the main reason birds migrate?", options: ["Food and weather", "To win races", "To change colour"], answer: 0 },
+          { q: "How do birds find their way?", options: ["Using clues like the sun, the stars, and the Earth's magnetic field", "By reading maps", "By asking people"], answer: 0 }
+        ]
+      }
+    ]
+  },
+    {
     date: "2026-12-31",
     passages: [
       {
@@ -422,76 +492,6 @@ KE_DATA.dailyReading = { days: [
           { q: "Why does an onion release a stinging gas when cut?", options: ["Cutting breaks open its cells, mixing chemicals it uses to defend itself", "It is trying to make you happy", "It is already rotten"], answer: 0 },
           { q: "Why do your eyes produce tears when the gas reaches them?", options: ["To wash away the irritating substance, protecting themselves", "Because you are sad", "To change their colour"], answer: 0 },
           { q: "What is one trick to reduce the tears?", options: ["Chilling the onion first, which slows the gas", "Cutting it very fast with closed eyes", "Heating the onion until it burns"], answer: 0 }
-        ]
-      }
-    ]
-    },
-    {
-    date: "2026-12-25",
-    passages: [
-      {
-        id: "d1225-1",
-        title: "What Is a Patent?",
-        level: "★★☆",
-        genre: "ビジネス",
-        text: "Imagine that you spend years, and a great deal of money, inventing a clever new machine. Then, the moment you start selling it, a large company simply copies your idea and sells its own version, without having done any of the hard work of inventing. This would feel deeply unfair, and it might stop people from inventing at all. To prevent this problem, we have an important idea called a patent.\n\nA patent is a special legal right, given by a government to an inventor, that protects a new invention. For a certain number of years, a patent gives the inventor the exclusive right to make and sell their invention. This means that during that time, no one else is allowed to copy it without the inventor's permission.\n\nWhy do governments offer patents? The main reason is to encourage invention. Inventing new things is difficult and often expensive. If inventors knew their ideas could be stolen instantly, many would not bother. A patent rewards the inventor by giving them a chance to earn money from their own hard work, which encourages people to keep inventing useful new things.\n\nA patent does not last forever, though. After the set period ends, the protection stops, and others are then free to use the idea. In this way, the invention eventually becomes available for everyone to build upon.\n\nSo a patent is a temporary reward for inventing something new. By protecting inventors for a time, it encourages the creativity and new ideas that help the whole world move forward.",
-        summaryJa: "特許とは何かについて。何年も、そして多額のお金をかけて、巧妙な新しい機械を発明すると想像しよう。そして売り始めた途端、大きな会社があなたの考えをただ真似て、発明の大変な仕事を何もせずに自社版を売る。これは深く不公平に感じられ、人々が発明すること自体をやめさせるかもしれない。この問題を防ぐため、特許という重要な考えがある。特許は、政府が発明者に与える特別な法的権利で、新しい発明を守る。一定の年数の間、特許は発明者に、発明を作り売る独占的な権利を与える。つまりその間、発明者の許しなく他の誰もそれを真似ることが許されない。なぜ政府は特許を与えるのか。主な理由は発明を促すためだ。新しいものを発明するのは難しく、しばしば費用がかかる。考えが即座に盗まれうると発明者が知っていれば、多くはわざわざしないだろう。特許は、自分の大変な働きからお金を稼ぐ機会を与えて発明者に報い、人々が役立つ新しいものを発明し続けるよう促す。だが特許は永遠には続かない。定められた期間が終わると、保護は止まり、他の人はそれから自由にその考えを使える。こうして発明はやがて、皆がそれを土台に築けるよう利用可能になる。特許は、新しい何かを発明したことへの一時的な報酬だ。発明者をしばらく守ることで、世界全体を前進させる創造性と新しい考えを促す。",
-        quiz: [
-          { q: "What is a patent?", options: ["A legal right that protects a new invention for a time", "A tax on inventors", "A tool for building machines"], answer: 0 },
-          { q: "Why do governments offer patents?", options: ["To encourage invention by rewarding the inventor", "To stop all new ideas", "To make inventing illegal"], answer: 0 },
-          { q: "What happens after a patent's set period ends?", options: ["The protection stops and others are free to use the idea", "The inventor owns it forever", "The invention is destroyed"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1225-2",
-        title: "How Does an Electric Fan Cool You Down?",
-        level: "★★☆",
-        genre: "テクノロジー",
-        text: "On a hot day, switching on an electric fan brings quick and welcome relief. A cool breeze washes over you, and you feel much more comfortable. We all know that fans cool us down, but here is a surprising fact: a fan does not actually make the air in a room any colder. So how does blowing ordinary, warm air on your skin manage to cool you?\n\nThe answer has to do with your body and with sweat. Even when you are not aware of it, your skin is usually a little damp with sweat, especially when it is hot. Your body produces this sweat on purpose, because when the water in sweat evaporates, turning from a liquid into a gas, it carries heat away from your skin. This natural process is one of the main ways your body keeps itself cool.\n\nHere is where the fan helps. When the air around you is still, a thin layer of warm, damp air tends to sit against your skin, which slows down evaporation. A fan blows this stale layer away and keeps fresh, moving air passing over your skin. This moving air makes your sweat evaporate much faster, and faster evaporation means your body loses heat more quickly. The result is that you feel cooler.\n\nThis is also why a fan feels useless in a very hot, sealed room if you are not sweating much, and why it does not cool an empty room.\n\nSo a fan does not chill the air; it cools you by speeding up the natural evaporation of your own sweat.",
-        summaryJa: "扇風機はどうやって涼しくするのかについて。暑い日、扇風機をつけると、素早くありがたい安らぎが来る。涼しいそよ風が体を洗い、ずっと快適に感じる。扇風機が涼しくするのは皆知っているが、意外な事実がある。扇風機は実は部屋の空気を少しも冷たくしない。では普通の暖かい空気を肌に吹きつけることが、どうして涼しくできるのか。答えは、体と汗にまつわる。気づいていなくても、肌はたいてい汗で少し湿っている、とりわけ暑いときは。体はわざとこの汗を出す。汗の水が蒸発し、液体から気体に変わるとき、肌から熱を運び去るからだ。この自然な過程は、体が自らを涼しく保つ主な方法の一つだ。ここで扇風機が助ける。周りの空気が動かないと、暖かく湿った薄い層が肌に当たってとどまりがちで、それが蒸発を遅らせる。扇風機はこの古い層を吹き払い、新鮮で動く空気を肌の上を通し続ける。この動く空気は汗をずっと速く蒸発させ、速い蒸発は体がより速く熱を失うことを意味する。結果として、より涼しく感じる。これはまた、あまり汗をかいていなければ、とても暑く閉め切った部屋で扇風機が役立たずに感じる理由であり、誰もいない部屋を冷やさない理由でもある。扇風機は空気を冷やさない。自分の汗の自然な蒸発を速めて、あなたを涼しくする。",
-        quiz: [
-          { q: "What surprising fact is true about an electric fan?", options: ["It does not actually make the air in a room any colder", "It freezes the air instantly", "It removes all the air"], answer: 0 },
-          { q: "How does sweat help cool your body?", options: ["When the water in sweat evaporates, it carries heat away from your skin", "It makes the skin hotter", "It blocks the air"], answer: 0 },
-          { q: "How does a fan help you feel cooler?", options: ["It blows away stale air so sweat evaporates faster, losing heat more quickly", "It lowers the room's temperature", "It adds water to your skin"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1225-3",
-        title: "How Do Countries Work Together to Forecast the Weather?",
-        level: "★★★",
-        genre: "世界情勢",
-        text: "Every day, people around the world check the weather forecast to decide what to wear, whether to carry an umbrella, or whether it is safe to travel. These forecasts are remarkably useful, and they are the result of a huge, often invisible, example of international cooperation. For here is a simple truth: the weather does not respect borders.\n\nA storm forming over the ocean near one country may, a few days later, bring heavy rain to another country far away. Winds and weather systems travel across the whole planet, crossing from nation to nation. This means that no single country, looking only at its own skies, can accurately predict its own weather. To forecast well, a country needs information about the weather all around the globe.\n\nFor this reason, the countries of the world long ago agreed to work together. Across the planet, thousands of weather stations, along with ships, balloons, and satellites, constantly measure things like temperature, wind, and air pressure. Crucially, the nations of the world agree to share this information freely with one another, through a global cooperative system.\n\nThis shared ocean of data is then fed into powerful computers, which use it to predict how the weather will change. Because the data comes from everywhere, the forecasts can look far beyond any one country's borders.\n\nThis cooperation helps keep people safe, warning them of dangerous storms before they arrive.\n\nSo the weather forecast is a quiet daily miracle of global teamwork, in which nations share what they see in the sky, for the benefit of everyone on Earth.",
-        summaryJa: "国々はどうやって協力して天気を予報するのかについて。毎日、世界中の人が天気予報を確認して、何を着るか、傘を持つか、旅しても安全かを決める。この予報は著しく役立ち、巨大で、しばしば見えない国際協力の例の結果だ。単純な真実があるからだ。天気は国境を敬わない。一つの国の近くの海の上で生まれる嵐は、数日後、遠く離れた別の国に大雨をもたらすかもしれない。風や気象系は惑星全体を旅し、国から国へ越える。つまり、自国の空だけを見るどの一国も、自国の天気を正確には予測できない。うまく予報するには、国は地球中の天気の情報が要る。このため、世界の国々は昔、協力することに合意した。惑星中で、何千もの気象観測所が、船・気球・衛星とともに、気温・風・気圧などを絶えず測る。重要なことに、世界の国々はこの情報を、世界的な協力の仕組みを通じて、互いに自由に分かち合うことに合意する。この共有された情報の海は、それから強力な計算機に入れられ、天気がどう変わるか予測するのに使われる。情報がどこからも来るので、予報はどの一国の国境もはるかに越えて見通せる。この協力は、危険な嵐が来る前に警告し、人々を安全に保つ助けになる。天気予報は世界的な協働の静かな日々の奇跡で、国々が空に見るものを、地球上の皆の利益のために分かち合う。",
-        quiz: [
-          { q: "Why can't a single country accurately predict its own weather alone?", options: ["Weather systems travel across the planet, crossing borders", "The weather never changes", "Each country owns its own sky forever"], answer: 0 },
-          { q: "What do countries agree to do with their weather measurements?", options: ["Share the information freely with one another", "Keep it all secret", "Throw it away"], answer: 0 },
-          { q: "How does this cooperation help keep people safe?", options: ["It warns them of dangerous storms before they arrive", "It makes storms stronger", "It hides the forecast"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1225-4",
-        title: "Manga: Japanese Comics",
-        level: "★★☆",
-        genre: "日本",
-        text: "Walk into a bookshop in Japan, and you will likely find whole floors filled with them. Ride a train, and you may see adults and children alike absorbed in reading them. These are manga, the Japanese comics that have become one of the country's most famous and beloved cultural exports, now read and loved all over the world.\n\nSo what exactly is manga? At its simplest, manga means comics or graphic stories told through a series of drawn pictures, usually in black and white, combined with words. But to call manga \"just comics\" would miss how huge and important it is in Japan. There, manga is a major form of storytelling for people of every age.\n\nOne of the most striking things about manga is its incredible range. While comics in some countries are mainly about superheroes, manga covers almost every subject imaginable. There are manga about sports, romance, history, science, cooking, business, and daily life, written for small children, teenagers, and adults alike. Whatever a reader is interested in, there is probably a manga about it.\n\nManga stories often appear first in thick weekly or monthly magazines, a little at a time. The most popular stories are later collected into books, and the very biggest are turned into animated films and series, known as anime.\n\nDrawing manga is a respected and demanding art, and the best artists become famous.\n\nSo manga is far more than simple comics. It is a rich and varied art form, a huge part of Japanese culture, and a way of telling stories that has won fans across the entire world.",
-        summaryJa: "漫画、日本のコミックについて。日本の書店に入ると、漫画で満たされた丸ごとの階が見つかりそうだ。電車に乗ると、大人も子どもも同じように読みふけっているのを見るかもしれない。これが漫画、日本のコミックで、国の最も有名で愛される文化の輸出品の一つになり、今や世界中で読まれ愛される。では漫画とは正確には何か。最も単純には、漫画は、たいてい白黒の、一連の描かれた絵を言葉と組み合わせて語るコミックや絵物語を意味する。だが漫画を「単なるコミック」と呼ぶのは、それが日本でどれほど巨大で重要かを見落とす。そこで漫画は、あらゆる年齢の人のための主要な物語の形だ。漫画の最も印象的なことの一つは、その信じがたい幅だ。いくつかの国のコミックが主に超人についてなのに対し、漫画は想像できるほぼすべての主題を扱う。スポーツ・恋愛・歴史・科学・料理・商い・日常についての漫画があり、小さな子ども・十代・大人のために同じく書かれる。読者が何に興味があろうと、おそらくそれについての漫画がある。漫画の物語はしばしば、分厚い週刊や月刊の雑誌に、少しずつ最初に現れる。最も人気の物語は後に本にまとめられ、最大のものはアニメとして知られる動く映画や連作になる。漫画を描くことは敬われる厳しい芸術で、最良の作家は有名になる。漫画は単純なコミックをはるかに超える。豊かで多様な芸術の形、日本文化の巨大な一部、そして世界全体でファンを得た物語の語り方だ。",
-        quiz: [
-          { q: "What is manga?", options: ["Japanese comics or graphic stories told through drawn pictures and words", "A kind of Japanese food", "A traditional dance"], answer: 0 },
-          { q: "What is striking about the range of manga?", options: ["It covers almost every subject, for readers of every age", "It is only about superheroes", "It is only for small children"], answer: 0 },
-          { q: "What are the very biggest manga stories often turned into?", options: ["Animated films and series, known as anime", "Cooking pots", "Train tickets"], answer: 0 }
-        ]
-      },
-      {
-        id: "d1225-5",
-        title: "How Do Our Bones Work?",
-        level: "★★☆",
-        genre: "科学・カルチャー",
-        text: "Inside each of us is a hidden framework that holds our whole body together: the skeleton, made of more than two hundred bones. Bones give our bodies their shape, let us stand upright, and allow us to move. Many people imagine bones as dry, dead sticks, a little like the ones in a museum. But the truth is far more interesting: your bones are alive.\n\nLiving bone is a remarkable material. It needs to be strong enough to support your weight and protect your soft insides, yet light enough to let you move easily and not too heavy to carry. Bone achieves this clever balance by being solid and hard on the outside, but often light and sponge-like, full of tiny spaces, on the inside.\n\nBones do several vital jobs. First, they give the body a strong frame to hold its shape. Second, they protect the soft, important organs inside us: the skull guards the brain, and the ribs form a cage around the heart and lungs. Third, working together with our muscles, bones let us move; muscles pull on the bones to bend and straighten our body.\n\nBecause bone is alive, it can do something amazing: it can repair itself. If a bone breaks, the body slowly grows new bone to join the pieces back together, healing the break over several weeks.\n\nSo our bones are not dead sticks at all. They are a living, growing, self-repairing framework, strong yet light, that supports us, protects us, and lets us move through the world.",
-        summaryJa: "骨はどう働くのかについて。私たち一人一人の中に、体全体をまとめる隠れた骨組みがある。二百以上の骨からなる骨格だ。骨は体に形を与え、まっすぐ立たせ、動くことを可能にする。多くの人は骨を、博物館のもののような、乾いた死んだ棒と想像する。だが真実ははるかに面白い。あなたの骨は生きている。生きた骨は注目すべき材料だ。体重を支え、柔らかい内側を守るのに十分強く、しかし楽に動け、運ぶのに重すぎないほど軽くある必要がある。骨はこの巧妙な均衡を、外側は固く硬いが、内側はしばしば軽く、小さな空間でいっぱいの海綿のようであることで達成する。骨はいくつかの不可欠な仕事をする。第一に、体に形を保つ強い枠を与える。第二に、中の柔らかく重要な臓器を守る。頭蓋骨は脳を守り、肋骨は心臓と肺の周りに籠を作る。第三に、筋肉と共に働き、骨は動くことを可能にする。筋肉が骨を引いて体を曲げ伸ばす。骨は生きているので、驚くべきことができる。自らを修復できる。骨が折れると、体はゆっくり新しい骨を育てて破片をまたつなぎ合わせ、数週間かけて折れを治す。骨はまったく死んだ棒ではない。生きて育ち自ら修復する骨組みで、強いが軽く、私たちを支え、守り、世界を動き回らせる。",
-        quiz: [
-          { q: "What surprising truth does the passage share about bones?", options: ["Your bones are alive, not dry dead sticks", "Bones are made of plastic", "Bones never change at all"], answer: 0 },
-          { q: "How does bone manage to be both strong and light?", options: ["It is hard on the outside but often light and sponge-like inside", "It is hollow and empty", "It is made of heavy metal"], answer: 0 },
-          { q: "What amazing thing can living bone do if it breaks?", options: ["It can repair itself by growing new bone to join the pieces", "It stays broken forever", "It turns to dust"], answer: 0 }
         ]
       }
     ]
